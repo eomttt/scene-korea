@@ -74,19 +74,6 @@ npm run images:verify
 
 참고: [Slack Incoming Webhooks](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/), [Turnstile 서버 검증](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/)
 
-## AdSense
-
-승인 전에는 `NEXT_PUBLIC_ADSENSE_ENABLED=false`를 유지한다. 값이 없으면 광고 스크립트와 빈 광고 칸이 나타나지 않는다.
-
-1. `NEXT_PUBLIC_ADSENSE_CLIENT_ID`에 본인 계정의 `ca-pub-` 식별자를 설정한다. 이 값으로 계정 확인 메타 태그와 `/ads.txt`가 생성된다.
-2. AdSense에 실제 도메인을 등록하고 사이트 검토를 받는다.
-3. 해외 이용자에게 필요한 동의 메시지를 AdSense의 Privacy & messaging에서 설정한다. EEA·영국·스위스 대상 광고에는 Google이 인증한 동의 관리 설정을 사용한다.
-4. 승인된 광고 단위의 `NEXT_PUBLIC_ADSENSE_SLOT_ID`를 설정하고 광고를 켠다.
-
-이 프로젝트는 AdSense 계정 생성이나 사이트 승인을 대신하지 않는다. 광고 수익과 노출은 검증되지 않았다. 2026년 10월 6일 관리 화면에서 `scene-trip.com`의 상태가 `준비 중`이며 리뷰 요청 시각이 2026년 9월 25일 오후 9:01임을 확인했다. 9월 24일 신청은 이전 Vercel 도메인의 기록이다. 사이트를 삭제하거나 재신청하지 않았으며 콘텐츠 보강이 승인을 보장하지 않는다.
-
-참고: [AdSense 사이트 연결](https://support.google.com/adsense/answer/7584263?hl=en), [동의 관리 요구사항](https://support.google.com/adsense/answer/13554116?hl=en)
-
 ## SEO와 검색 등록
 
 정식 도메인은 [www.scene-trip.com](https://www.scene-trip.com)이다. 작업 시작 당시 이 도메인의 canonical과 사이트맵은 이전 Vercel 주소를 가리켰다. Vercel의 Production·Preview·Development 환경변수를 정식 도메인으로 바꿨으며, 운영 공개 페이지 125개의 canonical·사이트맵·응답을 검증했다.

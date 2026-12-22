@@ -151,6 +151,17 @@ figcaption { font-size: .75rem; color: var(--muted); margin-top: .65rem; }
 .trip-plan dt { display: flex; gap: .5rem; align-items: center; font-size: .72rem; color: var(--muted); }
 .trip-plan dd { font-size: .85rem; margin: .25rem 0 1.15rem 1.4rem; }
 .trip-plan p { font-size: .75rem; margin-top: .7rem; }
+.travel-affiliates { margin-top: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--line); }
+.travel-affiliates h3 { font-size: 1rem; margin: 0; }
+.travel-affiliates-intro { font-size: .75rem; color: var(--muted); margin: .45rem 0 var(--space-2); }
+.travel-affiliates ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .55rem; }
+.travel-affiliates a { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; column-gap: .5rem; row-gap: .15rem; align-items: start; text-decoration: none; padding: .55rem .65rem; border-radius: var(--radius); background: var(--surface); border: 1px solid transparent; }
+.travel-affiliates a:hover { border-color: var(--line); }
+.travel-affiliates-partner { font-size: .72rem; font-weight: 600; letter-spacing: .02em; color: var(--ink); }
+.travel-affiliates-copy { grid-column: 1; font-size: .78rem; color: var(--muted); line-height: 1.35; }
+.travel-affiliates a svg { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--muted); }
+.travel-affiliates-disclosure { font-size: var(--text-caption); color: var(--muted); margin-top: var(--space-2); line-height: 1.4; }
+.planning .travel-affiliates { max-width: 32rem; margin-top: var(--space-4); padding: var(--space-3); border: 1px solid var(--line); border-radius: var(--radius); background: var(--soft); border-top: 1px solid var(--line); }
 .compact { margin-top: var(--space-4); }
 .compact h2 { font-size: 1.6rem; }
 .research-note { margin-top: var(--space-3); font-size: .72rem; color: var(--muted); }

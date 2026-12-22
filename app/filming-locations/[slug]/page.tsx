@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { StructuredData } from "@/common/components/StructuredData";
 import { getSiteUrl } from "@/common/utils/site-url";
 import { getTitleGuide, titleGuides } from "@/domains/drama/utils/title-guides";
+import { TravelAffiliateBlock } from "@/domains/drama/components/TravelAffiliateBlock";
 import styles from "../style.module.css";
 
 type PageProps = { params: Promise<{ slug: string }> };
@@ -97,6 +98,7 @@ export default async function TitleGuidePage({ params }: PageProps) {
       <p>Pick the route with the scenes you want to revisit, then check how you will reach its first stop. Keep the other routes for another outing instead of treating this page as one continuous itinerary.</p>
       <p>Each route has scene notes, visiting tips and Google Maps and NAVER Map links. Check opening hours and access before setting out.</p>
       <Link className="text-link" href="/filming-locations">Browse another drama or film <span aria-hidden="true">→</span></Link>
+      <TravelAffiliateBlock tourAreas={guide.routes.map((route) => route.tourArea)} />
     </section>
   </article>;
 }

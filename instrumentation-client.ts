@@ -1,3 +1,6 @@
 import { initBotId } from "botid/client/core";
 
-initBotId({ protect: [{ path: "/api/feedback", method: "POST" }] });
+// BotID only runs on Vercel. Cloudflare builds leave NEXT_PUBLIC_ENABLE_BOTID unset.
+if (process.env.NEXT_PUBLIC_ENABLE_BOTID === "true") {
+  initBotId({ protect: [{ path: "/api/feedback", method: "POST" }] });
+}

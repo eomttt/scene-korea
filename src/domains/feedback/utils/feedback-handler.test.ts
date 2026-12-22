@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, mock, test } from "node:test";
 import assert from "node:assert/strict";
-import { handleFeedback, buildSlackMessage } from "./feedback-handler";
+import { handleFeedback, buildSlackMessage, getFeedbackAvailability } from "./feedback-handler";
 import { feedbackSchema } from "./feedback-schema";
 
 const originalEnv = process.env;
@@ -8,7 +8,7 @@ const valid = { type: "scene", title: "Lovely Runner", description: "The bicycle
 function request(body: unknown = valid, origin = "https://scene.example") {
   return new Request("https://scene.example/api/feedback", { method: "POST", headers: { origin, "Content-Type": "application/json" }, body: JSON.stringify(body) });
 }
-beforeEach(() => { process.env = { ...originalEnv, NODE_ENV: "test", VERCEL_ENV: "", SLACK_FEEDBACK_WEBHOOK_URL: "https://hooks.slack.com/services/test/test/test", NEXT_PUBLIC_TURNSTILE_SITE_KEY: "", TURNSTILE_SECRET_KEY: "" }; });
+beforeEach(() => { process.env = { ...originalEnv, NODE_ENV: "test", VERCEL: "1", VERCEL_ENV: "", APP_ENV: "", SLACK_FEEDBACK_WEBHOOK_URL: "https://hooks.slack.com/services/test/test/test", NEXT_PUBLIC_TURNSTILE_SITE_KEY: "", TURNSTILE_SECRET_KEY: "" }; });
 afterEach(() => { process.env = originalEnv; mock.restoreAll(); });
 
 test("a scene needs a description but a new title does not", () => {
@@ -96,4 +96,22 @@ test("a verified production browser can deliver without optional Turnstile keys"
   const fetchMock = mock.method(globalThis, "fetch", async () => new Response("ok"));
   assert.equal((await handleFeedback(request(), async () => true)).status, 200);
   assert.equal(fetchMock.mock.callCount(), 1);
+});
+test("Cloudflare production requires Turnstile keys before the request box opens", async () => {
+  process.env = { ...process.env, VERCEL: "", NODE_ENV: "production", APP_ENV: "production", NEXT_PUBLIC_TURNSTILE_SITE_KEY: "", TURNSTILE_SECRET_KEY: "" };
+  assert.equal(getFeedbackAvailability().available, false);
+  const fetchMock = mock.method(globalThis, "fetch", async () => new Response("ok"));
+  assert.equal((await handleFeedback(request(), async () => true)).status, 503);
+  assert.equal(fetchMock.mock.callCount(), 0);
+});
+test("Cloudflare production accepts Turnstile without BotID", async () => {
+  process.env = { ...process.env, VERCEL: "", NODE_ENV: "production", APP_ENV: "production", NEXT_PUBLIC_TURNSTILE_SITE_KEY: "test-site-key", TURNSTILE_SECRET_KEY: "test-secret" };
+  assert.equal(getFeedbackAvailability().available, true);
+  const urls: string[] = [];
+  mock.method(globalThis, "fetch", async (url: string) => {
+    urls.push(url);
+    return url.includes("siteverify") ? Response.json({ success: true, hostname: "scene.example", action: "feedback" }) : new Response("ok");
+  });
+  assert.equal((await handleFeedback(request({ ...valid, token: "test-token" }), async () => true)).status, 200);
+  assert.ok(urls[0].includes("siteverify"));
 });

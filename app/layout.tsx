@@ -9,6 +9,7 @@ import { dramaRoutes } from "@/domains/drama/utils/drama-routes";
 import { StructuredData } from "@/common/components/StructuredData";
 import { SiteAnalytics } from "@/common/components/SiteAnalytics";
 import { TravelpayoutsDriveScript } from "@/domains/drama/components/TravelpayoutsDriveScript";
+import { isPreviewDeployment, isProductionDeployment } from "@/common/utils/deployment-env";
 import "./globals.css";
 
 const bodyFont = DM_Sans({ subsets: ["latin"], display: "swap", variable: "--font-dm-sans" });
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   applicationName: "Scene Korea",
   verification: { google: process.env.GOOGLE_SITE_VERIFICATION, other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : {} },
-  robots: process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : { index: true, follow: true, googleBot: { "max-image-preview": "large" } },
+  robots: isPreviewDeployment() ? { index: false, follow: false } : { index: true, follow: true, googleBot: { "max-image-preview": "large" } },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -39,7 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </div>
           <StructuredData data={{ "@context": "https://schema.org", "@type": "Organization", "@id": `${getSiteUrl()}/#publisher`, name: "Scene Korea", url: getSiteUrl(), logo: `${getSiteUrl()}/icon.svg`, description: "Independent filming-location travel guides for visitors to Korea." }} />
         </SavedRoutesProvider>
-        {process.env.VERCEL_ENV === "production" ? <SiteAnalytics /> : null}
+        {isProductionDeployment() ? <SiteAnalytics /> : null}
       </body>
     </html>
   );

@@ -1,6 +1,6 @@
 # Scene Korea
 
-외국인 팬이 한국 드라마·한국 영화·해외 영화에 등장한 한국 촬영지의 스토리를 고르고 촬영지를 순서대로 방문하는 영어 여행 서비스다. Next.js App Router로 만들었으며 Vercel에 배포한다.
+외국인 팬이 한국 드라마·한국 영화·해외 영화에 등장한 한국 촬영지의 스토리를 고르고 촬영지를 순서대로 방문하는 영어 여행 서비스다. Next.js App Router로 만들었으며, 현재는 Vercel에 배포한다. Cloudflare Workers(`@opennextjs/cloudflare`) 이전용 설정이 포함되어 있다. DNS를 바꾸기 전까지 운영 배포는 Vercel `main`을 유지한다.
 
 ## 실행
 
@@ -12,7 +12,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-검사는 `npm run build`와 `npm run check`로 실행한다. GitHub Actions도 같은 검사를 실행한다. HTTP SEO 검사는 서버를 실행한 뒤 별도로 수행한다.
+검사는 `npm run build`와 `npm run check`로 실행한다. GitHub Actions도 같은 검사를 실행한다. Cloudflare Workers 미리보기는 `npm run preview`(OpenNext 빌드 + wrangler)로 실행한다. 배포는 `npm run deploy`이며, DNS 전환 전에는 실행하지 않는다. HTTP SEO 검사는 서버를 실행한 뒤 별도로 수행한다.
 
 ```sh
 npm run check:seo -- --base-url http://localhost:3104 --canonical-origin https://www.scene-trip.com
@@ -65,7 +65,7 @@ npm run images:verify
 
 1. Slack 앱에서 Incoming Webhooks를 켜고 채널 `C0C4Y776Z3J`를 선택한다.
 2. 발급된 URL을 Vercel의 서버 환경변수 `SLACK_FEEDBACK_WEBHOOK_URL`에 저장한다. Git이나 클라이언트 코드에 넣지 않는다.
-3. Vercel BotID Basic이 `/api/feedback`의 브라우저 요청을 검사한다. 별도 키와 유료 Deep Analysis는 사용하지 않는다. Turnstile은 두 키를 추가했을 때만 함께 검사한다.
+3. Vercel에서는 BotID Basic이 `/api/feedback`의 브라우저 요청을 검사한다. Cloudflare Workers에서는 Turnstile이 필수다(`NEXT_PUBLIC_TURNSTILE_SITE_KEY` + `TURNSTILE_SECRET_KEY`). Vercel에서도 두 키를 넣으면 Turnstile을 함께 검사한다.
 4. 재배포 후 요청 하나를 보내 지정 채널에서 수신을 확인한다.
 
 별도 데이터베이스는 없다. 요청은 Slack에 저장되고 이메일은 선택 입력이다. 서버가 Slack의 성공 응답을 확인한 뒤에만 접수 완료를 표시한다. 연결값이 없으면 폼을 닫으며 실제로 보내지 않는다.
@@ -90,19 +90,24 @@ npm run images:verify
 
 ## 방문 통계
 
-Vercel Web Analytics를 운영 배포에서만 실행한다. 방문자·페이지 조회·유입 사이트·국가·기기·브라우저 통계는 [프로젝트 Analytics](https://vercel.com/hyuntae-eoms-projects/scene-korea/analytics?environment=production)에서 확인한다. 개발과 Preview에는 수집 컴포넌트를 넣지 않는다.
+운영 배포(`APP_ENV` 또는 `VERCEL_ENV`가 `production`)에서만 Cloudflare Web Analytics 비콘을 넣는다. `NEXT_PUBLIC_CF_BEACON_TOKEN`이 없으면 컴포넌트는 아무 것도 로드하지 않는다. 토큰은 Cloudflare 대시보드 → Web Analytics에서 발급한다.
 
-`SiteAnalytics`는 `@vercel/analytics/next`의 경로 전환 추적을 사용한다. 페이지 URL의 검색 파라미터와 해시는 전송 전에 제거한다. 따라서 제목 검색과 목록 필터는 수집한 페이지 URL에 남지 않는다. 별도 유입 사이트 정보는 Vercel의 기본 수집 정책을 따른다.
+기본 페이지 조회만 수집하며 저장 버튼·지도 클릭·요청 제출의 custom event는 추가하지 않았다. 요청 폼 내용과 저장 목록도 전송하지 않는다.
 
-기본 페이지 조회만 수집하며 저장 버튼·지도 클릭·요청 제출의 custom event는 추가하지 않았다. 요청 폼 내용과 저장 목록도 전송하지 않는다. SDK를 변경하면 운영 배포 후 실제 페이지 방문과 수집 응답을 다시 확인한다.
-
-## GitHub와 Vercel
+## GitHub, Vercel, Cloudflare
 
 저장소는 `eomttt/scene-korea`다. Vercel 프로젝트 `scene-korea`에 연결되어 있다. 이전 주소 [scene-korea-mauve.vercel.app](https://scene-korea-mauve.vercel.app)은 정식 도메인으로 이동하도록 관리한다.
 
-GitHub 저장소를 Vercel에 연결하면 main 브랜치는 운영 배포, 다른 브랜치와 PR은 검토용 배포로 관리할 수 있다. `NEXT_PUBLIC_SITE_URL`은 확정된 운영 도메인으로 설정한다. 공개 환경변수를 바꾸면 다시 빌드해야 한다.
+GitHub 저장소를 Vercel에 연결하면 main 브랜치는 운영 배포, 다른 브랜치와 PR은 검토용 배포로 관리할 수 있다. DNS를 Cloudflare Workers로 넘기기 전까지는 main의 Vercel 운영 배포를 유지한다.
 
-환경변수 목록은 `.env.example`에 있다. `.env.local`, `.vercel`, `node_modules`는 Git에 포함하지 않는다. Slack webhook과 Turnstile secret은 서버에서만 읽는다.
+Cloudflare Workers 이전:
+
+1. `wrangler.jsonc` / `open-next.config.ts`와 `npm run preview` · `npm run deploy` 스크립트를 사용한다.
+2. Worker 런타임 변수·시크릿에 `.env.example`의 값을 넣는다. `APP_ENV=production`(또는 preview)을 설정한다. `VERCEL_ENV`가 없어도 `APP_ENV`로 robots·analytics·리다이렉트가 동작한다.
+3. 이미지는 Vercel Blob 공개 URL을 그대로 쓴다. Workers 빌드에서는 `next/image`를 `unoptimized`로 두어 무료로 유지한다(Cloudflare Images 변환은 유료).
+4. 커스텀 도메인·DNS 전환은 배포 확인 후에만 수행한다.
+
+환경변수 목록은 `.env.example`에 있다. `.env.local`, `.dev.vars`, `.vercel`, `.open-next`, `node_modules`는 Git에 포함하지 않는다. Slack webhook과 Turnstile secret은 서버에서만 읽는다.
 
 ## 구조
 

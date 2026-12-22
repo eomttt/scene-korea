@@ -4,7 +4,7 @@ import { getPageMetadata } from "@/common/utils/seo";
 
 export const metadata: Metadata = getPageMetadata({
   title: "Privacy: Saved Routes, Analytics & Requests | Scene Korea",
-  description: "Read how Scene Korea uses browser storage, Vercel Web Analytics, travel affiliate links and optional scene requests, with information about external services.",
+  description: "Read how Scene Korea uses browser storage, Cloudflare Web Analytics, travel affiliate links and optional scene requests, with information about external services.",
   path: "/privacy",
 });
 
@@ -23,14 +23,14 @@ export default function PrivacyPage() {
     <p>When the request box is open, your title, scene description, optional episode, reference link and optional email are sent to our editorial team in Slack. We use them to review suggestions and follow up when needed. Requests are not published on the site.</p>
     <p>You do not have to provide your name or email. Avoid sending private information in scene descriptions or links. To ask about a request or its deletion, use the <Link href="/request">request form</Link> and identify the original title and submission date without repeating sensitive details.</p>
     <h2>Hosting and verification</h2>
-    <p>Vercel hosts the deployed website and may process technical request information to serve pages and maintain security. Vercel BotID checks browser signals to help reject automated submissions.</p>
-    <p>If separately enabled, Cloudflare Turnstile provides an additional verification challenge. The verification token is checked on our server and is not sent to Slack.</p>
+    <p>The website may be hosted on Vercel or Cloudflare Workers. The host may process technical request information to serve pages and maintain security.</p>
+    <p>On Vercel, BotID checks browser signals to help reject automated submissions. On Cloudflare Workers, Cloudflare Turnstile is required for the request form. When Turnstile is enabled, the verification token is checked on our server and is not sent to Slack.</p>
     <h2>Travel affiliate links</h2>
     <p>Story and title-guide pages may include outbound links to travel partners such as Klook, GetYourGuide and Trip.com for tours, tickets, guided days, hotels and transport near a route. These are travel booking referrals only. Scene Korea remains an independent fan guide and is not affiliated with the dramas, films, studios, broadcasters or tourism organizations featured in the collection.</p>
     <p>When Travelpayouts Drive is enabled, a third-party script may set a referral cookie or similar technology so clicks on supported partner links can be attributed. Partners process any booking you make under their own privacy policies. You can disable the Drive script with environment configuration on our side; clearing site data in your browser removes cookies this site’s scripts have set.</p>
     <h2>Visitor analytics</h2>
-    <p>We use Vercel Web Analytics on the production site to understand page visits, referring websites, countries, devices and browsers. It provides aggregate visitor statistics without analytics cookies.</p>
-    <p>We remove query parameters and URL fragments from page URLs before sending them to analytics. This integration does not send request form content or your saved routes. Read <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer">how Vercel Web Analytics handles data</a>.</p>
+    <p>On the production site we may use Cloudflare Web Analytics to understand page visits, referring websites, countries, devices and browsers. It provides aggregate visitor statistics without analytics cookies. The beacon loads only when a Cloudflare analytics token is configured.</p>
+    <p>This integration does not send request form content or your saved routes. Read <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener noreferrer">how Cloudflare Web Analytics handles data</a>.</p>
     <h2>Fonts</h2>
     <p>Font files are served by this site; your browser does not contact Google Fonts to load them.</p>
   </article>;

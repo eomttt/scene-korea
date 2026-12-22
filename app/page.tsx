@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { dramaRoutes } from "@/domains/drama/utils/drama-routes";
 import { DramaCollection } from "@/domains/drama/components/DramaCollection";
-import { AdSlot } from "@/domains/advertising/components/AdSlot";
 import type { Metadata } from "next";
 import { getSiteUrl } from "@/common/utils/site-url";
 import { StructuredData } from "@/common/components/StructuredData";
@@ -27,6 +26,5 @@ export default function HomePage() {
     <DramaCollection routes={dramaRoutes.map(dramaRouteToCollectionItem)} />
     <section className="title-guide-links" aria-labelledby="title-guides-heading"><h2 id="title-guides-heading">One title, more than one day out</h2><p>Compare different filming-location routes from the same drama or film.</p><div>{titleGuides.map((guide) => <Link key={guide.slug} href={`/filming-locations/${guide.slug}`}>{guide.title} filming locations <ArrowUpRight size={14} aria-hidden="true" /></Link>)}</div></section>
     <section className="request-banner"><div><h2>A scene we missed?</h2><p>Send us the title and filming location you want to visit.</p></div><Link href="/request" className="button">Suggest a route <ArrowUpRight size={17} aria-hidden="true" /></Link></section>
-    <AdSlot />
   </>;
 }

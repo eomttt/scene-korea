@@ -5,7 +5,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, MapPin, Clock3, Footprints } from "lucide-react";
 import { dramaRoutes, getDramaRoute } from "@/domains/drama/utils/drama-routes";
-import { AdSlot } from "@/domains/advertising/components/AdSlot";
 import { DramaCard } from "@/domains/drama/components/DramaCard";
 import { CollectionReturnLink } from "@/domains/drama/components/CollectionReturnLink";
 import { RelatedCollection } from "@/domains/drama/components/RelatedCollection";
@@ -53,6 +52,6 @@ export default async function StoryPage({ params }: PageProps) {
     {guide ? <p className="guide-return"><Link href={`/filming-locations/${guide.slug}`} className="text-link">Compare {guide.title} filming-location routes <ArrowUpRight size={15} aria-hidden="true" /></Link></p> : <p className="guide-return"><Link href="/filming-locations" className="text-link">Explore filming locations from more dramas and films <ArrowUpRight size={15} aria-hidden="true" /></Link></p>}
     {relatedRoutes.length ? <section className="related-stories"><div className="section-heading"><h2>Another story from {route.title}</h2></div><Suspense fallback={<div className="drama-grid">{relatedRoutes.map((story) => <DramaCard key={story.id} route={dramaRouteToCard(story)} />)}</div>}><RelatedCollection routes={relatedRoutes.map(dramaRouteToCard)} /></Suspense></section> : null}
     <section className="request-banner compact"><div><h2>Missing your favourite scene?</h2><p>Help us add another moment from {route.title}.</p></div><Link className="button" href={`/request?type=scene&story=${route.id}`}>Request a scene <ArrowUpRight size={17} aria-hidden="true" /></Link></section>
-    <p className="research-note">Location references checked {checkedDate}. Opening hours and access can change.</p><AdSlot />
+    <p className="research-note">Location references checked {checkedDate}. Opening hours and access can change.</p>
   </article>;
 }

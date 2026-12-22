@@ -1,6 +1,6 @@
 # Practical visit plans checked on 6 October 2026
 
-These notes support the 12 entries in `src/domains/drama/data/visit-plans.json`. The guides add a usable local sequence, arrival decisions, cost categories, access limits and a bad-weather decision to existing scene descriptions. They do not claim firsthand visits or guarantee AdSense approval.
+These notes support the 12 entries in `src/domains/drama/data/visit-plans.json`. The guides add a usable local sequence, arrival decisions, cost categories, access limits and a bad-weather decision to existing scene descriptions. They do not claim firsthand visits.
 
 ## Evidence and estimates
 

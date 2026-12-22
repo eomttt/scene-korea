@@ -4,7 +4,7 @@ import { getPageMetadata } from "@/common/utils/seo";
 
 export const metadata: Metadata = getPageMetadata({
   title: "Privacy: Saved Routes, Analytics & Requests | Scene Korea",
-  description: "Read how Scene Korea uses browser storage, Vercel Web Analytics and optional scene requests, with information about external services.",
+  description: "Read how Scene Korea uses browser storage, Vercel Web Analytics, travel affiliate links and optional scene requests, with information about external services.",
   path: "/privacy",
 });
 
@@ -13,7 +13,7 @@ export default function PrivacyPage() {
     <p className="eyebrow">Last updated 22 December 2026</p><h1>Privacy</h1>
     <h2>Browsing the collection</h2>
     <p>You can browse without an account. Search terms and filters appear in the page URL so you can return to the same results. They may be included in hosting request logs and in links you share.</p>
-    <p>We do not request your location. External map and reference links open the provider’s website, which has its own privacy policy.</p>
+    <p>We do not request your location. External map, booking and reference links open the provider’s website, which has its own privacy policy.</p>
     <h2>Your saved routes</h2>
     <p>Bookmarks are stored in this browser’s local storage and are not sent to our server. You can remove them on the Saved page or clear this site’s browser data. They do not sync across browsers or devices.</p>
     <h2>Your place in the collection</h2>
@@ -25,6 +25,9 @@ export default function PrivacyPage() {
     <h2>Hosting and verification</h2>
     <p>Vercel hosts the deployed website and may process technical request information to serve pages and maintain security. Vercel BotID checks browser signals to help reject automated submissions.</p>
     <p>If separately enabled, Cloudflare Turnstile provides an additional verification challenge. The verification token is checked on our server and is not sent to Slack.</p>
+    <h2>Travel affiliate links</h2>
+    <p>Story and title-guide pages may include outbound links to travel partners such as Klook, GetYourGuide and Trip.com for tours, tickets, guided days, hotels and transport near a route. These are travel booking referrals only. Scene Korea remains an independent fan guide and is not affiliated with the dramas, films, studios, broadcasters or tourism organizations featured in the collection.</p>
+    <p>When Travelpayouts Drive is enabled, a third-party script may set a referral cookie or similar technology so clicks on supported partner links can be attributed. Partners process any booking you make under their own privacy policies. You can disable the Drive script with environment configuration on our side; clearing site data in your browser removes cookies this site’s scripts have set.</p>
     <h2>Visitor analytics</h2>
     <p>We use Vercel Web Analytics on the production site to understand page visits, referring websites, countries, devices and browsers. It provides aggregate visitor statistics without analytics cookies.</p>
     <p>We remove query parameters and URL fragments from page URLs before sending them to analytics. This integration does not send request form content or your saved routes. Read <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer">how Vercel Web Analytics handles data</a>.</p>

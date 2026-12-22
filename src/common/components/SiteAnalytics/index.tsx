@@ -1,14 +1,19 @@
-"use client";
+import Script from "next/script";
 
-import { Analytics, type BeforeSendEvent } from "@vercel/analytics/next";
-
-function stripPageQuery(event: BeforeSendEvent) {
-  const url = new URL(event.url);
-  url.search = "";
-  url.hash = "";
-  return { ...event, url: url.href };
-}
-
+/**
+ * Cloudflare Web Analytics beacon. Loads only when NEXT_PUBLIC_CF_BEACON_TOKEN is set.
+ * No-op when the token is unset (local / preview without analytics).
+ */
 export function SiteAnalytics() {
-  return <Analytics beforeSend={stripPageQuery} />;
+  const token = process.env.NEXT_PUBLIC_CF_BEACON_TOKEN?.trim();
+  if (!token) return null;
+
+  return (
+    <Script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      strategy="afterInteractive"
+      data-cf-beacon={JSON.stringify({ token, spa: true })}
+    />
+  );
 }

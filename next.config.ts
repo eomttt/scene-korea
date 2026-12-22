@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { withBotId } from "botid/next/config";
 import { productionSiteUrl } from "./src/common/utils/site-url";
+import { getDeploymentEnv, isVercelRuntime } from "./src/common/utils/deployment-env";
 import imageAssets from "./src/domains/drama/data/image-assets.json";
 import approvedImages from "./src/domains/drama/data/approved-images.json";
 
@@ -9,7 +10,14 @@ const publishedImageAssets = Object.entries(imageAssets).filter(([id]) => approv
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Inlined at build time so instrumentation-client can enable BotID only on Vercel.
+  env: {
+    NEXT_PUBLIC_ENABLE_BOTID: isVercelRuntime() ? "true" : "false",
+  },
   images: {
+    // Cloudflare Images transformations are paid. On Workers we serve remote Blob
+    // URLs as-is (free). Vercel keeps next/image optimization.
+    unoptimized: !isVercelRuntime(),
     // Next.js accepts at most 50 patterns; new reviewed uploads share this prefix.
     remotePatterns: [
       new URL("https://d9cx37rhzrr61yso.public.blob.vercel-storage.com/images/licensed-*.webp"),
@@ -24,7 +32,7 @@ const nextConfig: NextConfig = {
     }));
   },
   async redirects() {
-    if (process.env.VERCEL_ENV !== "production") return [];
+    if (getDeploymentEnv() !== "production") return [];
     return ["scene-korea-mauve.vercel.app", "scene-korea-hyuntae-eoms-projects.vercel.app", "scene-korea-git-main-hyuntae-eoms-projects.vercel.app"].map((host) => {
       const has: { type: "host"; value: string }[] = [{ type: "host", value: host.replaceAll(".", "\\.") }];
       return { source: "/:path*", has, destination: `${productionSiteUrl}/:path*`, permanent: true };
@@ -39,4 +47,9 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default withBotId(nextConfig);
+// BotID config wrapper is Vercel-only; OpenNext builds skip it.
+const config = isVercelRuntime() ? withBotId(nextConfig) : nextConfig;
+export default config;
+
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+initOpenNextCloudflareForDev();

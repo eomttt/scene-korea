@@ -1,0 +1,9 @@
+# Copy to .dev.vars for `opennextjs-cloudflare preview` / wrangler.
+# Do not commit .dev.vars.
+NEXTJS_ENV=development
+APP_ENV=development
+NEXT_PUBLIC_SITE_URL=http://localhost:8787
+SLACK_FEEDBACK_WEBHOOK_URL=
+NEXT_PUBLIC_TURNSTILE_SITE_KEY=
+TURNSTILE_SECRET_KEY=
+NEXT_PUBLIC_CF_BEACON_TOKEN=

@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { feedbackSchema, type Feedback } from "./feedback-schema";
+import { isProductionDeployment, isVercelRuntime } from "@/common/utils/deployment-env";
 
 const maxBodyBytes = 12_000;
 const verificationSchema = z.object({ success: z.boolean(), hostname: z.string().optional(), action: z.string().optional() });
@@ -13,10 +14,17 @@ function getWebhookUrl() {
   } catch { return null; }
 }
 
+function hasTurnstileKeys() {
+  const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
+  return Boolean(siteKey && process.env.TURNSTILE_SECRET_KEY);
+}
+
 export function getFeedbackAvailability() {
   const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
-  const hasChallenge = Boolean(siteKey && process.env.TURNSTILE_SECRET_KEY);
-  return { available: Boolean(getWebhookUrl()), siteKey: hasChallenge ? siteKey : "" };
+  const hasChallenge = hasTurnstileKeys();
+  // Cloudflare has no BotID — Turnstile keys are required for the request box to open.
+  const available = Boolean(getWebhookUrl()) && (isVercelRuntime() || hasChallenge);
+  return { available, siteKey: hasChallenge ? siteKey : "" };
 }
 
 export function buildSlackMessage(feedback: Feedback) {
@@ -76,8 +84,10 @@ export async function handleFeedback(request: Request, verifyBrowser?: () => Pro
   const { available, siteKey } = getFeedbackAvailability();
   if (!available || !webhook) return reply("The request box isn’t open yet. Please come back soon.", 503);
 
-  const production = process.env.VERCEL_ENV === "production" || process.env.NODE_ENV === "production";
-  if (production && !verifyBrowser) return reply("Verification is unavailable. Please try again later.", 503);
+  const production = isProductionDeployment() || process.env.NODE_ENV === "production";
+  // Vercel relies on BotID (verifyBrowser). Cloudflare relies on Turnstile (siteKey).
+  if (production && !verifyBrowser && !siteKey) return reply("Verification is unavailable. Please try again later.", 503);
+  if (production && !isVercelRuntime() && !siteKey) return reply("Verification is unavailable. Please try again later.", 503);
   if (verifyBrowser) {
     try {
       if (!await verifyBrowser()) return reply("We couldn’t verify this browser. Please reload the page and try again.", 403);

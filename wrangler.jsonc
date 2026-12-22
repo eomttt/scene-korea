@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "scene-korea",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-22",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "upload_source_maps": true,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "scene-korea"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "APP_ENV": "production",
+    "NEXT_PUBLIC_SITE_URL": "https://www.scene-trip.com",
+    "NEXT_PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAG7_iDDQaU-F6U1x",
+    "NEXT_PUBLIC_CF_BEACON_TOKEN": "c97e5769e9414f73a3e3eb609b178d63",
+    "GOOGLE_SITE_VERIFICATION": "nr7ugH1Wx63tdGMLEE3mb0_MVAGx4Ra3W3tKYmuJGeU"
+  }
+}

@@ -79,15 +79,23 @@ await mkdir(outDir, { recursive: true });
 
 const reviewed = {};
 const approvedEntries = [];
-const usedFiles = new Set();
+const usedFiles = new Map(); // Commons file -> first routeId
 
 for (const [routeId, slides] of Object.entries(curated.routes)) {
-  if (slides.length !== 3) throw new Error(`${routeId}: expected 3 slides, got ${slides.length}`);
+  if (slides.length > 5) throw new Error(`${routeId}: expected at most 5 slides, got ${slides.length}`);
   const gallery = [];
 
+  if (!slides.length) {
+    console.log(`GAP ${routeId}: 0 verified stop-matched photos (itinerary cover)`);
+    continue;
+  }
+
   for (const slide of slides) {
-    if (usedFiles.has(slide.file)) throw new Error(`Duplicate Commons file across routes: ${slide.file}`);
-    usedFiles.add(slide.file);
+    if (usedFiles.has(slide.file)) {
+      console.warn(`REUSE ${slide.file}: first used on ${usedFiles.get(slide.file)}, also ${routeId}`);
+    } else {
+      usedFiles.set(slide.file, routeId);
+    }
 
     const { title, info } = await commonsImageInfo(slide.file);
     const meta = info.extmetadata || {};

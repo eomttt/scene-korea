@@ -23,8 +23,6 @@
 
 ## Phase 1 local WebP galleries (2026-12-24)
 
-All 19 newly added route IDs now have **3 reviewed local WebP photographs each** (57 files) under `public/images/tours/`, registered in `approved-images.json` with an `images[]` gallery. Provenance: `docs/reviewed-image-assets-phase1.json` and `docs/phase1-image-carousel-notes.md`.
+Stop-matched only: **15 / 19** expansion routes have verified local WebP galleries (**35 files**, not 57) under `public/images/tours/`, registered in `approved-images.json` with an `images[]` gallery. Four routes stay on the itinerary cover (0 photos) rather than padding with wrong landmarks. Provenance + verification table: `docs/reviewed-image-assets-phase1.json` and `docs/phase1-image-carousel-notes.md`.
 
-Original 100 tours keep their single Vercel Blob photographs (carousel chrome hidden when `images.length <= 1`). Phase 2 will expand those in batches.
-
-Honest substitutions called out in captions/notes include: unnamed XO Kitty Hanaro Mart → Dongdaemun shopping streets; Secret Forest → Gotjawal forest; Gosanjeong pavilion → Andong Woryeonggyo / riverside pavilion scenery; Chungmu-dong Coastal Market → nearby Jagalchi market atmosphere; Inha Biryong Tower / lake → Songdo street scenery.
+Original 100 tours keep their single Vercel Blob photographs (carousel chrome hidden when `images.length <= 1`). Phase 2 will expand those in batches under the same accuracy bar.

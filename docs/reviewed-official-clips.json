@@ -3,6 +3,117 @@
   "method": "YouTube oEmbed + thumbnail HTTP check; official broadcaster/platform/distributor channels only",
   "clips": [
     {
+      "id": "KFS4_qevE7M",
+      "videoId": "KFS4_qevE7M",
+      "watchUrl": "https://www.youtube.com/watch?v=KFS4_qevE7M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KFS4_qevE7M/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "20th Century Girl | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "20th Century Girl",
+      "routeIds": [
+        "twentieth-century-gyeongju-school-trip"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "50kLmhGpt1s",
+      "videoId": "50kLmhGpt1s",
+      "watchUrl": "https://www.youtube.com/watch?v=50kLmhGpt1s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/50kLmhGpt1s/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Alchemy of Souls | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Alchemy of Souls",
+      "routeIds": [
+        "alchemy-return"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "fgLukZZVAyQ",
+      "videoId": "fgLukZZVAyQ",
+      "watchUrl": "https://www.youtube.com/watch?v=fgLukZZVAyQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fgLukZZVAyQ/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM Global",
+      "channelUrl": "https://www.youtube.com/@CJENM_Global",
+      "title": "Another Miss Oh | Official Trailer | CJ ENM",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Another Miss Oh",
+      "routeIds": [
+        "another-oh-songdo-lonely-walk"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "D1D9YCP6ucY",
+      "videoId": "D1D9YCP6ucY",
+      "watchUrl": "https://www.youtube.com/watch?v=D1D9YCP6ucY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/D1D9YCP6ucY/sddefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "sddefault",
+      "channelName": "Lotte Entertainment (International)",
+      "channelUrl": "https://www.youtube.com/@LotteINTL",
+      "title": "Architecture 101 | Official Main Trailer | INTL",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Architecture 101",
+      "routeIds": [
+        "architecture-seoul-first-love"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "tmeOjFno6Do",
+      "videoId": "tmeOjFno6Do",
+      "watchUrl": "https://www.youtube.com/watch?v=tmeOjFno6Do",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tmeOjFno6Do/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Marvel Entertainment",
+      "channelUrl": "https://www.youtube.com/@marvel",
+      "title": "Marvel's \"Avengers: Age of Ultron\" - Teaser Trailer (OFFICIAL)",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Avengers: Age of Ultron",
+      "routeIds": [
+        "avengers-gangnam-motorcycle-chase",
+        "avengers-sangam-quinjet",
+        "avengers-sevit-lab"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "xjDjIWPwcPU",
+      "videoId": "xjDjIWPwcPU",
+      "watchUrl": "https://www.youtube.com/watch?v=xjDjIWPwcPU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xjDjIWPwcPU/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Marvel Entertainment",
+      "channelUrl": "https://www.youtube.com/@marvel",
+      "title": "Marvel Studios' Black Panther - Official Trailer",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Black Panther",
+      "routeIds": [
+        "black-panther-gwangalli-night",
+        "black-panther-jagalchi-pursuit"
+      ],
+      "batch": 2
+    },
+    {
       "id": "AKovyWZKBpw",
       "videoId": "AKovyWZKBpw",
       "watchUrl": "https://www.youtube.com/watch?v=AKovyWZKBpw",
@@ -21,6 +132,24 @@
       ]
     },
     {
+      "id": "vm3B-fDc9Xw",
+      "videoId": "vm3B-fDc9Xw",
+      "watchUrl": "https://www.youtube.com/watch?v=vm3B-fDc9Xw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/vm3B-fDc9Xw/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "NEON",
+      "channelUrl": "https://www.youtube.com/@neonrated",
+      "title": "BROKER - Official Trailer",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Broker",
+      "routeIds": [
+        "broker-jeonpo-first-choice"
+      ],
+      "batch": 2
+    },
+    {
       "id": "M-PHcxPyasA",
       "videoId": "M-PHcxPyasA",
       "watchUrl": "https://www.youtube.com/watch?v=M-PHcxPyasA",
@@ -34,7 +163,8 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Business Proposal",
       "routeIds": [
-        "business-proposal-date"
+        "business-proposal-date",
+        "business-proposal-jayu-promise"
       ]
     },
     {
@@ -87,8 +217,63 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Crash Landing on You",
       "routeIds": [
-        "cloy"
+        "cloy",
+        "cloy-yeongwol-first-flight"
       ]
+    },
+    {
+      "id": "i50tT8n9fp8",
+      "videoId": "i50tT8n9fp8",
+      "watchUrl": "https://www.youtube.com/watch?v=i50tT8n9fp8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/i50tT8n9fp8/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM Movie",
+      "channelUrl": "https://www.youtube.com/@CJENMMOVIE",
+      "title": "2022년 가장 매혹적인 만남, 박찬욱 감독 [헤어질 결심] 1차 예고편",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Decision to Leave",
+      "routeIds": [
+        "decision-to-leave-chase"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "yz7pqgrkatc",
+      "videoId": "yz7pqgrkatc",
+      "watchUrl": "https://www.youtube.com/watch?v=yz7pqgrkatc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yz7pqgrkatc/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "KBS Drama Classic",
+      "channelUrl": "https://www.youtube.com/@kbsdramaclassic",
+      "title": "‘ 태양의 후예 ’ 송혜교x송중기 1차 메인예고편 대공개! ㅣ KBS방송",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Descendants of the Sun",
+      "routeIds": [
+        "descendants-taebaek-uruk"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "l4V6VOFOBJ0",
+      "videoId": "l4V6VOFOBJ0",
+      "watchUrl": "https://www.youtube.com/watch?v=l4V6VOFOBJ0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/l4V6VOFOBJ0/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "SBS",
+      "channelUrl": "https://www.youtube.com/@SBSNOW",
+      "title": "SBS [낭만닥터 김사부] - 1차 티저",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Dr. Romantic",
+      "routeIds": [
+        "romantic-pocheon-doldam-doorstep"
+      ],
+      "batch": 2
     },
     {
       "id": "x4W9cq3O3nE",
@@ -109,6 +294,24 @@
       ]
     },
     {
+      "id": "HfBEkRL06js",
+      "videoId": "HfBEkRL06js",
+      "watchUrl": "https://www.youtube.com/watch?v=HfBEkRL06js",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HfBEkRL06js/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "Encounter [티저] 송혜교x박보검, 서로에게 스며드는 둘 [남자친구]",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Encounter",
+      "routeIds": [
+        "encounter-hongje-last-date"
+      ],
+      "batch": 2
+    },
+    {
       "id": "MxeXECe2t-c",
       "videoId": "MxeXECe2t-c",
       "watchUrl": "https://www.youtube.com/watch?v=MxeXECe2t-c",
@@ -126,6 +329,24 @@
       ]
     },
     {
+      "id": "LKGAhuJC01s",
+      "videoId": "LKGAhuJC01s",
+      "watchUrl": "https://www.youtube.com/watch?v=LKGAhuJC01s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LKGAhuJC01s/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "KBS WORLD TV",
+      "channelUrl": "https://www.youtube.com/@kbsworldtv",
+      "title": "Fight For My Way | 쌈마이웨이 [Trailer Ver.1ㅣKBS WORLD TV]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Fight for My Way",
+      "routeIds": [
+        "fight-hocheon-rooftop"
+      ],
+      "batch": 2
+    },
+    {
       "id": "GIAnKeKXzGU",
       "videoId": "GIAnKeKXzGU",
       "watchUrl": "https://www.youtube.com/watch?v=GIAnKeKXzGU",
@@ -139,7 +360,10 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Goblin",
       "routeIds": [
-        "goblin"
+        "goblin",
+        "goblin-incheon-summons",
+        "goblin-seoul-walls",
+        "goblin-yongdap-fateful-meeting"
       ]
     },
     {
@@ -156,7 +380,8 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Hometown Cha-Cha-Cha",
       "routeIds": [
-        "hometown"
+        "hometown",
+        "hometown-wolpo-first-meeting"
       ]
     },
     {
@@ -173,24 +398,8 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Hotel del Luna",
       "routeIds": [
-        "hotel-del-luna-memories"
-      ]
-    },
-    {
-      "id": "NeaHNQJ1kCo",
-      "videoId": "NeaHNQJ1kCo",
-      "watchUrl": "https://www.youtube.com/watch?v=NeaHNQJ1kCo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NeaHNQJ1kCo/maxresdefault.jpg",
-      "thumbnailStatus": 200,
-      "thumbnailVariant": "maxresdefault",
-      "channelName": "Netflix K-Content",
-      "channelUrl": "https://www.youtube.com/@netflixkcontent",
-      "title": "Itaewon Class | Official Trailer | Netflix [ENG SUB]",
-      "clipType": "trailer",
-      "verifiedAt": "2026-12-24",
-      "workTitle": "Itaewon Class",
-      "routeIds": [
-        "itaewon"
+        "hotel-del-luna-memories",
+        "hotel-del-luna-mokpo-front-door"
       ]
     },
     {
@@ -207,7 +416,27 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "It’s Okay to Not Be Okay",
       "routeIds": [
-        "okay"
+        "okay",
+        "okay-incheon-first-impressions"
+      ]
+    },
+    {
+      "id": "NeaHNQJ1kCo",
+      "videoId": "NeaHNQJ1kCo",
+      "watchUrl": "https://www.youtube.com/watch?v=NeaHNQJ1kCo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NeaHNQJ1kCo/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Itaewon Class | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Itaewon Class",
+      "routeIds": [
+        "itaewon",
+        "itaewon-finally-us",
+        "itaewon-yiseo-stairs-rooftop"
       ]
     },
     {
@@ -224,7 +453,8 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "King the Land",
       "routeIds": [
-        "king-the-land-jeju"
+        "king-the-land-jeju",
+        "king-the-land-parnas-lobby"
       ]
     },
     {
@@ -241,6 +471,7 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Kingdom",
       "routeIds": [
+        "kingdom-mungyeong-gates",
         "kingdom-palace"
       ]
     },
@@ -263,6 +494,60 @@
       ]
     },
     {
+      "id": "IWpBGln6bNk",
+      "videoId": "IWpBGln6bNk",
+      "watchUrl": "https://www.youtube.com/watch?v=IWpBGln6bNk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IWpBGln6bNk/sddefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "sddefault",
+      "channelName": "플러스엠 엔터테인먼트",
+      "channelUrl": "https://www.youtube.com/@plusm_entertainment",
+      "title": "[리틀포레스트] 메인 예고편",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Little Forest",
+      "routeIds": [
+        "little-forest-gunwi-homecoming"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "5VPwCGe9S5c",
+      "videoId": "5VPwCGe9S5c",
+      "watchUrl": "https://www.youtube.com/watch?v=5VPwCGe9S5c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5VPwCGe9S5c/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "플러스엠 엔터테인먼트",
+      "channelUrl": "https://www.youtube.com/@plusm_entertainment",
+      "title": "[대도시의 사랑법] 공식 1차 예고편",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Love in the Big City",
+      "routeIds": [
+        "love-in-the-big-city-seoul"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "ej7lhHnFYEI",
+      "videoId": "ej7lhHnFYEI",
+      "watchUrl": "https://www.youtube.com/watch?v=ej7lhHnFYEI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ej7lhHnFYEI/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "KBS WORLD TV",
+      "channelUrl": "https://www.youtube.com/@kbsworldtv",
+      "title": "(Teaser Ver.1) Love in the Moonlight | KBS WORLD TV",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Love in the Moonlight",
+      "routeIds": [
+        "moonlight-suwon-palace-days"
+      ],
+      "batch": 2
+    },
+    {
       "id": "C3TpiZndAOo",
       "videoId": "C3TpiZndAOo",
       "watchUrl": "https://www.youtube.com/watch?v=C3TpiZndAOo",
@@ -280,6 +565,24 @@
       ]
     },
     {
+      "id": "EHZjbrNmXIg",
+      "videoId": "EHZjbrNmXIg",
+      "watchUrl": "https://www.youtube.com/watch?v=EHZjbrNmXIg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EHZjbrNmXIg/sddefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "sddefault",
+      "channelName": "KBS 한국방송",
+      "channelUrl": "https://www.youtube.com/@1004KBS",
+      "title": "LoveRain Trailer 40Seconds.wmv ㅣ KBS방송",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Love Rain",
+      "routeIds": [
+        "love-rain-daegu-three-seconds"
+      ],
+      "batch": 2
+    },
+    {
       "id": "5kk0dYa8Ccc",
       "videoId": "5kk0dYa8Ccc",
       "watchUrl": "https://www.youtube.com/watch?v=5kk0dYa8Ccc",
@@ -293,7 +596,9 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Lovely Runner",
       "routeIds": [
-        "lovely"
+        "lovely",
+        "lovely-bukchon-future",
+        "lovely-sapgyoho-second-ride"
       ]
     },
     {
@@ -314,6 +619,42 @@
       ]
     },
     {
+      "id": "hHpPw3F7FfE",
+      "videoId": "hHpPw3F7FfE",
+      "watchUrl": "https://www.youtube.com/watch?v=hHpPw3F7FfE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hHpPw3F7FfE/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "미생 - 1차 티저 (엘리베이터)",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Misaeng: Incomplete Life",
+      "routeIds": [
+        "misaeng-seoul-square-first-day"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "FDmU_lRxmH8",
+      "videoId": "FDmU_lRxmH8",
+      "watchUrl": "https://www.youtube.com/watch?v=FDmU_lRxmH8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FDmU_lRxmH8/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "SBS",
+      "channelUrl": "https://www.youtube.com/@SBSNOW",
+      "title": "SBS [달의 연인-보보경심 려] - 2차 티저",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Moon Lovers: Scarlet Heart Ryeo",
+      "routeIds": [
+        "moon-lovers-pocheon-crossing-time"
+      ],
+      "batch": 2
+    },
+    {
       "id": "rPJSo4fhtRU",
       "videoId": "rPJSo4fhtRU",
       "watchUrl": "https://www.youtube.com/watch?v=rPJSo4fhtRU",
@@ -327,8 +668,45 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Mr. Sunshine",
       "routeIds": [
+        "mr-sunshine-andong-lets-love",
         "mr-sunshine-hanseong"
       ]
+    },
+    {
+      "id": "D-bAfFqvxZg",
+      "videoId": "D-bAfFqvxZg",
+      "watchUrl": "https://www.youtube.com/watch?v=D-bAfFqvxZg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/D-bAfFqvxZg/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "My Demon | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "My Demon",
+      "routeIds": [
+        "my-demon-ordinary-date"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "FQEm4dPZsNo",
+      "videoId": "FQEm4dPZsNo",
+      "watchUrl": "https://www.youtube.com/watch?v=FQEm4dPZsNo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FQEm4dPZsNo/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "My Liberation Notes | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "My Liberation Notes",
+      "routeIds": [
+        "liberation-seonghwan-small-moments"
+      ],
+      "batch": 2
     },
     {
       "id": "8452AW5GIjM",
@@ -344,8 +722,99 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "My Love from the Star",
       "routeIds": [
+        "my-love-star-petite-france-kiss",
         "my-love-star-seoul"
       ]
+    },
+    {
+      "id": "3UAgiKj3_nA",
+      "videoId": "3UAgiKj3_nA",
+      "watchUrl": "https://www.youtube.com/watch?v=3UAgiKj3_nA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3UAgiKj3_nA/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "tvN 수목드라마 나의 아저씨 레거시 티저 공개! 나의 아저씨 티져",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "My Mister",
+      "routeIds": [
+        "my-mister-yongsan-walk"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "kyMxjKQE_Mg",
+      "videoId": "kyMxjKQE_Mg",
+      "watchUrl": "https://www.youtube.com/watch?v=kyMxjKQE_Mg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kyMxjKQE_Mg/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix Malaysia",
+      "channelUrl": "https://www.youtube.com/@NetflixMY",
+      "title": "Navillera | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Navillera",
+      "routeIds": [
+        "navillera-seoul-remember"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "xJCTxUuu3js",
+      "videoId": "xJCTxUuu3js",
+      "watchUrl": "https://www.youtube.com/watch?v=xJCTxUuu3js",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xJCTxUuu3js/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Nevertheless, | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Nevertheless",
+      "routeIds": [
+        "nevertheless-sol-jiwan"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "A2sD18Xw7bE",
+      "videoId": "A2sD18Xw7bE",
+      "watchUrl": "https://www.youtube.com/watch?v=A2sD18Xw7bE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/A2sD18Xw7bE/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM",
+      "channelUrl": "https://www.youtube.com/@CJENM_IntlFilmBusiness",
+      "title": "ODE TO MY FATHER - Official Int'l Main Trailer",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Ode to My Father",
+      "routeIds": [
+        "ode-to-father-busan-kept-promise"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "tAaBkFChaRg",
+      "videoId": "tAaBkFChaRg",
+      "watchUrl": "https://www.youtube.com/watch?v=tAaBkFChaRg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tAaBkFChaRg/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "NEON",
+      "channelUrl": "https://www.youtube.com/@neonrated",
+      "title": "OLDBOY - Official Trailer",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Oldboy",
+      "routeIds": [
+        "oldboy-choryang-dumpling-clue"
+      ],
+      "batch": 2
     },
     {
       "id": "p_dDoDQ8u94",
@@ -361,8 +830,83 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Our Beloved Summer",
       "routeIds": [
-        "summer"
+        "summer",
+        "summer-onbit-documentary-retreat"
       ]
+    },
+    {
+      "id": "1C7Nph5gFxQ",
+      "videoId": "1C7Nph5gFxQ",
+      "watchUrl": "https://www.youtube.com/watch?v=1C7Nph5gFxQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1C7Nph5gFxQ/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Our Blues | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Our Blues",
+      "routeIds": [
+        "our-blues-hallim-hearts"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "O1r5XXJOYNA",
+      "videoId": "O1r5XXJOYNA",
+      "watchUrl": "https://www.youtube.com/watch?v=O1r5XXJOYNA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/O1r5XXJOYNA/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Apple TV",
+      "channelUrl": "https://www.youtube.com/@AppleTV",
+      "title": "Pachinko — Official Trailer | Apple TV",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Pachinko",
+      "routeIds": [
+        "pachinko-homecoming"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "isOGD_7hNIY",
+      "videoId": "isOGD_7hNIY",
+      "watchUrl": "https://www.youtube.com/watch?v=isOGD_7hNIY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/isOGD_7hNIY/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "NEON",
+      "channelUrl": "https://www.youtube.com/@neonrated",
+      "title": "PARASITE - Official Trailer – In Theaters 10.11.2019",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Parasite",
+      "routeIds": [
+        "parasite-first-job",
+        "parasite-noryangjin-pizza-scheme",
+        "parasite-rain"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "kA244xewjcI",
+      "videoId": "kA244xewjcI",
+      "watchUrl": "https://www.youtube.com/watch?v=kA244xewjcI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kA244xewjcI/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "A24",
+      "channelUrl": "https://www.youtube.com/@A24",
+      "title": "Past Lives | Official Trailer HD | A24",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Past Lives",
+      "routeIds": [
+        "past-lives-gwacheon-memory"
+      ],
+      "batch": 2
     },
     {
       "id": "Gg2D8zrzlOA",
@@ -378,6 +922,8 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Queen of Tears",
       "routeIds": [
+        "queen-irwol-rooftop-garden",
+        "queen-mungyeong-goodbyes",
         "queen-of-tears-seoul"
       ]
     },
@@ -399,21 +945,58 @@
       ]
     },
     {
-      "id": "oqxAJKy0ii4",
-      "videoId": "oqxAJKy0ii4",
-      "watchUrl": "https://www.youtube.com/watch?v=oqxAJKy0ii4",
-      "thumbnailUrl": "https://i.ytimg.com/vi/oqxAJKy0ii4/maxresdefault.jpg",
+      "id": "zjeXZEtEI2A",
+      "videoId": "zjeXZEtEI2A",
+      "watchUrl": "https://www.youtube.com/watch?v=zjeXZEtEI2A",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zjeXZEtEI2A/maxresdefault.jpg",
       "thumbnailStatus": 200,
       "thumbnailVariant": "maxresdefault",
-      "channelName": "Netflix",
-      "channelUrl": "https://www.youtube.com/@Netflix",
-      "title": "Squid Game | Official Trailer | Netflix",
+      "channelName": "Netflix Philippines",
+      "channelUrl": "https://www.youtube.com/@netflixph",
+      "title": "Romance is a Bonus Book | Official Trailer [HD] | Netflix",
       "clipType": "trailer",
       "verifiedAt": "2026-12-24",
-      "workTitle": "Squid Game",
+      "workTitle": "Romance Is a Bonus Book",
       "routeIds": [
-        "squid"
-      ]
+        "romance-bonus-recognition"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "m01e07jGzl0",
+      "videoId": "m01e07jGzl0",
+      "watchUrl": "https://www.youtube.com/watch?v=m01e07jGzl0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/m01e07jGzl0/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "MBCdrama",
+      "channelUrl": "https://www.youtube.com/@mbc_drama",
+      "title": "[Teaser] 황정음, 박서준, 고준희, 최시원의 '그녀는 예뻤다' 9월 16일 첫 방송",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "She Was Pretty",
+      "routeIds": [
+        "she-pretty-seochon"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "srvL8tPKlo4",
+      "videoId": "srvL8tPKlo4",
+      "watchUrl": "https://www.youtube.com/watch?v=srvL8tPKlo4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/srvL8tPKlo4/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "JTBC Drama",
+      "channelUrl": "https://www.youtube.com/@JTBCdrama",
+      "title": "[티저 1] 누나, 내가 내일 밥 사달라면 사주나…? - 밥 잘 사주는 예쁜 누나",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Something in the Rain",
+      "routeIds": [
+        "something-rain-seochon"
+      ],
+      "batch": 2
     },
     {
       "id": "Ed1sGgHUo88",
@@ -433,6 +1016,59 @@
       ]
     },
     {
+      "id": "oqxAJKy0ii4",
+      "videoId": "oqxAJKy0ii4",
+      "watchUrl": "https://www.youtube.com/watch?v=oqxAJKy0ii4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oqxAJKy0ii4/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "Squid Game | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Squid Game",
+      "routeIds": [
+        "squid"
+      ]
+    },
+    {
+      "id": "BemKyzbLDDc",
+      "videoId": "BemKyzbLDDc",
+      "watchUrl": "https://www.youtube.com/watch?v=BemKyzbLDDc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BemKyzbLDDc/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Start-Up | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Start-Up",
+      "routeIds": [
+        "startup-dream"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "Hi0gGbiKeUY",
+      "videoId": "Hi0gGbiKeUY",
+      "watchUrl": "https://www.youtube.com/watch?v=Hi0gGbiKeUY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Hi0gGbiKeUY/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "JTBC Drama",
+      "channelUrl": "https://www.youtube.com/@JTBCdrama",
+      "title": "도봉순 넌 킹콩, 아주아주 특별한 땅콩 같은 킹콩♥ - 티저 3 힘쎈여자 도봉순",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Strong Girl Bong-soon",
+      "routeIds": [
+        "strong-girl-first-dates"
+      ],
+      "batch": 2
+    },
+    {
       "id": "o6xbeR_eV5M",
       "videoId": "o6xbeR_eV5M",
       "watchUrl": "https://www.youtube.com/watch?v=o6xbeR_eV5M",
@@ -450,6 +1086,97 @@
       ]
     },
     {
+      "id": "tqVVrTvrI8U",
+      "videoId": "tqVVrTvrI8U",
+      "watchUrl": "https://www.youtube.com/watch?v=tqVVrTvrI8U",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tqVVrTvrI8U/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "The Glory | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "The Glory",
+      "routeIds": [
+        "glory-cheongna-board-of-revenge",
+        "glory-next-move"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "0Zq5fL6BQjw",
+      "videoId": "0Zq5fL6BQjw",
+      "watchUrl": "https://www.youtube.com/watch?v=0Zq5fL6BQjw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0Zq5fL6BQjw/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Magnolia Pictures & Magnet Releasing",
+      "channelUrl": "https://www.youtube.com/@magnoliapics",
+      "title": "The Host - Official Trailer | 4K Restoration in Theaters November 21 + 23 | Directed by Bong Joon Ho",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "The Host",
+      "routeIds": [
+        "host-ichon-final-pursuit"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "N1L1iaFZQ9I",
+      "videoId": "N1L1iaFZQ9I",
+      "watchUrl": "https://www.youtube.com/watch?v=N1L1iaFZQ9I",
+      "thumbnailUrl": "https://i.ytimg.com/vi/N1L1iaFZQ9I/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "The King: Eternal Monarch | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "The King: Eternal Monarch",
+      "routeIds": [
+        "king-between-worlds"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "O2ddIQB2R8c",
+      "videoId": "O2ddIQB2R8c",
+      "watchUrl": "https://www.youtube.com/watch?v=O2ddIQB2R8c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/O2ddIQB2R8c/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "SBS",
+      "channelUrl": "https://www.youtube.com/@SBSNOW",
+      "title": "SBS [푸른 바다의 전설] - 1차 티저",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "The Legend of the Blue Sea",
+      "routeIds": [
+        "blue-sea-seoul-promise"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "2sAe-x2XBH0",
+      "videoId": "2sAe-x2XBH0",
+      "watchUrl": "https://www.youtube.com/watch?v=2sAe-x2XBH0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2sAe-x2XBH0/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Well Go USA Entertainment",
+      "channelUrl": "https://www.youtube.com/@wellgousa",
+      "title": "TRAIN TO BUSAN Official Trailer | Korean Horror | Starring Gong Yoo & Jung Yu-mi | Certified Fresh",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Train to Busan",
+      "routeIds": [
+        "train-to-busan-bujeon-escape"
+      ],
+      "batch": 2
+    },
+    {
       "id": "BhP1eYQ5Pxk",
       "videoId": "BhP1eYQ5Pxk",
       "watchUrl": "https://www.youtube.com/watch?v=BhP1eYQ5Pxk",
@@ -463,6 +1190,7 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "True Beauty",
       "routeIds": [
+        "true-beauty-namhae-seaside-date",
         "true-beauty-secret"
       ]
     },
@@ -484,6 +1212,24 @@
       ]
     },
     {
+      "id": "HdVNf01b5Ac",
+      "videoId": "HdVNf01b5Ac",
+      "watchUrl": "https://www.youtube.com/watch?v=HdVNf01b5Ac",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HdVNf01b5Ac/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM Global",
+      "channelUrl": "https://www.youtube.com/@CJENM_Global",
+      "title": "Twinkling Watermelon | Official English Trailer | CJ ENM",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Twinkling Watermelon",
+      "routeIds": [
+        "watermelon-gangneung-first-guitar"
+      ],
+      "batch": 2
+    },
+    {
       "id": "S12-4mXCNj4",
       "videoId": "S12-4mXCNj4",
       "watchUrl": "https://www.youtube.com/watch?v=S12-4mXCNj4",
@@ -497,7 +1243,9 @@
       "verifiedAt": "2026-12-24",
       "workTitle": "Vincenzo",
       "routeIds": [
-        "vincenzo"
+        "vincenzo",
+        "vincenzo-chungju-riverside-confession",
+        "vincenzo-seongsu-coffee-truce"
       ]
     },
     {
@@ -518,6 +1266,24 @@
       ]
     },
     {
+      "id": "aY8QmExZrlY",
+      "videoId": "aY8QmExZrlY",
+      "watchUrl": "https://www.youtube.com/watch?v=aY8QmExZrlY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aY8QmExZrlY/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Welcome to Samdal-ri | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Welcome to Samdal-ri",
+      "routeIds": [
+        "samdal-seongsan-homecoming"
+      ],
+      "batch": 2
+    },
+    {
       "id": "4ECAaQkNAbc",
       "videoId": "4ECAaQkNAbc",
       "watchUrl": "https://www.youtube.com/watch?v=4ECAaQkNAbc",
@@ -532,8 +1298,45 @@
       "workTitle": "When Life Gives You Tangerines",
       "routeIds": [
         "tangerines-east-jeju-childhood",
-        "tangerines-gochang-canola"
+        "tangerines-gochang-canola",
+        "tangerines-hallim-homecoming"
       ]
+    },
+    {
+      "id": "prl2MXJQSKo",
+      "videoId": "prl2MXJQSKo",
+      "watchUrl": "https://www.youtube.com/watch?v=prl2MXJQSKo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/prl2MXJQSKo/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "When the Camellia Blooms | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "When the Camellia Blooms",
+      "routeIds": [
+        "camellia-ongsan"
+      ],
+      "batch": 2
+    },
+    {
+      "id": "NxVsytgU36M",
+      "videoId": "NxVsytgU36M",
+      "watchUrl": "https://www.youtube.com/watch?v=NxVsytgU36M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NxVsytgU36M/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "SBS",
+      "channelUrl": "https://www.youtube.com/@SBSNOW",
+      "title": "SBS [당신이 잠든 사이에] - 1차 티저",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "While You Were Sleeping",
+      "routeIds": [
+        "sleeping-anguk-dream"
+      ],
+      "batch": 2
     },
     {
       "id": "qkaNg-0RIsM",
@@ -555,15 +1358,59 @@
   ],
   "skipped": [
     {
-      "workTitle": "Love in the Big City",
+      "workTitle": "Winter Sonata",
       "routeIds": [
-        "love-in-the-big-city-seoul"
+        "winter-sonata-nami-first-kiss",
+        "winter-sonata-chuncheon-promise",
+        "winter-sonata-yongpyong-mountain-love"
       ],
-      "reason": "No embeddable trailer found on an allowlisted official distributor/broadcaster channel (candidates were Cinépolis Indonesia theater chain and a fan/clip channel). Deferred to a future batch."
+      "reason": "No embeddable trailer/teaser on an allowlisted official KBS/Netflix/distributor channel (2002-era; fan/anime/Animax uploads only)."
+    },
+    {
+      "workTitle": "Autumn in My Heart",
+      "routeIds": [
+        "autumn-heart-sokcho-near-miss"
+      ],
+      "reason": "No official allowlisted trailer found (fan/compilation/episode clips only)."
+    },
+    {
+      "workTitle": "Boys Over Flowers",
+      "routeIds": [
+        "boys-flowers-daegu-shinhwa"
+      ],
+      "reason": "KBS Drama Classic hosts episode clips only; no official trailer on an allowlisted channel."
+    },
+    {
+      "workTitle": "Coffee Prince",
+      "routeIds": [
+        "coffee-prince-buam-quiet-heart"
+      ],
+      "reason": "No MBC/Netflix official trailer found; remaining hits were fan/foreign broadcaster dubs."
+    },
+    {
+      "workTitle": "Dae Jang Geum",
+      "routeIds": [
+        "dae-jang-geum-jeju-new-calling"
+      ],
+      "reason": "No MBC/Netflix official trailer; Channel K / fan uploads only."
+    },
+    {
+      "workTitle": "Christmas in August",
+      "routeIds": [
+        "christmas-gunsan-photo"
+      ],
+      "reason": "1998 film — no CJ/Lotte/Showbox/Plus M official YouTube trailer located (fan/archive uploads only)."
+    },
+    {
+      "workTitle": "HERO",
+      "routeIds": [
+        "hero-busan-investigation"
+      ],
+      "reason": "2007 Japanese film — Toho/Fuji theatrical trailer not found on an allowlisted official channel (regional promo / non-studio uploads only)."
     }
   ],
   "sharedClipNotes": [
-    "Multiple tours for the same work share one verified official clip when accurate (e.g. KPop Demon Hunters, Tangerines, Can This Love Be Translated?, Dynamite Kiss, Butterfly, Bon Appétit).",
+    "Multiple tours for the same work share one verified official clip when accurate (e.g. KPop Demon Hunters, Tangerines, Can This Love Be Translated?, Dynamite Kiss, Butterfly, Bon Appétit; Batch 2 also shares Goblin / Lovely Runner / Vincenzo / Queen of Tears / Parasite / Avengers / Black Panther / The Glory, etc.).",
     "Squid Game S1 trailer maps to route `squid`; Squid Game Season 2 trailer maps to `squid-s2-jongno-recruiter`."
   ]
 }

@@ -17,6 +17,15 @@ const OFFICIAL_CHANNEL_PREFIXES = [
   "Prime Video",
   "Sony Pictures Animation",
   "ENA",
+  "Apple TV",
+  "A24",
+  "NEON",
+  "Marvel Entertainment",
+  "Well Go USA",
+  "Magnolia",
+  "Lotte Entertainment",
+  "KBS",
+  "플러스엠",
 ];
 
 test("official clips map to published tours with stable embed URLs", () => {

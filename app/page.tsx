@@ -25,6 +25,7 @@ export default function HomePage() {
     </section>
     <DramaCollection routes={dramaRoutes.map(dramaRouteToCollectionItem)} />
     <section className="title-guide-links" aria-labelledby="title-guides-heading"><h2 id="title-guides-heading">One title, more than one day out</h2><p>Compare different filming-location routes from the same drama or film.</p><div>{titleGuides.map((guide) => <Link key={guide.slug} href={`/filming-locations/${guide.slug}`}>{guide.title} filming locations <ArrowUpRight size={14} aria-hidden="true" /></Link>)}</div></section>
+    <section className="title-guide-links" aria-labelledby="region-guides-heading"><h2 id="region-guides-heading">Plan by region or season</h2><p>Jeju day trips, heritage cities and walks that suit blossom or foliage travel.</p><div><Link href="/guides">All region & season guides <ArrowUpRight size={14} aria-hidden="true" /></Link><Link href="/guides/jeju-k-drama-day-trips">Jeju K-drama day trips <ArrowUpRight size={14} aria-hidden="true" /></Link><Link href="/guides/jeonju-gyeongju-heritage">Jeonju & Gyeongju heritage <ArrowUpRight size={14} aria-hidden="true" /></Link><Link href="/guides/cherry-blossom-autumn-walks">Cherry blossom & autumn walks <ArrowUpRight size={14} aria-hidden="true" /></Link></div></section>
     <section className="request-banner"><div><h2>A scene we missed?</h2><p>Send us the title and filming location you want to visit.</p></div><Link href="/request" className="button">Suggest a route <ArrowUpRight size={17} aria-hidden="true" /></Link></section>
   </>;
 }

@@ -470,5 +470,593 @@
         "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400267"
       }
     ]
+  },
+  {
+    "routeId": "squid",
+    "checkedAt": "2026-12-24",
+    "overview": "Keep Season 1’s neighborhood outing inside Ssangmun-dong. Baegun Market and the convenience-store exterior are a short local walk; do not add studio game sets. Plan two to three hours including a market snack break. Times below are editorial allowances.",
+    "arrival": {
+      "heading": "Reach Ssangmun-dong before starting the clock",
+      "text": "Take subway Line 4 to Ssangmun Station and walk toward Baegun Market. Keep the Korean labels 백운시장 and 팔도건어물 available for maps. Confirm the market is open before treating the dried-seafood shop as your first photo stop."
+    },
+    "schedule": [
+      {
+        "label": "First 60–75 minutes · Baegun Market",
+        "text": "Find Paldo Dried Seafood inside the market and photograph the storefront from the aisle only with permission. Leave room for shoppers; this is a working market, not a closed set."
+      },
+      {
+        "label": "Next 45–60 minutes · Transfer to the CU filming site",
+        "text": "Walk or take a short local hop to the Uicheon-ro filming address used for the convenience-store exterior. Compare the pavement view with Season 1 rather than expecting identical outdoor seating."
+      },
+      {
+        "label": "Final 30–45 minutes · Neighborhood buffer",
+        "text": "Use remaining time for a snack or your return to Ssangmun Station. Do not extend the outing toward Daejeon studio grounds—the games were built elsewhere and dismantled."
+      }
+    ],
+    "budget": "Budget for subway fares and any market purchases. No attraction ticket is required for the core exterior stops.",
+    "access": "Ask before photographing staff or customers. The convenience store remains a business; interior drama access is not part of this plan.",
+    "weather": "In rain, keep the market stop short and skip lingering outside the storefront. Night visits are possible but busier streets deserve extra care.",
+    "sources": [
+      {
+        "label": "KTO · Squid Game market and convenience-store locations",
+        "url": "https://english.visitkorea.or.kr/svc/contents/bbsHtmlView.do?menuSn=862&vcontsId=200823"
+      },
+      {
+        "label": "Netflix · Season 2 global reach context",
+        "url": "https://www.netflix.com/tudum/articles/top-10-dec-30-2024"
+      }
+    ]
+  },
+  {
+    "routeId": "squid-s2-jongno-recruiter",
+    "checkedAt": "2026-12-24",
+    "overview": "Follow Season 2’s Recruiter through central Seoul only: Tapgol Park, Jonggak Station and Daerim Sangga. Keep Seogang Bridge for another day. Two to three hours covers respectful park time and subway transfers.",
+    "arrival": {
+      "heading": "Start at Jongno 3-ga or Jonggak",
+      "text": "Seoul Love lists Tapgol Park at Jong-ro 99. Use Jongno 3-ga or Jonggak Station exits and walk. Carry the Korean label 탑골공원 for navigation."
+    },
+    "schedule": [
+      {
+        "label": "First 45–60 minutes · Tapgol Park",
+        "text": "Enter during posted park hours. Remember the Recruiter scene sits inside a historic park used by elders—keep voices low and paths clear."
+      },
+      {
+        "label": "Next 45–60 minutes · Jonggak Station",
+        "text": "Ride or walk into Jonggak Station with a valid fare. Look from public concourses; do not block gates while comparing the Season 2 reunion."
+      },
+      {
+        "label": "Final 45–60 minutes · Daerim Sangga",
+        "text": "Continue to Euljiro 4-ga and the arcade front. Photograph from sidewalks only; electronics shops are open for business."
+      }
+    ],
+    "budget": "Allow subway fares only for the core loop. No park admission fee is part of the published city note; temporary events can change access.",
+    "access": "Tapgol Park hours matter in winter. Station photography must not interfere with operations.",
+    "weather": "In heavy rain, shorten the outdoor park stop and keep the arcade exterior brief.",
+    "sources": [
+      {
+        "label": "Seoul Love · Squid Game Seoul locations",
+        "url": "https://love.seoul.go.kr/articles/10385"
+      }
+    ]
+  },
+  {
+    "routeId": "tangerines-hallim-homecoming",
+    "checkedAt": "2026-12-24",
+    "overview": "Stay on Hallim’s harbor edge: fisheries market to port reunion. Two to three hours is enough if you are already in western Jeju. Island arrival from Jeju City or the airport is separate.",
+    "arrival": {
+      "heading": "Arrive in Hallim before the outing clock",
+      "text": "Visit Jeju links the Hallim fisheries market and port reunion scenes. Use local bus or taxi to Hallim-eup and navigate with 한림수산시장 and 한림항. Confirm same-day market activity."
+    },
+    "schedule": [
+      {
+        "label": "First 60–75 minutes · Hallim Fisheries Market",
+        "text": "Walk the market lanes where Ae-sun’s working day is set. Buy a snack if stalls are open; do not expect every drama storefront to match today’s tenants."
+      },
+      {
+        "label": "Final 60–90 minutes · Hallim Port",
+        "text": "Continue to the harbor for the homecoming shoreline. Leave space for working boats and evening fishers."
+      }
+    ],
+    "budget": "Budget local bus or taxi plus market food. No separate attraction ticket is required for the harbor walk itself.",
+    "access": "Harbor edges can be uneven. Keep clear of working piers unless publicly signed.",
+    "weather": "Wind and spray are common; waterproof layers help even on clear days.",
+    "sources": [
+      {
+        "label": "Visit Jeju · Hallim market and reunion scenes",
+        "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+      }
+    ]
+  },
+  {
+    "routeId": "tangerines-east-jeju-childhood",
+    "checkedAt": "2026-12-24",
+    "overview": "Give East Jeju its own day: Gimnyeong’s haenyeo cove and Seongsan’s silhouette. Four to five hours covers beach time, transfer and an optional peak climb. Do not add the dismantled Andong village set.",
+    "arrival": {
+      "heading": "Base yourself toward Gujwa / Seongsan",
+      "text": "Visit Jeju pins the Delmoondo Gimnyeong beach stretch and Seongsan Ilchulbong. Express buses from Jeju City serve both corridors; a rental car shortens the transfer. Keep 김녕해수욕장 and 성산일출봉 ready in maps."
+    },
+    "schedule": [
+      {
+        "label": "First 90–120 minutes · Gimnyeong Beach",
+        "text": "Walk the public shore and coastal path. Optional haenyeo programs are separate bookings, not part of the filming stroll."
+      },
+      {
+        "label": "Middle 60–90 minutes · Transfer and lunch",
+        "text": "Move toward Seongsan with a meal buffer. Confirm peak opening hours before committing to a climb."
+      },
+      {
+        "label": "Final 90–120 minutes · Seongsan Ilchulbong",
+        "text": "View the cone from the base meadows or buy a ticket to climb. Canola fields nearby are seasonal."
+      }
+    ],
+    "budget": "Budget intercity/island buses or a car day rate, plus Seongsan admission if you climb. Beach access itself is public.",
+    "access": "Peak paths are steep; this plan does not claim a step-free crater route.",
+    "weather": "Morning light favors Seongsan; wind can close exposed sections—obey staff instructions.",
+    "sources": [
+      {
+        "label": "Visit Jeju · When Life Gives You Tangerines locations",
+        "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+      }
+    ]
+  },
+  {
+    "routeId": "tangerines-gochang-canola",
+    "checkedAt": "2026-12-24",
+    "overview": "Treat Gochang’s canola field as a mainland half-day, not a Jeju add-on. Two to three hours on the farm is enough when blossoms are in; travel from Seoul is the larger commitment.",
+    "arrival": {
+      "heading": "Reach Gochang, then the farm",
+      "text": "KoreaRoute places the kiss at Borinara Hagwon Farm in Gongeum-myeon. Intercity buses serve Gochang Bus Terminal; continue by taxi with 보리나라 학원농장. Confirm bloom forecasts before the trip."
+    },
+    "schedule": [
+      {
+        "label": "First 60–90 minutes · Field walk",
+        "text": "Enter visitor paths and walk beyond the gate for open frames. Stay off planted rows."
+      },
+      {
+        "label": "Final 45–60 minutes · Buffer and return",
+        "text": "Use remaining time for photos or the return taxi to Gochang Terminal."
+      }
+    ],
+    "budget": "Budget the Seoul–Gochang intercity fare, local taxi and any seasonal festival fee posted at the farm. Do not invent a fixed ticket price here.",
+    "access": "Festival periods can add parking or walking fees—read same-day notices.",
+    "weather": "Without spring bloom the emotional match is weaker; consider postponing rather than forcing a green-field visit.",
+    "sources": [
+      {
+        "label": "KoreaRoute · Tangerines Gochang canola field",
+        "url": "https://korearoute.com/dramas/tangerines"
+      },
+      {
+        "label": "Visit Jeju · Jeju-side series context",
+        "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+      }
+    ]
+  },
+  {
+    "routeId": "twenty-five-jeonju",
+    "checkedAt": "2026-12-24",
+    "overview": "Keep Twenty-Five Twenty-One’s Jeonju outing local: Hee-do’s house exterior and nearby neighborhood walking. Three to four hours is plenty once you are in Jeonju. KTX from Seoul is separate.",
+    "arrival": {
+      "heading": "Arrive in Jeonju, then the neighborhood start",
+      "text": "Navigate to the published start at Hee-do’s house exterior using the Korean labels on the story page maps. Prefer a local taxi from Jeonju Station if you are unsure of the final lanes."
+    },
+    "schedule": [
+      {
+        "label": "First 60–90 minutes · House exterior and lanes",
+        "text": "Photograph from the public street only. Residential privacy comes first."
+      },
+      {
+        "label": "Final 90–120 minutes · Neighborhood walking buffer",
+        "text": "Continue nearby public paths tied to the route stops, then return toward central Jeonju for food."
+      }
+    ],
+    "budget": "Budget KTX or bus to Jeonju plus local taxi. No palace ticket is required for this neighborhood walk.",
+    "access": "Homes are private. Do not enter gates or linger with lights into windows.",
+    "weather": "Summer heat argues for an early start; winter walks are quieter.",
+    "sources": [
+      {
+        "label": "Filming-location reference",
+        "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=383287&menuSn=217"
+      }
+    ]
+  },
+  {
+    "routeId": "glory-next-move",
+    "checkedAt": "2026-12-24",
+    "overview": "Stay inside central Cheongju for Dong-eun’s Go lessons and related park stops. Two to three hours covers the published outdoor sequence without rushing to Incheon’s Cheongna route the same day.",
+    "arrival": {
+      "heading": "Reach central Cheongju first",
+      "text": "Use Cheongju’s intercity connections, then local transit or taxi to Cheongju Jungang Park—the route start. Keep the story page’s Korean map queries handy."
+    },
+    "schedule": [
+      {
+        "label": "First 60–75 minutes · Jungang Park scenes",
+        "text": "Walk the park setting tied to the revenge plan’s quieter beats. Share benches and paths with local visitors."
+      },
+      {
+        "label": "Final 60–90 minutes · Linked Cheongju stops",
+        "text": "Continue to the remaining published Cheongju stops on the route card, then head back toward your station or terminal."
+      }
+    ],
+    "budget": "Budget intercity travel plus local taxi. Park spaces are generally free to enter; confirm any temple or indoor add-ons separately if you extend the day.",
+    "access": "Temple or indoor stops on related Glory routes may have dress or ticket rules—this Cheongju plan focuses on the published outdoor card.",
+    "weather": "Rain shortens park time; bring a layer for breeze on open plazas.",
+    "sources": [
+      {
+        "label": "Filming-location reference",
+        "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=335052"
+      }
+    ]
+  },
+  {
+    "routeId": "glory-cheongna-board-of-revenge",
+    "checkedAt": "2026-12-24",
+    "overview": "Cheongna Lake Park is a short exterior visit: view the Go plaza context from publicly allowed edges. One to one and a half hours is enough; do not expect to enter fenced event spaces.",
+    "arrival": {
+      "heading": "Arrive at Cheongna Lake Park",
+      "text": "Ride Incheon’s local transit toward Cheongna and navigate to Cheongnaru Pavilion / Cheongna Lake Park using the story map queries. Confirm which lakeside segments are open."
+    },
+    "schedule": [
+      {
+        "label": "60–90 minutes · Pavilion and lakeside walk",
+        "text": "Follow public paths around the pavilion area. If barriers enclose a plaza, photograph from outside rather than crossing signs."
+      }
+    ],
+    "budget": "Budget Incheon subway/bus fares. No special ticket is assumed for the lakeside walk.",
+    "access": "Obey fences and private event barriers. This guide does not claim step-free access to every viewpoint.",
+    "weather": "Wind off the lake can be sharp; winter visits should be shorter.",
+    "sources": [
+      {
+        "label": "Incheon city · exact location and barricade restriction",
+        "url": "https://www.incheon.go.kr/world/wd020306/2215813"
+      },
+      {
+        "label": "KTO · Semyeong baduk-park story, 2024",
+        "url": "https://english.visitkorea.or.kr/svc/sp/HallyuNew/contentsView.do?dataSetId=70&vcontsId=198605"
+      },
+      {
+        "label": "CHIAKI · photographed Japanese visitor account",
+        "url": "https://us.trip.com/moments/detail/incheon-1385-119423660/"
+      }
+    ]
+  },
+  {
+    "routeId": "kpop-demon-hunters-downtown-seoul",
+    "checkedAt": "2026-12-24",
+    "overview": "This is an inspiration walk through live Seoul places that informed the animated film—not a live-action location tour. Five to six hours covers Bukchon, Gyeongbokgung, Naksan, Myeongdong and Namsan with transit buffers.",
+    "arrival": {
+      "heading": "Begin at Anguk / Bukchon",
+      "text": "Use Anguk Station for Bukchon’s visitor lanes. Carry 북촌한옥마을 and later 낙산공원 / N서울타워. Palace and tower tickets are optional add-ons."
+    },
+    "schedule": [
+      {
+        "label": "First 75–90 minutes · Bukchon and Gyeongbokgung",
+        "text": "Walk public Bukchon lanes, then decide whether to enter Gyeongbokgung with a ticket or continue from the gates."
+      },
+      {
+        "label": "Next 75–90 minutes · Naksan Park",
+        "text": "Ride or walk toward Naksan’s fortress promenade for the second-meeting viewpoint."
+      },
+      {
+        "label": "Final 2–2.5 hours · Myeongdong and Namsan",
+        "text": "Cross into Myeongdong’s commercial streets, then continue to Namsan approaches for the tower beacon. Tower entry is optional."
+      }
+    ],
+    "budget": "Budget subway fares plus optional palace and tower tickets. Bukchon and Naksan park paths are public.",
+    "access": "Bukchon is residential—keep noise down. Inspiration status means no film crew access claims.",
+    "weather": "Summer crowds in Bukchon and Myeongdong are intense; early starts help.",
+    "sources": [
+      {
+        "label": "Netflix Tudum · KPop Demon Hunters locations",
+        "url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+      },
+      {
+        "label": "Seoul Love · city magazine notes",
+        "url": "https://love.seoul.go.kr/articles/10385"
+      }
+    ]
+  },
+  {
+    "routeId": "kpop-demon-hunters-gangnam-jamsil",
+    "checkedAt": "2026-12-24",
+    "overview": "Keep Gangnam–Jamsil inspiration landmarks on their own half day: COEX screen, Cheongdam Bridge viewpoints, Lotte World Tower silhouette and Olympic Stadium exterior checks.",
+    "arrival": {
+      "heading": "Start at Samseong / COEX",
+      "text": "Ride Line 2 to Samseong for COEX K-Pop Square. Later hops serve Cheongdam, Jamsil and Sports Complex Station. Confirm Olympic Stadium remodeling barriers before promising a bowl view."
+    },
+    "schedule": [
+      {
+        "label": "First 60 minutes · COEX K-Pop Square",
+        "text": "View the wraparound screen from public plaza space."
+      },
+      {
+        "label": "Next 60–75 minutes · Cheongdam Bridge viewpoints",
+        "text": "Use riverside or station approaches only—never rail tracks."
+      },
+      {
+        "label": "Final 90–120 minutes · Lotte Tower and Olympic Stadium exterior",
+        "text": "Photograph Lotte World Tower from Songpa streets, then check Sports Complex access fences."
+      }
+    ],
+    "budget": "Budget subway fares. Observatory or stadium event tickets are optional and separate.",
+    "access": "Remodeling can block stadium approaches; treat that stop as conditional.",
+    "weather": "Bridge viewpoints are exposed; skip in lightning storms.",
+    "sources": [
+      {
+        "label": "Netflix Tudum · KPop Demon Hunters locations",
+        "url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+      },
+      {
+        "label": "Seoul Love · city magazine notes",
+        "url": "https://love.seoul.go.kr/articles/10385"
+      }
+    ]
+  },
+  {
+    "routeId": "xo-kitty-ddp-lotte",
+    "checkedAt": "2026-12-24",
+    "overview": "Combine DDP’s outdoor plazas with a cautious Hanaro Mart note and a timed Lotte World Adventure visit. Five to six hours assumes park admission fills the afternoon.",
+    "arrival": {
+      "heading": "Start at Dongdaemun History & Culture Park Station",
+      "text": "Exit toward Dongdaemun Design Plaza. For Lotte World, continue by subway to Jamsil. Tudum does not name the exact Hanaro Mart branch—verify before calling any supermarket the filmed market."
+    },
+    "schedule": [
+      {
+        "label": "First 60–75 minutes · DDP",
+        "text": "Walk outdoor plazas used for the welcome party. Indoor exhibitions are optional tickets."
+      },
+      {
+        "label": "Next 45 minutes · Market errand buffer",
+        "text": "Only if you have confirmed the filmed Hanaro Mart branch; otherwise skip straight to Jamsil."
+      },
+      {
+        "label": "Final 3–3.5 hours · Lotte World Adventure",
+        "text": "Enter with a valid park ticket and treat this as a theme-park visit, not a free set walk."
+      }
+    ],
+    "budget": "Budget subway fares plus Lotte World admission. DDP outdoor areas are free.",
+    "access": "Theme-park accessibility varies by attraction; check Lotte World’s own guides.",
+    "weather": "Rain pushes more visitors indoors at Lotte World—arrive with timed entry if offered.",
+    "sources": [
+      {
+        "label": "Netflix Tudum · XO, Kitty filming locations",
+        "url": "https://www.netflix.com/tudum/articles/xo-kitty-filming-locations-seoul-south-korea"
+      },
+      {
+        "label": "Travel + Leisure Asia · Season 3 locations",
+        "url": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/seoul-locations-that-serve-as-stunning-backdrops-in-season-3-of-xo-kitty/"
+      }
+    ]
+  },
+  {
+    "routeId": "can-this-love-seoul-stand-ins",
+    "checkedAt": "2026-12-24",
+    "overview": "Link three Seoul stand-ins that doubled for overseas romance beats: Lotte Hotel’s Peninsula Lounge, Haebangchon’s Sinheung Market and Seongsu’s Movieland. Three to four hours plus any lounge cover.",
+    "arrival": {
+      "heading": "Begin at City Hall / Lotte Hotel Seoul",
+      "text": "Navigate to Lotte Hotel Seoul for the lounge, then subway toward Noksapyeong/Haebangchon and later Seongsu. Confirm lounge access rules and Movieland reservations the same morning."
+    },
+    "schedule": [
+      {
+        "label": "First 60–75 minutes · Peninsula Lounge",
+        "text": "Enter only as a permitted lounge guest. If closed to casual visitors, photograph exterior contexts from hotel-public areas only."
+      },
+      {
+        "label": "Next 60–75 minutes · Sinheung Market",
+        "text": "Walk Haebangchon’s regenerated market lanes."
+      },
+      {
+        "label": "Final 60–75 minutes · Movieland",
+        "text": "Arrive for a reserved screening or exterior look in Seongsu."
+      }
+    ],
+    "budget": "Budget subway fares, optional lounge spending and Movieland tickets. Do not assume free lounge seating.",
+    "access": "Hotel and cinema policies override fan expectations.",
+    "weather": "Seongsu evenings are lively; leave buffer for subway crowds.",
+    "sources": [
+      {
+        "label": "Korea Times · Korean stand-in locations",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+      }
+    ]
+  },
+  {
+    "routeId": "tastefully-yours-jeonju",
+    "checkedAt": "2026-12-24",
+    "overview": "Keep Tastefully Yours inside Jeonju’s walkable food core: Hanok Village alley exterior, Nambu Market, Cheongyeonru and Gilin-daero / Moraenae. Four to five hours with meals.",
+    "arrival": {
+      "heading": "Arrive in Jeonju Hanok Village",
+      "text": "From Jeonju Station or the express bus terminal, taxi to the Hanok Village and start near Doldam-jip Hanbok Alley. Korean map queries on the story page cover each stop."
+    },
+    "schedule": [
+      {
+        "label": "First 75–90 minutes · Hanok Village exterior",
+        "text": "Photograph Jeongje’s alley context from public lanes. The dining interior was a rebuilt set—do not demand entry."
+      },
+      {
+        "label": "Next 90–120 minutes · Nambu Market lunch",
+        "text": "Eat and explore the market named in Korea Times coverage."
+      },
+      {
+        "label": "Final 60–90 minutes · Cheongyeonru and Gilin-daero",
+        "text": "Continue to the pavilion and nearby market street before returning to your station."
+      }
+    ],
+    "budget": "Budget KTX/bus to Jeonju, local taxi and meals. Village streets are free to walk.",
+    "access": "Respect private hanok courtyards. Market floors can be slippery.",
+    "weather": "Summer festivals crowd the village; early arrivals help.",
+    "sources": [
+      {
+        "label": "Korea Times · Jeonju filming coverage",
+        "url": "https://www.koreatimes.co.kr/entertainment/films/20250520/why-jeonju-is-now-koreas-hottest-filming-location"
+      },
+      {
+        "label": "4Filming · Tastefully Yours locations",
+        "url": "https://4filming.com/tastefully-yours-filming-locations-2025/"
+      }
+    ]
+  },
+  {
+    "routeId": "dynamite-kiss-east-jeju",
+    "checkedAt": "2026-12-24",
+    "overview": "East Jeju’s Secret Forest and Dolharubang Art Museum need a car or taxi between Gujwa and Jocheon. Three to four hours on site plus island positioning time.",
+    "arrival": {
+      "heading": "Position in eastern Jeju first",
+      "text": "Travel + Leisure Asia lists Secret Forest in Songdang-ri and the museum on Bukchonseo 1-gil in Jocheon. Confirm both opening times before leaving your hotel."
+    },
+    "schedule": [
+      {
+        "label": "First 90–120 minutes · Secret Forest",
+        "text": "Pay admission if required and stay on visitor paths among cypress and stone walls."
+      },
+      {
+        "label": "Final 75–90 minutes · Dolharubang Art Museum",
+        "text": "Transfer by taxi and walk the outdoor sculpture route from Episode 1."
+      }
+    ],
+    "budget": "Budget island transport and any listed attraction tickets. Do not rely on invented fare numbers—check operators the same day.",
+    "access": "Forest paths may be uneven; museum grounds are outdoor.",
+    "weather": "Rain turns volcanic-soil paths slick; wear grip shoes.",
+    "sources": [
+      {
+        "label": "Travel + Leisure Asia · Dynamite Kiss locations",
+        "url": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+      }
+    ]
+  },
+  {
+    "routeId": "love-next-door-jongno-walk",
+    "checkedAt": "2026-12-24",
+    "overview": "A compact Jongno loop: Ihwa stairs, Gamgodang-gil, Yunboseon-gil and Cheongun Park. Three to four hours at an easy pace.",
+    "arrival": {
+      "heading": "Start at Hyehwa Station for Ihwa",
+      "text": "Travel + Leisure Asia points Hyehwa Station toward Ihwa and Gamgodang-gil, with Anguk / Gyeongbokgung useful for Yunboseon-gil and Cheongun Park. Keep residential etiquette first."
+    },
+    "schedule": [
+      {
+        "label": "First 60–75 minutes · Ihwa Mural Village",
+        "text": "Use public stairs for the poster viewpoint; leave residents’ doors clear."
+      },
+      {
+        "label": "Next 60–75 minutes · Gamgodang-gil and Yunboseon-gil",
+        "text": "Walk the interlocking alleys without blocking deliveries."
+      },
+      {
+        "label": "Final 45–60 minutes · Cheongun Park",
+        "text": "End at the playground used as the childhood park; yield equipment to children."
+      }
+    ],
+    "budget": "Budget subway fares only. These are public streets and a neighborhood park.",
+    "access": "Alleys can include stairs and uneven stones; a fully step-free loop is not verified.",
+    "weather": "Summer shade is limited on mural stairs—carry water.",
+    "sources": [
+      {
+        "label": "Travel + Leisure Asia · Love Next Door locations",
+        "url": "https://www.travelandleisureasia.com/in/destinations/asia/love-next-door-k-drama-filming-locations/"
+      }
+    ]
+  },
+  {
+    "routeId": "marry-my-husband-downtown",
+    "checkedAt": "2026-12-24",
+    "overview": "String Mishmash, Cheonggyecheon, Euljiro 1-ga, Korea House and Nodeul Island across one long downtown day. Five to six hours with a sit-down meal.",
+    "arrival": {
+      "heading": "Begin near Anguk / Changdeokgung for Mishmash",
+      "text": "Use the story page map queries. Book Mishmash or Korea House if you intend to dine; otherwise keep them exterior stops."
+    },
+    "schedule": [
+      {
+        "label": "First 75–90 minutes · Mishmash and Cheonggyecheon",
+        "text": "Lunch or exterior photos at Mishmash, then descend to the stream path."
+      },
+      {
+        "label": "Next 90–120 minutes · Euljiro 1-ga and Korea House",
+        "text": "Visit the station rescue context, then continue toward Chungmuro’s Korea House."
+      },
+      {
+        "label": "Final 90–120 minutes · Nodeul Island",
+        "text": "Ride or walk toward Nodeul for Episode 4’s island setting and your return toward Yongsan or Noryangjin lines."
+      }
+    ],
+    "budget": "Budget subway fares and meals. Korea House performances are separate tickets if added.",
+    "access": "Station concourses are crowded at rush hour—schedule the Euljiro stop off-peak if possible.",
+    "weather": "Stream paths get slippery after rain; Nodeul is windier than inland streets.",
+    "sources": [
+      {
+        "label": "Travel + Leisure Asia · Marry My Husband locations",
+        "url": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+      }
+    ]
+  },
+  {
+    "routeId": "butterfly-seoul-espionage",
+    "checkedAt": "2026-12-24",
+    "overview": "Cover Seoul Station, Bukchon, Dongdaemun and Han River bridge viewpoints in four to five hours. Scene-by-scene dialogue pins are limited—use the day to stand in the documented places.",
+    "arrival": {
+      "heading": "Start at Seoul Station",
+      "text": "Seoul city communications and CinemaHolic coverage support these districts. Move by subway between Station, Anguk (Bukchon), Dongdaemun and Mapo/Yeouido riverside paths."
+    },
+    "schedule": [
+      {
+        "label": "First 60 minutes · Seoul Station",
+        "text": "Stay in public plazas and concourses."
+      },
+      {
+        "label": "Next 75–90 minutes · Bukchon",
+        "text": "Walk visitor lanes only."
+      },
+      {
+        "label": "Final 2–2.5 hours · Dongdaemun and bridge viewpoints",
+        "text": "Continue to Dongdaemun’s public edges, then Han River Park views of Seogang / Mapo bridges."
+      }
+    ],
+    "budget": "Budget subway fares. Bridge viewpoints are free from park paths.",
+    "access": "Do not stop cars on bridges. Bukchon remains residential.",
+    "weather": "River winds pick up at dusk; carry a layer.",
+    "sources": [
+      {
+        "label": "The Cinema Holic · Butterfly locations",
+        "url": "https://thecinemaholic.com/butterfly-where-filmed/"
+      },
+      {
+        "label": "Seoul Metropolitan Government · production support",
+        "url": "https://english.seoul.go.kr/seoul-awards-honorary-seoul-citizenship-to-daniel-dae-kim-lead-actor-producer-of-amazon-prime-video-series-being-filmed-in-seoul/"
+      }
+    ]
+  },
+  {
+    "routeId": "weightlifting-fairy-inha",
+    "checkedAt": "2026-12-24",
+    "overview": "Keep Kim Bok-joo to a short Inha campus loop: cafeteria exterior, Ingyeong Lake and Biryong Tower. Ninety minutes to two hours. Do not promise cafeteria dining access.",
+    "arrival": {
+      "heading": "Ride to Inha University area",
+      "text": "Incheon’s city blog describes walking from Inha University Station toward Yonghyeon campus. Start at the student-center exterior used in Episode 14 coverage."
+    },
+    "schedule": [
+      {
+        "label": "First 30–40 minutes · Cafeteria exterior",
+        "text": "Photograph from public campus paths only."
+      },
+      {
+        "label": "Next 40–50 minutes · Ingyeong Lake",
+        "text": "Circuit the lake paths."
+      },
+      {
+        "label": "Final 30–40 minutes · Biryong Tower plaza",
+        "text": "End at the tower rest area, then return to the station."
+      }
+    ],
+    "budget": "Budget Incheon subway/bus fares. Campus grounds are generally open to respectful visitors, but policies can change during exams.",
+    "access": "Interior cafeteria entry is unverified for tourists. Follow any campus security instructions.",
+    "weather": "Summer shade is limited around the lake; winter walks are short and clear.",
+    "sources": [
+      {
+        "label": "Dailyan · Episode 14 cafeteria report",
+        "url": "https://v.daum.net/v/20170104220207159"
+      },
+      {
+        "label": "Incheon city blog · Inha filming note",
+        "url": "https://blog.naver.com/incheontogi/223037303805"
+      }
+    ]
   }
 ]

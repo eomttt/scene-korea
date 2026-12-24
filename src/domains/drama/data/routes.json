@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-09-25",
+  "checkedAt": "2026-12-24",
   "method": "Editorial filming-location tours for international drama and film fans. Each tour follows scenes from one title within a local outing of one day or less. A title can have multiple tours. Scene evidence and visitor advice are separated; durations are estimates, not live journey times.",
   "routes": [
     {
@@ -6233,6 +6233,1359 @@
       "imageLicense": "CC BY-SA 4.0",
       "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport."
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "케이팝 데몬헌터스",
+        "K-Pop Demon Hunters"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "kpop-demon-hunters-downtown-seoul",
+      "title": "KPop Demon Hunters",
+      "ko": "케이팝 데몬 헌터스",
+      "course": "Downtown rooftops and the Namsan beacon",
+      "hook": "Walk the real Seoul places that inspired Bukchon meetings, Naksan plans, Myeongdong’s Soda Pop street and the Namsan climax—knowing this is animation inspiration, not live-action filming.",
+      "duration": "5–6 hours",
+      "transport": "Walk + short subway hops",
+      "start": "Bukchon Hanok Village visitor area, Jongno",
+      "visitNote": "These stops are real-life inspiration for an animated film, not live-action filming locations. Stay on public streets in Bukchon and respect residents. Palace tickets and N Seoul Tower tickets are separate from this walk’s time estimate.",
+      "format": "Film",
+      "category": "real-life-inspiration",
+      "maxHours": 6,
+      "tourArea": "Jongno and Namsan, Seoul",
+      "seoTitle": "KPop Demon Hunters Seoul Inspiration Walk: Bukchon to N Seoul Tower",
+      "seoDescription": "Follow real Seoul places that inspired KPop Demon Hunters—from Bukchon and Gyeongbokgung to Naksan, Myeongdong and N Seoul Tower. Self-guided notes that distinguish inspiration from live-action filming.",
+      "stops": [
+        {
+          "name": "Bukchon Hanok Village",
+          "ko": "북촌한옥마을",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "Rumi and Jinu on the tiled roofs",
+          "scene": "Netflix’s Tudum guide and Seoul’s city magazine place Rumi and Jinu’s first meeting—and later Free rooftop moment—against Bukchon’s hanok landscape. The film stylizes the neighborhood; you visit the real public lanes.",
+          "visit": "Stay on marked visitor paths and keep voices low near homes. Photograph from public streets only.",
+          "query": "북촌한옥마을",
+          "episode": "",
+          "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "name": "Gyeongbokgung Palace",
+          "ko": "경복궁",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "Jinu’s palace-grounds past",
+          "scene": "In the film’s backstory, Jinu’s deal with Gwi-Ma leads his family onto Gyeongbokgung’s grounds. Tudum presents the palace as the historic reference for that animated sequence.",
+          "visit": "Buy a ticket for the palace grounds if you want to enter; the walk also works from the exterior gates. Check same-day hours.",
+          "query": "경복궁",
+          "episode": "",
+          "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "name": "Naksan Park",
+          "ko": "낙산공원",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "A second meeting on the fortress wall",
+          "scene": "Rumi and Jinu’s later meetup and Idol Awards plan unfold against Naksan’s fortress paths and downtown view in the film’s inspiration map. Seoul Love also highlights the fortress walk here.",
+          "visit": "Use the public park paths and fortress wall promenade. The viewpoint is outdoor and free.",
+          "query": "낙산공원",
+          "episode": "",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        },
+        {
+          "name": "Myeongdong shopping streets",
+          "ko": "명동",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "Soda Pop on a modern Seoul street",
+          "scene": "Tudum ties the Saja Boys’ Soda Pop street performance to Myeongdong’s modern shopping district, including the circular tiled plaza outside Myeongdong Theater as a recognizable pattern.",
+          "visit": "Move with the crowds and keep the theater plaza clear for other visitors. This is a public commercial street.",
+          "query": "명동 명동예술극장",
+          "episode": "",
+          "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "name": "N Seoul Tower",
+          "ko": "N서울타워",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "The Namsan climax beacon",
+          "scene": "Writers describe the Saja Boys concert and Honmoon climax as staged on the hill of Namsan Tower. Seoul Love likewise names N Seoul Tower and the night view as the climax backdrop.",
+          "visit": "Cable car and tower tickets are optional. The Namsan park approaches already give the beacon silhouette.",
+          "query": "N서울타워",
+          "episode": "",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Netflix Tudum · real locations guide",
+          "url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "label": "Seoul Love · city magazine location notes",
+          "url": "https://love.seoul.go.kr/articles/10385"
+        },
+        {
+          "label": "Korea Herald · Seoul fan tourism coverage",
+          "url": "https://www.koreaherald.com/article/10563041"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "케이팝 데몬헌터스",
+        "K-Pop Demon Hunters"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "kpop-demon-hunters-gangnam-jamsil",
+      "title": "KPop Demon Hunters",
+      "ko": "케이팝 데몬 헌터스",
+      "course": "Gangnam screens and Jamsil landmarks",
+      "hook": "From COEX’s giant K-pop screen to Cheongdam Bridge, Lotte World Tower and the Olympic Stadium concert stage that inspired the film’s idol world.",
+      "duration": "4–5 hours",
+      "transport": "Subway + short walks; bridge viewpoints from public paths",
+      "start": "COEX K-Pop Square / Samseong Station area",
+      "visitNote": "Again these are inspiration landmarks for animation, not live-action sets. Seoul Love notes Jamsil Olympic Stadium has been under remodeling—confirm access before making the stadium bowl your destination. Lotte World Tower inspired HUNTR/X’s home but the film could not use the real building’s likeness.",
+      "format": "Film",
+      "category": "real-life-inspiration",
+      "maxHours": 5,
+      "tourArea": "Gangnam and Jamsil, Seoul",
+      "seoTitle": "KPop Demon Hunters Gangnam & Jamsil Inspiration Tour",
+      "seoDescription": "Visit COEX K-Pop Square, Cheongdam Bridge, Lotte World Tower and Jamsil Olympic Stadium—the Seoul landmarks that inspired KPop Demon Hunters’ idol city.",
+      "stops": [
+        {
+          "name": "COEX K-Pop Square",
+          "ko": "코엑스 케이팝스퀘어",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "Golden on the wraparound screen",
+          "scene": "Tudum and Seoul Love both point to the COEX / Samseong Station mega-screen where HUNTR/X’s Golden and later Saja Boys announcements appear in the film’s Seoul.",
+          "visit": "View the LED screen and plaza from public areas outside COEX. Mall hours are separate if you go indoors.",
+          "query": "코엑스 케이팝스퀘어",
+          "episode": "",
+          "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "name": "Cheongdam Bridge",
+          "ko": "청담대교",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "Takedown over the Han River",
+          "scene": "The hunters fight demons atop a train crossing Cheongdam Bridge while arguing about Takedown. Tudum and Seoul Love name the bridge spanning Gwangjin and Gangnam.",
+          "visit": "Use riverside or station approaches for public viewpoints. Do not enter roadway or rail tracks.",
+          "query": "청담대교",
+          "episode": "",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        },
+        {
+          "name": "Lotte World Tower",
+          "ko": "롯데월드타워",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "The tower that inspired HUNTR/X’s penthouse",
+          "scene": "Environmental art director Celine Kim told Tudum the hunters’ skyscraper home sits where Lotte Tower is on the production map. Rights issues meant the film’s tower was redesigned taller than the real building.",
+          "visit": "View the tower from Songpa public streets or Seokchon Lake paths. Observatory tickets are optional.",
+          "query": "롯데월드타워",
+          "episode": "",
+          "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "name": "Seoul Olympic Stadium",
+          "ko": "잠실종합운동장 주경기장",
+          "kind": "Real-life inspiration",
+          "sceneTitle": "How It’s Done concert drop-in",
+          "scene": "The film’s opening concert lands in its take on Seoul Olympic Stadium. Seoul Love notes the real main stadium has been under remodeling—verify whether exterior viewing is still useful on your date.",
+          "visit": "Check construction fencing and event access before approaching. Sports Complex Station serves the site.",
+          "query": "잠실종합운동장",
+          "episode": "",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Netflix Tudum · real locations guide",
+          "url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-locations-guide"
+        },
+        {
+          "label": "Seoul Love · city magazine location notes",
+          "url": "https://love.seoul.go.kr/articles/10385"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "XO Kitty",
+        "엑스오 키티"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "xo-kitty-ddp-lotte",
+      "title": "XO, Kitty",
+      "ko": "XO, 키티",
+      "course": "DDP welcome, market errand, Lotte World day",
+      "hook": "Hit Kitty’s Dongdaemun welcome party, the grocery run that became Seoul Central Market, and Season 3’s Lotte World Adventure backdrop.",
+      "duration": "5–6 hours",
+      "transport": "Subway between Dongdaemun and Jamsil; theme-park time inside Lotte World",
+      "start": "Dongdaemun Design Plaza",
+      "visitNote": "Netflix Tudum says Seoul Central Market was filmed at a Hanaro Mart branch but does not name which store—confirm fan or local reports for the filmed branch before treating any single supermarket as exact. Lotte World needs timed tickets.",
+      "format": "Drama",
+      "category": "international-series",
+      "maxHours": 6,
+      "tourArea": "Dongdaemun and Jamsil, Seoul",
+      "seoTitle": "XO, Kitty Seoul Filming Locations: DDP to Lotte World",
+      "seoDescription": "Self-guided XO, Kitty stops at Dongdaemun Design Plaza, the Hanaro Mart market stand-in and Lotte World Adventure, with Season 1 and Season 3 source notes.",
+      "stops": [
+        {
+          "name": "Dongdaemun Design Plaza",
+          "ko": "동대문디자인플라자",
+          "kind": "Filming location",
+          "sceneTitle": "KISS welcome party",
+          "scene": "Netflix Tudum places the students’ Episode 1 welcome party—and Kitty’s Episode 2 exit—at Dongdaemun Design Plaza. Season 3 coverage also returns to DDP.",
+          "visit": "Walk the outdoor plazas and Design Lab exterior freely. Exhibition halls inside may need tickets.",
+          "query": "동대문디자인플라자",
+          "episode": "Season 1",
+          "source": "https://www.netflix.com/tudum/articles/xo-kitty-filming-locations-seoul-south-korea"
+        },
+        {
+          "name": "Hanaro Mart (Seoul Central Market stand-in)",
+          "ko": "하나로마트",
+          "kind": "Filming location",
+          "sceneTitle": "Chuseok grocery run with Min Ho",
+          "scene": "Tudum explains that the show’s Seoul Central Market is a Hanaro Mart grocery branch where Kitty runs into Min Ho while shopping for a Friendsgiving feast. The published guide does not name the exact store.",
+          "visit": "Do not assume every Hanaro Mart is the filmed branch. Use local reports to confirm before photographing staff or treating a pin as exact.",
+          "query": "서울 하나로마트",
+          "episode": "Season 1",
+          "source": "https://www.netflix.com/tudum/articles/xo-kitty-filming-locations-seoul-south-korea"
+        },
+        {
+          "name": "Lotte World Adventure",
+          "ko": "롯데월드 어드벤처",
+          "kind": "Filming location",
+          "sceneTitle": "Season 3 theme-park backdrop",
+          "scene": "Travel + Leisure Asia reports Season 3 filming at Lotte World Adventure in Songpa, using the indoor park as a playful series backdrop.",
+          "visit": "Buy park admission and follow attraction rules. This stop alone can fill an afternoon.",
+          "query": "롯데월드 어드벤처",
+          "episode": "Season 3",
+          "source": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/seoul-locations-that-serve-as-stunning-backdrops-in-season-3-of-xo-kitty/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Netflix Tudum · XO, Kitty filming locations",
+          "url": "https://www.netflix.com/tudum/articles/xo-kitty-filming-locations-seoul-south-korea"
+        },
+        {
+          "label": "Travel + Leisure Asia · Season 3 Seoul locations",
+          "url": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/seoul-locations-that-serve-as-stunning-backdrops-in-season-3-of-xo-kitty/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "이 사랑 통역되나요",
+        "Can This Love Be Translated"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "can-this-love-seoul-stand-ins",
+      "title": "Can This Love Be Translated?",
+      "ko": "이 사랑 통역 되나요?",
+      "course": "Seoul stand-ins for a world-hopping romance",
+      "hook": "See the Lotte Hotel lounge, Haebangchon market alley and Seongsu cinema that doubled for overseas romance beats without leaving Seoul.",
+      "duration": "3–4 hours",
+      "transport": "Subway + walks between Jung-gu, Yongsan and Seongsu",
+      "start": "Lotte Hotel Seoul, Sogong-dong",
+      "visitNote": "The Korea Times identifies these Korean venues as stand-ins for foreign settings. Peninsula Lounge is inside a working luxury hotel—dress codes and cover charges can apply. Movieland needs reservations for screenings.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 4,
+      "tourArea": "Jung-gu, Haebangchon and Seongsu, Seoul",
+      "seoTitle": "Can This Love Be Translated? Seoul Filming Locations Walk",
+      "seoDescription": "Visit Lotte Hotel’s Peninsula Lounge, Sinheung Market in Haebangchon and Movieland in Seongsu—Korean spots that stood in for overseas scenes.",
+      "stops": [
+        {
+          "name": "Peninsula Lounge, Lotte Hotel Seoul",
+          "ko": "롯데호텔 서울 페닌슐라 라운지",
+          "kind": "Filming location",
+          "sceneTitle": "The Italy hotel meeting",
+          "scene": "The Korea Times reports that Cha and interpreter Joo’s Italy hotel meeting was filmed at the Peninsula Lounge inside Lotte Hotel Seoul.",
+          "visit": "Enter as a lounge guest if open; confirm same-day access and any cover charge. Photograph only where the hotel allows.",
+          "query": "롯데호텔 서울 페닌슐라 라운지",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        },
+        {
+          "name": "Sinheung Market, Haebangchon",
+          "ko": "해방촌 신흥시장",
+          "kind": "Filming location",
+          "sceneTitle": "An alley walk with a friend",
+          "scene": "The Times places Joo’s alley walk with a friend at Sinheung Market in Haebangchon, the regenerated market lanes below Namsan.",
+          "visit": "Explore the public market alleys and cafés. Keep doorways clear for shopkeepers.",
+          "query": "해방촌 신흥시장",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        },
+        {
+          "name": "Movieland, Seongsu",
+          "ko": "성수 무비랜드",
+          "kind": "Filming location",
+          "sceneTitle": "Watching footage together",
+          "scene": "The cinema where Cha and Hiro watch edited footage was filmed at Movieland, a small curated theater in Seongsu-dong.",
+          "visit": "Check the month’s program and reserve ahead. Treat it as a working cinema, not a free set tour.",
+          "query": "성수 무비랜드",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Korea Times · Korean stand-in locations",
+          "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "이 사랑 통역되나요",
+        "Can This Love Be Translated"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "can-this-love-gyeonggi-italy",
+      "title": "Can This Love Be Translated?",
+      "ko": "이 사랑 통역 되나요?",
+      "course": "Paju vineyard and Goyang’s yellow cafe",
+      "hook": "Day-trip the wild-grape farm and railway-side cafe that stood in for Italian wine country and nightly dinners.",
+      "duration": "5–6 hours",
+      "transport": "Car or booked taxi between Paju and Goyang; not a subway-only day",
+      "start": "Sanmeoru Farm, Paju",
+      "visitNote": "Both stops stood in for Italy per the Korea Times. Confirm farm tour tickets and cafe hours before leaving Seoul. Rail viewing at Hwiwoo is outdoor seating weather-dependent.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 6,
+      "tourArea": "Paju and Goyang, Gyeonggi",
+      "seoTitle": "Can This Love Be Translated? Paju & Goyang Italy Stand-ins",
+      "seoDescription": "Visit Sanmeoru Farm in Paju and Hwiwoo Coffee in Goyang—the Gyeonggi locations that doubled for Italy in Can This Love Be Translated?",
+      "stops": [
+        {
+          "name": "Sanmeoru Farm",
+          "ko": "파주 산머루농원",
+          "kind": "Filming location",
+          "sceneTitle": "The Italian winery that was really Paju",
+          "scene": "The Korea Times reports the Italian winery where Joo meets his mother was filmed at Sanmeoru Farm in Paju, known for Korean wild grapes and a wine-aging tunnel.",
+          "visit": "Book any farm tour in advance and stay in visitor areas. Production access does not grant private vineyard entry.",
+          "query": "파주 산머루농원",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        },
+        {
+          "name": "Hwiwoo Coffee",
+          "ko": "고양 휘우커피",
+          "kind": "Filming location",
+          "sceneTitle": "Nightly Italy dinners by the tracks",
+          "scene": "The restaurant Cha and Joo visit every night in Italy was actually Hwiwoo Cafe in Goyang, recognizable for its yellow exterior beside a railway.",
+          "visit": "Confirm opening hours and outdoor seating. Watch trains from cafe property only—not from the tracks.",
+          "query": "고양 휘우커피",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Korea Times · Korean stand-in locations",
+          "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20260128/surprising-korean-spots-that-look-just-like-italy-canada-in-can-this-love-be-translated"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "당신의 맛",
+        "Tastefully Yours 2025"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "tastefully-yours-jeonju",
+      "title": "Tastefully Yours",
+      "ko": "당신의 맛",
+      "course": "Hanok alley, markets and Cheongyeonru",
+      "hook": "Taste Jeonju through the hanok village restaurant exterior, Nambu Market, Cheongyeonru pavilion and Gilin-daero food streets used across most of the series.",
+      "duration": "4–5 hours",
+      "transport": "Walk between Hanok Village, Nambu Market and nearby streets",
+      "start": "Jeonju Hanok Village, Doldam-jip Hanbok Alley",
+      "visitNote": "Korea Times says over 80% of the series was filmed in Jeonju, naming Nambu Market and Cheongyeonru. Jeongje’s restaurant interior was rebuilt as a set behind a Hanok Village storefront—treat the alley as an exterior stop. Confirm market hours for food stalls.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 5,
+      "tourArea": "Jeonju Hanok Village and Nambu Market",
+      "seoTitle": "Tastefully Yours Jeonju Filming Locations: Hanok Village Walk",
+      "seoDescription": "Walk Tastefully Yours filming spots in Jeonju—Hanok Village’s restaurant alley, Nambu Market, Cheongyeonru and Gilin-daero—with notes on the studio-set interior.",
+      "stops": [
+        {
+          "name": "Doldam-jip Hanbok Alley, Jeonju Hanok Village",
+          "ko": "전주 한옥마을 돌담집 한복 골목",
+          "kind": "Filming location",
+          "sceneTitle": "Jeongje’s exterior in the hanok lanes",
+          "scene": "Coverage summarized by 4Filming places Jeongje’s storefront in Doldam-jip Hanbok Alley inside Jeonju Hanok Village, while noting the restaurant interior was rebuilt as a set. Korea Times confirms the village as a core Jeonju location.",
+          "visit": "Photograph the public alley and hanok streetscape. Do not enter private courtyards or expect the drama’s interior dining room.",
+          "query": "전주 한옥마을 돌담집",
+          "episode": "",
+          "source": "https://4filming.com/tastefully-yours-filming-locations-2025/"
+        },
+        {
+          "name": "Nambu Market",
+          "ko": "전주 남부시장",
+          "kind": "Filming location",
+          "sceneTitle": "Market energy and Jeonju food",
+          "scene": "The Korea Times lists Nambu Market among the real Jeonju locations that showcase the city’s food culture in Tastefully Yours.",
+          "visit": "Browse open stalls and eateries; ask before photographing vendors. Pair with a bowl of kongnamul-gukbap if a shop is open.",
+          "query": "전주 남부시장",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/films/20250520/why-jeonju-is-now-koreas-hottest-filming-location"
+        },
+        {
+          "name": "Cheongyeonru Pavilion",
+          "ko": "청연루",
+          "kind": "Filming location",
+          "sceneTitle": "Pavilion scenes in the old city",
+          "scene": "Korea Times names Cheongyeonru pavilion among the Jeonju landmarks used on location for the series.",
+          "visit": "View the pavilion from public paths. Check any temporary event fencing in the historic district.",
+          "query": "전주 청연루",
+          "episode": "",
+          "source": "https://www.koreatimes.co.kr/entertainment/films/20250520/why-jeonju-is-now-koreas-hottest-filming-location"
+        },
+        {
+          "name": "Gilin-daero and Moraenae Market",
+          "ko": "기린대로 · 모래내시장",
+          "kind": "Filming location",
+          "sceneTitle": "City streets and another market beat",
+          "scene": "Korean location roundups cited by 4Filming include Gilin-daero and Moraenae Market among Jeonju filming streets used beyond the Hanok Village core.",
+          "visit": "Walk the public commercial street and market lanes. Keep this as a flexible final stretch rather than a timed checklist.",
+          "query": "전주 모래내시장",
+          "episode": "",
+          "source": "https://4filming.com/tastefully-yours-filming-locations-2025/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Korea Times · Jeonju filming coverage",
+          "url": "https://www.koreatimes.co.kr/entertainment/films/20250520/why-jeonju-is-now-koreas-hottest-filming-location"
+        },
+        {
+          "label": "4Filming · Tastefully Yours locations",
+          "url": "https://4filming.com/tastefully-yours-filming-locations-2025/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "키스는 괜히 해서"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "dynamite-kiss-east-jeju",
+      "title": "Dynamite Kiss",
+      "ko": "키스는 괜히 해서!",
+      "course": "Secret Forest to dolhareubang sculptures",
+      "hook": "Cross East Jeju from Gujwa’s Secret Forest to Jocheon’s Dolharubang Art Museum—the island backdrops that open the romance.",
+      "duration": "3–4 hours",
+      "transport": "Taxi or rental car between Gujwa-eup and Jocheon-eup",
+      "start": "Secret Forest, Songdang-ri, Gujwa-eup",
+      "visitNote": "Travel + Leisure Asia lists both outdoor sites with addresses. Confirm Secret Forest admission and museum hours. Island bus connections exist but a car or taxi keeps the transfer realistic in one outing.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 4,
+      "tourArea": "Gujwa and Jocheon, Jeju",
+      "seoTitle": "Dynamite Kiss East Jeju Filming Locations: Secret Forest Walk",
+      "seoDescription": "Visit Dynamite Kiss filming spots on East Jeju—Secret Forest in Gujwa and the Dolharubang Art Museum in Jocheon—with map searches and visiting tips.",
+      "stops": [
+        {
+          "name": "Secret Forest",
+          "ko": "구좌읍 비밀의 숲",
+          "kind": "Filming location",
+          "sceneTitle": "Quiet forest beats between the leads",
+          "scene": "Travel + Leisure Asia identifies Jeju’s Secret Forest in Gujwa-eup as a backdrop for quiet emotional moments, noting cypress stands, cabins and stone walls. It lists the site at Songdang-ri.",
+          "visit": "Pay any listed admission and stay on visitor paths. The forest is a commercial attraction, not an open trailhead.",
+          "query": "제주 구좌 비밀의 숲",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        },
+        {
+          "name": "Dolharubang Art Museum",
+          "ko": "조천읍 돌하르방미술관",
+          "kind": "Filming location",
+          "sceneTitle": "Episode 1 outdoor sculpture walk",
+          "scene": "T+L Asia places the outdoor Dolharubang Art Museum—48 dolhareubang-inspired sculptures in Gotjawal—in Episode 1, at Bukchonseo 1-gil in Jocheon-eup.",
+          "visit": "Walk the outdoor sculpture path. Confirm ticket and parking on the day.",
+          "query": "제주 돌하르방미술관",
+          "episode": "Episode 1",
+          "source": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Travel + Leisure Asia · Dynamite Kiss locations",
+          "url": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "키스는 괜히 해서"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "dynamite-kiss-seoul-riverside",
+      "title": "Dynamite Kiss",
+      "ko": "키스는 괜히 해서!",
+      "course": "Yeouido park to Noryangjin streets",
+      "hook": "Stay on the mainland for Yeouido Park scenes, Yanghwa-ro chaos and the Noryangjin Station pilot glimpse.",
+      "duration": "3–4 hours",
+      "transport": "Walk + subway across Yeouido, Mapo and Noryangjin",
+      "start": "Yeouido Park",
+      "visitNote": "These Seoul stops come from Travel + Leisure Asia’s Dynamite Kiss location list. Yanghwa-ro is a busy commercial corridor—keep to sidewalks. Noryangjin appears in the pilot around the station and nearby streets.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 4,
+      "tourArea": "Yeouido, Mapo and Noryangjin, Seoul",
+      "seoTitle": "Dynamite Kiss Seoul Filming Locations: Yeouido to Noryangjin",
+      "seoDescription": "A Seoul Dynamite Kiss walk from Yeouido Park and Yanghwa-ro to Noryangjin Station, sourced from Travel + Leisure Asia’s location guide.",
+      "stops": [
+        {
+          "name": "Yeouido Park",
+          "ko": "여의도공원",
+          "kind": "Filming location",
+          "sceneTitle": "Outdoor park scenes by the Han River",
+          "scene": "T+L Asia lists Yeouido Park as a public plaza used for several outdoor Dynamite Kiss scenes beside the Han River.",
+          "visit": "Use the park’s public paths. Seasonal festivals can crowd the lawns.",
+          "query": "여의도공원",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        },
+        {
+          "name": "Yanghwa-ro",
+          "ko": "양화로",
+          "kind": "Filming location",
+          "sceneTitle": "Chaotic encounters on a busy street",
+          "scene": "The guide names Yanghwa-ro in Mapo-gu as a backdrop for Go Da-rim’s chaotic encounters and commutes.",
+          "visit": "Stay on sidewalks; this is everyday traffic, not a closed set.",
+          "query": "서울 양화로",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        },
+        {
+          "name": "Noryangjin Station area",
+          "ko": "노량진역",
+          "kind": "Filming location",
+          "sceneTitle": "Pilot episode station streets",
+          "scene": "T+L Asia notes Noryangjin Station and surrounding crossings—including the cup-rice street area—appear in the pilot episode.",
+          "visit": "View from public station exits and sidewalks. The fish market complex is optional and separate from the drama beat.",
+          "query": "노량진역",
+          "episode": "Episode 1",
+          "source": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Travel + Leisure Asia · Dynamite Kiss locations",
+          "url": "https://www.travelandleisureasia.com/hk/destinations/asia/places-in-south-korea-where-dynamite-kiss-was-filmed/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "Butterfly Prime Video",
+        "버터플라이 드라마"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "butterfly-seoul-espionage",
+      "title": "Butterfly",
+      "ko": "버터플라이",
+      "course": "Station, hanok lanes, Dongdaemun and the Han bridges",
+      "hook": "Trace Seoul Station, Bukchon, Dongdaemun and the Seogang–Mapo bridge corridor used while Amazon’s Butterfly filmed across the capital.",
+      "duration": "4–5 hours",
+      "transport": "Subway + walks; bridge viewpoints from riverside paths",
+      "start": "Seoul Station",
+      "visitNote": "Seoul Metropolitan Government confirmed location support for Hangang, Yeouido and Dongdaemun. CinemaHolic reports Seoul Station, Bukchon and the Seogang and Mapo bridges among downtown sites. Specific episode-by-episode beat sheets are limited—visit for the documented places, not invented scene dialogue.",
+      "format": "Drama",
+      "category": "international-series",
+      "maxHours": 5,
+      "tourArea": "Central Seoul and the Han River",
+      "seoTitle": "Butterfly Amazon Series Seoul Filming Locations Walk",
+      "seoDescription": "Self-guided Butterfly stops at Seoul Station, Bukchon, Dongdaemun and the Seogang–Mapo Han River bridges, with Seoul city and press sources.",
+      "stops": [
+        {
+          "name": "Seoul Station",
+          "ko": "서울역",
+          "kind": "Filming location",
+          "sceneTitle": "Key action at the capital’s rail hub",
+          "scene": "CinemaHolic reports iconic Seoul Station was used for key action scenes, with the city’s high-speed rail environment feeding the spy thriller’s pace.",
+          "visit": "Stay in public concourses and plazas. Security areas are off-limits.",
+          "query": "서울역",
+          "episode": "",
+          "source": "https://thecinemaholic.com/butterfly-where-filmed/"
+        },
+        {
+          "name": "Bukchon Hanok Village",
+          "ko": "북촌한옥마을",
+          "kind": "Filming location",
+          "sceneTitle": "Traditional lanes in the spy story",
+          "scene": "CinemaHolic lists Bukchon Hanok Village among Seoul neighborhoods featured in Butterfly’s character drama and city tapestry.",
+          "visit": "Use public visitor routes and keep noise down near homes.",
+          "query": "북촌한옥마을",
+          "episode": "",
+          "source": "https://thecinemaholic.com/butterfly-where-filmed/"
+        },
+        {
+          "name": "Dongdaemun",
+          "ko": "동대문",
+          "kind": "Filming location",
+          "sceneTitle": "City intensity with municipal support",
+          "scene": "Seoul’s English newsroom notes the city offered Dongdaemun among filming locations for the production, alongside Hangang River sites.",
+          "visit": "Explore public market and design-plaza edges. Night markets can be crowded.",
+          "query": "동대문",
+          "episode": "",
+          "source": "https://english.seoul.go.kr/seoul-awards-honorary-seoul-citizenship-to-daniel-dae-kim-lead-actor-producer-of-amazon-prime-video-series-being-filmed-in-seoul/"
+        },
+        {
+          "name": "Seogang and Mapo Bridges riverside",
+          "ko": "서강대교 · 마포대교 한강변",
+          "kind": "Filming location",
+          "sceneTitle": "Bridge establishing shots and a driving sequence",
+          "scene": "CinemaHolic names Seogang Bridge and Mapo Bridge for wide establishing shots and an intense driving sequence along the Han.",
+          "visit": "Use Han River Park paths for viewpoints. Do not stop vehicles on the bridges.",
+          "query": "서강대교 한강공원",
+          "episode": "",
+          "source": "https://thecinemaholic.com/butterfly-where-filmed/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The Cinema Holic · Butterfly filming locations",
+          "url": "https://thecinemaholic.com/butterfly-where-filmed/"
+        },
+        {
+          "label": "Seoul Metropolitan Government · production support note",
+          "url": "https://english.seoul.go.kr/seoul-awards-honorary-seoul-citizenship-to-daniel-dae-kim-lead-actor-producer-of-amazon-prime-video-series-being-filmed-in-seoul/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "Butterfly Prime Video"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "butterfly-busan-chungmu-market",
+      "title": "Butterfly",
+      "ko": "버터플라이",
+      "course": "Chungmu-dong Coastal Market",
+      "hook": "Visit Chungmu-dong Coastal Market, where David feeds Rebecca while on the run—and where Daniel Dae Kim invited his Busan family to watch the shoot.",
+      "duration": "1.5–2 hours",
+      "transport": "Walk around Jagalchi and the waterfront",
+      "start": "Chungmu-dong Coastal Market, Seo-gu, Busan",
+      "visitNote": "Cine21’s Busan Film Commission archive places this market sequence at Chungmu-dong Coastal Market (not Jagalchi). VisitBusan also promotes the coastal market as a Butterfly stop, though it mislabels the series as tvN. Treat it as a working fish market—ask before photographing vendors.",
+      "format": "Drama",
+      "category": "international-series",
+      "maxHours": 2,
+      "tourArea": "Chungmu-dong Coastal Market, Busan",
+      "seoTitle": "Butterfly Busan Filming Location: Chungmu-dong Coastal Market",
+      "seoDescription": "Visit Chungmu-dong Coastal Market in Busan, the verified Butterfly market sequence where Daniel Dae Kim invited family to set—sourced from Cine21’s Busan Film Commission archive.",
+      "stops": [
+        {
+          "name": "Chungmu-dong Coastal Market",
+          "ko": "충무동 해안시장",
+          "kind": "Filming location",
+          "sceneTitle": "Feeding Rebecca in the market chase",
+          "scene": "Cine21 reports that among Butterfly’s two Busan market sequences, the Chungmu-dong Coastal Market shoot captures David urging Rebecca to eat while they flee—drawn from Kim’s memory of love expressed as “eat something.” Kim invited about fifteen Busan relatives to watch that day’s filming.",
+          "visit": "Walk the public market lanes near Haen Saebyeok Market-gil. Morning hours are busiest; ask before photographing people at work.",
+          "query": "부산 충무동 해안시장",
+          "episode": "",
+          "source": "https://cine21.com/news/view/?mag_id=111261"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cine21 · Busan Film Commission archive on Butterfly",
+          "url": "https://cine21.com/news/view/?mag_id=111261"
+        },
+        {
+          "label": "VisitBusan · Chungmu-dong Coastal Market note",
+          "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2590"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "엄마 친구 아들"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "love-next-door-jongno-walk",
+      "title": "Love Next Door",
+      "ko": "엄마친구아들",
+      "course": "Ihwa stairs to Cheongun Park",
+      "hook": "A Jongno walking loop through Ihwa Mural Village, Gamgodang-gil, Yunboseon-gil and the childhood playground at Cheongun Park.",
+      "duration": "3–4 hours",
+      "transport": "Walk across Hyehwa, Bukchon edges and Gyeongbokgung-adjacent Cheongun",
+      "start": "Ihwa Mural Village stairs",
+      "visitNote": "Travel + Leisure Asia lists these Jongno stops with nearby subway exits. Ihwa’s mural stairs are residential—keep pathways clear. Cheongun Park is a neighborhood playground, not a ticketed attraction.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 4,
+      "tourArea": "Jongno walking routes, Seoul",
+      "seoTitle": "Love Next Door Seoul Filming Locations: Jongno Walking Route",
+      "seoDescription": "Walk Love Next Door filming spots in Jongno—Ihwa Mural Village, Gamgodang-gil, Yunboseon-gil and Cheongun Park—with scene notes from Travel + Leisure Asia.",
+      "stops": [
+        {
+          "name": "Ihwa Mural Village",
+          "ko": "이화벽화마을",
+          "kind": "Filming location",
+          "sceneTitle": "Poster stairs with the leads",
+          "scene": "T+L Asia highlights Ihwa Mural Village’s stairs as the place to recreate the Love Next Door poster pose with the protagonists.",
+          "visit": "Use public stair routes; residents live here year-round.",
+          "query": "이화벽화마을",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/in/destinations/asia/love-next-door-k-drama-filming-locations/"
+        },
+        {
+          "name": "Gamgodang-gil",
+          "ko": "감고당길",
+          "kind": "Filming location",
+          "sceneTitle": "Childhood hands along the alley",
+          "scene": "The guide places a flashback of the leads running hand-in-hand as children along Gamgodang-gil’s mix of traditional and modern houses.",
+          "visit": "Walk the public alley near Andong Presbyterian Church’s wider neighborhood.",
+          "query": "감고당길",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/in/destinations/asia/love-next-door-k-drama-filming-locations/"
+        },
+        {
+          "name": "Yunboseon-gil",
+          "ko": "윤보선길",
+          "kind": "Filming location",
+          "sceneTitle": "A street encounter on the way to work",
+          "scene": "T+L Asia notes Yunboseon-gil—also known from Goblin—as where Seung-hyo meets Seok-ryu on his way to the office.",
+          "visit": "Stay on the brick public lane; it is a quiet residential street.",
+          "query": "윤보선길",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/in/destinations/asia/love-next-door-k-drama-filming-locations/"
+        },
+        {
+          "name": "Cheongun Park",
+          "ko": "청운공원",
+          "kind": "Filming location",
+          "sceneTitle": "The childhood playground",
+          "scene": "The series uses Cheongun Park as the childhood playground where Seok-ryu cried alone and later reunites with Seung-hyo on the jungle gym.",
+          "visit": "Use playground equipment considerately when children are present.",
+          "query": "청운공원",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/in/destinations/asia/love-next-door-k-drama-filming-locations/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Travel + Leisure Asia · Love Next Door locations",
+          "url": "https://www.travelandleisureasia.com/in/destinations/asia/love-next-door-k-drama-filming-locations/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "내 남편과 결혼해 줘"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "marry-my-husband-downtown",
+      "title": "Marry My Husband",
+      "ko": "내 남편과 결혼해줘",
+      "course": "Mishmash lunch to Nodeul Island",
+      "hook": "Link Mishmash by Changdeokgung, Cheonggyecheon, Euljiro 1-ga’s rescue beat, Korea House and Nodeul Island into one downtown Seoul day.",
+      "duration": "5–6 hours",
+      "transport": "Walk + subway across Jongno, Euljiro, Chungmuro and Nodeul",
+      "start": "Mishmash near Changdeokgung",
+      "visitNote": "Travel + Leisure Asia lists these Seoul stops. Mishmash and Korea House are working venues—book if you plan to dine. Euljiro 1-ga Station is an active subway node; stay clear of platform edges.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 6,
+      "tourArea": "Downtown Seoul",
+      "seoTitle": "Marry My Husband Seoul Filming Locations Downtown Walk",
+      "seoDescription": "Follow Marry My Husband through Mishmash, Cheonggyecheon, Euljiro 1-ga, Korea House and Nodeul Island with Travel + Leisure Asia source notes.",
+      "stops": [
+        {
+          "name": "Mishmash",
+          "ko": "미쉬매쉬",
+          "kind": "Filming location",
+          "sceneTitle": "Gukbap near Changdeokgung",
+          "scene": "Episode 1 sends Kang Ji-won and Yoo Ji-hyuk to Mishmash, a contemporary Korean diner near Changdeokgung, for gukbap.",
+          "visit": "Visit as a paying guest if open, or photograph the exterior from the street.",
+          "query": "서울 미쉬매쉬 창덕궁",
+          "episode": "Episode 1",
+          "source": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+        },
+        {
+          "name": "Cheonggyecheon",
+          "ko": "청계천",
+          "kind": "Filming location",
+          "sceneTitle": "Streamside downtown pause",
+          "scene": "T+L Asia lists Cheonggyecheon among the series’ Seoul backdrops—a restored urban stream popular for walks.",
+          "visit": "Use the public stream paths; stairs can be slippery after rain.",
+          "query": "청계천",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+        },
+        {
+          "name": "Euljiro 1-ga Station / Gwanggyo",
+          "ko": "을지로1가역 광교",
+          "kind": "Filming location",
+          "sceneTitle": "The station rescue",
+          "scene": "The guide highlights Euljiro 1-ga Station as the setting where Yoo Ji-hyuk saves Kang Ji-won—one of the series’ most-cited urban beats.",
+          "visit": "Stay in public concourses and exits. Do not obstruct gates during rush hour.",
+          "query": "을지로1가역",
+          "episode": "",
+          "source": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+        },
+        {
+          "name": "Korea House",
+          "ko": "한국의집",
+          "kind": "Filming location",
+          "sceneTitle": "Heritage dining in Episode 3",
+          "scene": "Korea House in Chungmuro appears in Episode 3 as a culinary and cultural landmark on the shoot list.",
+          "visit": "Cultural performances and dining are ticketed—check the official schedule if you want more than the exterior.",
+          "query": "한국의집 충무로",
+          "episode": "Episode 3",
+          "source": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+        },
+        {
+          "name": "Nodeul Island",
+          "ko": "노들섬",
+          "kind": "Filming location",
+          "sceneTitle": "Episode 4 island cultural stop",
+          "scene": "Nodeul Island features in Episode 4 (and other dramas). The Han River island hosts library, live-house and gallery spaces.",
+          "visit": "Walk the public island paths under Hangang Bridge. Indoor venues may have separate hours.",
+          "query": "노들섬",
+          "episode": "Episode 4",
+          "source": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Travel + Leisure Asia · Marry My Husband locations",
+          "url": "https://www.travelandleisureasia.com/sea/destinations/southeast-asia/marry-my-husband-shooting-locations/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "Bon Appetit, Your Majesty",
+        "폭군의 셰프"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "bon-appetit-andong-gosanjeong",
+      "title": "Bon Appétit, Your Majesty",
+      "ko": "폭군의 셰프",
+      "course": "Gosanjeong on the Andong river",
+      "hook": "Spend a quieter half-day at Andong’s Gosanjeong pavilion area, confirmed by Korean press and Andong City as a Bon Appétit location.",
+      "duration": "2–3 hours",
+      "transport": "Local taxi or bus from Andong; walk around the pavilion grounds",
+      "start": "Gosanjeong Pavilion area, Andong",
+      "visitNote": "KDramaPins rates Gosanjeong as confirmed by multiple press sources, with Andong City affirming filming by phone. Travel from Seoul is extra. We skipped Yongin’s Dae Jang Geum Park here because that pin remains fan-spotted only.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 3,
+      "tourArea": "Gosanjeong, Andong",
+      "seoTitle": "Bon Appétit, Your Majesty Andong Filming Location: Gosanjeong",
+      "seoDescription": "Visit Gosanjeong Pavilion in Andong, a press-confirmed Bon Appétit, Your Majesty filming area beside the river.",
+      "stops": [
+        {
+          "name": "Gosanjeong Pavilion area",
+          "ko": "안동 고산정",
+          "kind": "Filming location",
+          "sceneTitle": "Riverside pavilion used on location",
+          "scene": "KDramaPins cites Korean press and an Andong City confirmation that Bon Appétit, Your Majesty filmed around Gosanjeong, including the pavilion and ferry-landing setting.",
+          "visit": "Stay on public paths around the pavilion. Confirm any seasonal closures for the riverside approach.",
+          "query": "안동 고산정",
+          "episode": "",
+          "source": "https://kdramapins.com/dramas/bon-appetit/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KDramaPins · Bon Appétit locations (press-confirmed Gosanjeong)",
+          "url": "https://kdramapins.com/dramas/bon-appetit/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "Bon Appetit, Your Majesty",
+        "폭군의 셰프"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "bon-appetit-mungyeong-saejae",
+      "title": "Bon Appétit, Your Majesty",
+      "ko": "폭군의 셰프",
+      "course": "Mungyeong Saejae open film set",
+      "hook": "Walk the Joseon streets of Mungyeong Saejae’s open set, reported by Korean press as a Bon Appétit filming venue.",
+      "duration": "2–3 hours",
+      "transport": "Local transport or taxi to Mungyeong Saejae Open Film Set",
+      "start": "Mungyeong Saejae Open Film Set entrance",
+      "visitNote": "KDramaPins labels Mungyeong Saejae Open Set as reported by press (not the same confirmation level as Gosanjeong). This is a ticketed outdoor set. Yongin Dae Jang Geum Park is omitted until a press-level source appears.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 3,
+      "tourArea": "Mungyeongsaejae, Mungyeong",
+      "seoTitle": "Bon Appétit, Your Majesty Mungyeong Saejae Open Set Visit",
+      "seoDescription": "Visit Mungyeong Saejae Open Film Set, a press-reported Bon Appétit, Your Majesty filming location in North Gyeongsang.",
+      "stops": [
+        {
+          "name": "Mungyeong Saejae Open Film Set",
+          "ko": "문경새재 오픈세트장",
+          "kind": "Filming location",
+          "sceneTitle": "Joseon streets on an open set",
+          "scene": "Press-reported coverage compiled by KDramaPins places Bon Appétit scenes at the Mungyeong Saejae open film set, a purpose-built historical streetscape.",
+          "visit": "Buy the set ticket and follow posted paths. This is a film set visit, not a surviving Joseon town.",
+          "query": "문경새재 오픈세트장",
+          "episode": "",
+          "source": "https://kdramapins.com/dramas/bon-appetit/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KDramaPins · Bon Appétit locations (reported Mungyeong set)",
+          "url": "https://kdramapins.com/dramas/bon-appetit/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "대도시의 사랑법"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "love-in-the-big-city-seoul",
+      "title": "Love in the Big City",
+      "ko": "대도시의 사랑법",
+      "course": "Itaewon nights, Namsan air, Hongdae live music",
+      "hook": "A Seoul film loop through Itaewon’s nightlife streets, Namsan Park and Hongdae’s Unplugged—locations listed for the 2024 feature.",
+      "duration": "3–4 hours",
+      "transport": "Subway between Itaewon, Namsan approaches and Hongdae",
+      "start": "Itaewon Station area",
+      "visitNote": "LynnTop lists Itaewon King Club, Namsan Park and Unplugged Hongdae among filming locations without a detailed beat-by-beat breakdown. Treat King Club as a nightlife venue—exterior and public streets only unless you enter as a guest. Avoid inventing dialogue-specific camera marks.",
+      "format": "Film",
+      "category": "korean-film",
+      "maxHours": 4,
+      "tourArea": "Itaewon, Namsan and Hongdae, Seoul",
+      "seoTitle": "Love in the Big City Filming Locations: Itaewon to Hongdae",
+      "seoDescription": "Visit Love in the Big City filming areas in Itaewon, Namsan Park and Unplugged Hongdae with cautious notes from published location lists.",
+      "stops": [
+        {
+          "name": "Itaewon nightlife streets / King Club area",
+          "ko": "이태원 · 킹클럽 일대",
+          "kind": "Filming location",
+          "sceneTitle": "Itaewon’s nightlife fabric",
+          "scene": "LynnTop’s location guide names Itaewon King Club among the film’s nightlife settings in a district known for international bars and LGBTQ+-friendly venues.",
+          "visit": "Photograph from public sidewalks. Club entry is age-restricted and separate from this walk.",
+          "query": "이태원 킹클럽",
+          "episode": "",
+          "source": "https://lynntop.com/love-in-the-big-city-filming-locations/"
+        },
+        {
+          "name": "Namsan Park",
+          "ko": "남산공원",
+          "kind": "Filming location",
+          "sceneTitle": "Central Seoul’s mountain park",
+          "scene": "The same guide lists Namsan Park—the urban park surrounding Namsan—as a filming location in the film’s Seoul tapestry.",
+          "visit": "Use public trails. N Seoul Tower tickets are optional add-ons.",
+          "query": "남산공원",
+          "episode": "",
+          "source": "https://lynntop.com/love-in-the-big-city-filming-locations/"
+        },
+        {
+          "name": "Unplugged, Hongdae",
+          "ko": "홍대 언플러그드",
+          "kind": "Filming location",
+          "sceneTitle": "Live-music Hongdae stop",
+          "scene": "LynnTop names Unplugged Hongdae, a live-music venue in the university district’s arts and cafe belt.",
+          "visit": "Check show times if you want to enter; otherwise view the street presence from Hongdae’s public lanes.",
+          "query": "홍대 언플러그드",
+          "episode": "",
+          "source": "https://lynntop.com/love-in-the-big-city-filming-locations/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LynnTop · Love in the Big City filming locations",
+          "url": "https://lynntop.com/love-in-the-big-city-filming-locations/"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Taiwan PTT and Douban reviews document lasting affection for the series’ campus romance; Incheon’s city blog and Korean press confirm Inha University filming. This is fan interest plus location evidence, not a rankings claim.",
+      "audienceKo": "",
+      "aliases": [
+        "역도 요정 김복주",
+        "Kim Bok-joo"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "weightlifting-fairy-inha",
+      "title": "Weightlifting Fairy Kim Bok-joo",
+      "ko": "역도요정 김복주",
+      "course": "A quiet campus walk at Inha",
+      "hook": "Trace Bok-joo and Jun-hyung’s Inha University grounds—from the student cafeteria exterior to Ingyeong Lake and Biryong Tower—without promising indoor access.",
+      "duration": "1.5–2 hours",
+      "transport": "Walk on Inha University’s Yonghyeon campus",
+      "start": "Inha University student center / cafeteria exterior",
+      "visitNote": "A 2017 Dailyan report places Episode 14’s secret hand-holding in Inha’s student cafeteria on 24 Dec 2016. Incheon’s city blog confirms campus filming for the series. Ingyeong Lake and Biryong Tower scene IDs come from a 2017 visitor blog and were not independently re-matched to broadcast masters here. Outsider access to cafeteria interiors is not guaranteed—keep this an outdoor campus walk.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 2,
+      "tourArea": "Inha University, Incheon",
+      "seoTitle": "Weightlifting Fairy Kim Bok-joo: Inha University Campus Walk",
+      "seoDescription": "Visit Inha University filming grounds for Weightlifting Fairy Kim Bok-joo—cafeteria exterior, Ingyeong Lake and Biryong Tower—with clear access caveats.",
+      "stops": [
+        {
+          "name": "Inha University student cafeteria exterior",
+          "ko": "인하대 학생식당 주변",
+          "kind": "Filming location",
+          "sceneTitle": "Episode 14’s secret hand-holding",
+          "scene": "Dailyan’s 4 January 2017 location report states the Episode 14 cafeteria hand-holding between Bok-joo and Jun-hyung was filmed at Inha University’s student cafeteria on 24 December 2016.",
+          "visit": "View the student-center exterior from public campus paths. Do not assume visitors may enter or dine in the filming cafeteria.",
+          "query": "인하대학교 학생식당",
+          "episode": "Episode 14",
+          "source": "https://v.daum.net/v/20170104220207159"
+        },
+        {
+          "name": "Ingyeong Lake",
+          "ko": "인경호",
+          "kind": "Filming location",
+          "sceneTitle": "Snacks and reunions by the campus lake",
+          "scene": "A 2017 visitor walkthrough identifies Ingyeong Lake with snack-sharing and reunion beats. Treat episode numbers from that single visitor account as provisional.",
+          "visit": "Walk the lakeside paths on campus. Stay out of restricted shoreline or maintenance zones.",
+          "query": "인하대 인경호",
+          "episode": "",
+          "source": "https://ruffeecola.blogspot.com/2017/11/inha-university-incheon.html"
+        },
+        {
+          "name": "Biryong Tower area",
+          "ko": "비룡탑",
+          "kind": "Filming location",
+          "sceneTitle": "Coaches’ barbecue circle",
+          "scene": "The same visitor guide points to the circular rest area by Biryong Tower for a coaches’ barbecue scene. Independent broadcast matching was not completed for this stop.",
+          "visit": "Use open plaza space around the tower. Campus photography rules may apply during exams or events.",
+          "query": "인하대 비룡탑",
+          "episode": "",
+          "source": "https://ruffeecola.blogspot.com/2017/11/inha-university-incheon.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Dailyan · Episode 14 cafeteria filming report",
+          "url": "https://v.daum.net/v/20170104220207159"
+        },
+        {
+          "label": "Incheon city blog · Inha University filming note",
+          "url": "https://blog.naver.com/incheontogi/223037303805"
+        },
+        {
+          "label": "Travel Tales · campus visitor walkthrough",
+          "url": "https://ruffeecola.blogspot.com/2017/11/inha-university-incheon.html"
+        },
+        {
+          "label": "PTT · fan appreciation thread",
+          "url": "https://www.ptt.cc/bbs/KoreaDrama/M.1484239118.A.E74.html"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "폭싹속았수다",
+        "Tangerines"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "tangerines-east-jeju-childhood",
+      "title": "When Life Gives You Tangerines",
+      "ko": "폭싹 속았수다",
+      "course": "Gimnyeong shores to Seongsan’s silhouette",
+      "hook": "Spend an East Jeju day where Visit Jeju places childhood haenyeo coves at Gimnyeong and Ae-sun’s horizon at Seongsan Ilchulbong.",
+      "duration": "4–5 hours",
+      "transport": "Bus or rental car along East Jeju between Gimnyeong and Seongsan",
+      "start": "Gimnyeong Beach (Delmoondo Gimnyeong stretch)",
+      "visitNote": "Visit Jeju’s official Tangerines guide pins Gimnyeong for Episodes 1 and 3 and Seongsan Ilchulbong for Episode 2 childhood scenes. Peak climbing tickets and hours vary by season. The Andong Dodong-ri village was a temporary set and has been dismantled—do not plan that stop.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 5,
+      "tourArea": "Gimnyeong and Seongsan, Jeju",
+      "seoTitle": "When Life Gives You Tangerines East Jeju: Gimnyeong & Seongsan",
+      "seoDescription": "Follow When Life Gives You Tangerines to Gimnyeong Beach and Seongsan Ilchulbong with Visit Jeju’s official filming-location notes.",
+      "stops": [
+        {
+          "name": "Gimnyeong Beach haenyeo cove",
+          "ko": "김녕해수욕장",
+          "kind": "Filming location",
+          "sceneTitle": "Childhood by the haenyeo shore",
+          "scene": "Visit Jeju places the emerald haenyeo beaches of young Ae-sun and Gwan-sik at Gimnyeong, specifying the beach in front of Delmoondo Gimnyeong for Episodes 1 and 3.",
+          "visit": "Use the public beach and coastal path. Haenyeo experience programs are optional paid add-ons.",
+          "query": "김녕해수욕장",
+          "episode": "Episodes 1 & 3",
+          "source": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+        },
+        {
+          "name": "Seongsan Ilchulbong and nearby canola fields",
+          "ko": "성산일출봉",
+          "kind": "Filming location",
+          "sceneTitle": "Childhood horizon at Sunrise Peak",
+          "scene": "Visit Jeju notes Seongsan Ilchulbong frequently behind childhood scenes in Episode 2, with neighboring canola fields featured in a hometown-style festival segment.",
+          "visit": "Pay peak admission if you climb; the silhouette is also visible from base meadows. Canola bloom is seasonal.",
+          "query": "성산일출봉",
+          "episode": "Episode 2",
+          "source": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Visit Jeju · When Life Gives You Tangerines locations",
+          "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "폭싹속았수다",
+        "Tangerines"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "tangerines-gochang-canola",
+      "title": "When Life Gives You Tangerines",
+      "ko": "폭싹 속았수다",
+      "course": "The mainland canola field kiss",
+      "hook": "The first kiss among yellow blossoms is set on Jeju but was filmed at Borinara Hagwon Farm in Gochang—plan it as its own mainland outing.",
+      "duration": "2–3 hours",
+      "transport": "Intercity bus or car to Gochang, then local taxi to the farm",
+      "start": "Borinara Hagwon Farm, Gochang",
+      "visitNote": "KoreaRoute’s Tangerines guide identifies Borinara Hagwon Farm as the Volume I canola-field kiss location on the mainland. Bloom peaks in spring; fields are large—walk beyond the gate for space. This is not on Jeju.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 3,
+      "tourArea": "Borinara Hagwon Farm, Gochang",
+      "seoTitle": "When Life Gives You Tangerines Gochang Canola Field Visit",
+      "seoDescription": "Visit Borinara Hagwon Farm in Gochang, the mainland canola field used for When Life Gives You Tangerines’ first-kiss scene.",
+      "stops": [
+        {
+          "name": "Borinara Hagwon Farm",
+          "ko": "고창 보리나라 학원농장",
+          "kind": "Filming location",
+          "sceneTitle": "First kiss in the canola",
+          "scene": "Location research compiled at KoreaRoute places Ae-sun and Gwan-sik’s Volume I canola-field kiss at Borinara Hagwon Farm in Gongeum-myeon, Gochang—even though the story frames the field as Jeju.",
+          "visit": "Confirm seasonal bloom and any festival fees. Stay on farm visitor paths and leave crops untrampled.",
+          "query": "고창 보리나라 학원농장",
+          "episode": "",
+          "source": "https://korearoute.com/dramas/tangerines"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KoreaRoute · Tangerines filming map (Gochang canola)",
+          "url": "https://korearoute.com/dramas/tangerines"
+        },
+        {
+          "label": "Visit Jeju · Jeju-side Tangerines context",
+          "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_300000000013461"
+        }
+      ]
+    },
+    {
+      "audienceType": "International screen tourism",
+      "audience": "Selected for international fans of Korean screen stories; this is an editorial selection, not a popularity ranking.",
+      "audienceKo": "",
+      "aliases": [
+        "오징어게임"
+      ],
+      "checkedAt": "2026-12-24",
+      "image": "",
+      "imageType": "Itinerary",
+      "imageCaption": "",
+      "credit": "",
+      "imageSource": "",
+      "id": "squid-s2-jongno-recruiter",
+      "title": "Squid Game",
+      "ko": "오징어 게임",
+      "course": "Season 2 Recruiter through Jongno",
+      "hook": "Follow the Recruiter’s Season 2 bread offer at Tapgol Park, the Jonggak Station reunion and the chase past Daerim Sangga—Seoul city magazine’s own pins.",
+      "duration": "2–3 hours",
+      "transport": "Walk + subway in Jongno and Euljiro",
+      "start": "Tapgol Park, Jongno",
+      "visitNote": "Seoul Love (Seoul Metropolitan Government magazine) documents these Season 2 locations. Tapgol Park is a historic public park and elder community space—be respectful. Game arenas were studio sets in Daejeon and are not visitable here. Seogang Bridge appears in Season 2 but sits across the city; keep it for another outing.",
+      "format": "Drama",
+      "category": "drama",
+      "maxHours": 3,
+      "tourArea": "Jongno and Euljiro, Seoul",
+      "seoTitle": "Squid Game Season 2 Filming Locations: Tapgol to Euljiro",
+      "seoDescription": "Walk Squid Game Season 2 Seoul locations—Tapgol Park, Jonggak Station and Daerim Sangga—using Seoul city’s published filming notes.",
+      "stops": [
+        {
+          "name": "Tapgol Park",
+          "ko": "탑골공원",
+          "kind": "Filming location",
+          "sceneTitle": "Bread or lottery tickets",
+          "scene": "Seoul Love describes Season 2 Episode 1’s Recruiter offering homeless men bread or lottery tickets at Tapgol Park (Jong-ro 99), then trampling leftover bread.",
+          "visit": "Visit during posted park hours. Remember the real park is a March 1st Movement historic site and quiet gathering place.",
+          "query": "탑골공원",
+          "episode": "Season 2 Episode 1",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        },
+        {
+          "name": "Jonggak Station",
+          "ko": "종각역",
+          "kind": "Filming location",
+          "sceneTitle": "Finding the Recruiter again",
+          "scene": "Seoul Love notes Gi-hun searches subway stations and finally confronts the Recruiter again at Jonggak Station after trying places such as Oksu and Hangangjin.",
+          "visit": "Use public platforms with a valid fare. Do not film in ways that block passengers.",
+          "query": "종각역",
+          "episode": "Season 2",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        },
+        {
+          "name": "Daerim Sangga (Daelim Plaza), Euljiro 4-ga",
+          "ko": "을지로 대림상가 앞",
+          "kind": "Filming location",
+          "sceneTitle": "The chase that slips away",
+          "scene": "Seoul Love places Gi-hun’s failed chase of the Recruiter in front of Daerim Sangga in Euljiro 4-ga, among electronics shops and old signage.",
+          "visit": "Stay on public sidewalks around the working arcade. Shopkeepers are not set dressing.",
+          "query": "을지로4가 대림상가",
+          "episode": "Season 2",
+          "source": "https://love.seoul.go.kr/articles/10385"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Seoul Love · Squid Game Seoul locations",
+          "url": "https://love.seoul.go.kr/articles/10385"
+        }
+      ]
     }
   ]
 }

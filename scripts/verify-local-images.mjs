@@ -13,6 +13,7 @@ const reviewedPhase1 = JSON.parse(await readFile(resolve(root, "docs/reviewed-im
 const phase2Paths = [
   "docs/reviewed-image-assets-phase2-batch1.json",
   "docs/reviewed-image-assets-phase2-batch2-3.json",
+  "docs/reviewed-image-assets-phase2-batch4-5.json",
 ];
 let reviewedPhase2 = {};
 for (const rel of phase2Paths) {

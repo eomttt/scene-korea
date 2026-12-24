@@ -1,0 +1,148 @@
+{
+  "_comment": "Phase 2 Batches 4–5: NEW local WebP slides (slot 2+) only. Slide 1 stays the existing Vercel Blob asset. Prefer fewer accurate stop-matched photos over fillers. Gaps recorded in docs/phase2-image-rollout.md.",
+  "batch": "phase2-batch4-5",
+  "routes": {
+    "misaeng-seoul-square-first-day": [
+      {
+        "slot": 2,
+        "file": "서울스퀘어 2024.jpg",
+        "stop": "Seoul Square exterior",
+        "kind": "Filming location",
+        "caption": "Street-level façade of Seoul Square with the SEOUL SQUARE lettering above the entrance. Same building as the elevated Hangang-daero cover; distinct sidewalk angle."
+      }
+    ],
+    "avengers-sevit-lab": [
+      {
+        "slot": 2,
+        "file": "Korea Sevit Island 02 (15354607748).jpg",
+        "stop": "Some Gavit, Some Sevit / Chavit lattice island",
+        "kind": "Filming location",
+        "caption": "Close view of the lattice-clad Chavit island at Some Sevit on the Hangang. Distinct from the wide three-island cover."
+      },
+      {
+        "slot": 3,
+        "file": "Korea Sevit Island 03 (15517056026).jpg",
+        "stop": "Some Sevit deck walkway",
+        "kind": "Filming location",
+        "caption": "Wooden deck and connecting walkways at Some Sevit. Same floating-island complex; boardwalk angle not shown on the cover."
+      }
+    ],
+    "black-panther-jagalchi-pursuit": [
+      {
+        "slot": 2,
+        "file": "Jagalchi Market entrance.jpg",
+        "stop": "Jagalchi Market streets / entrance arch",
+        "kind": "Filming location",
+        "caption": "Green street arch reading 부산의 명소 자갈치 시장 at the Jagalchi Market entrance. Distinct from the seagull-roof market-building cover."
+      }
+    ],
+    "black-panther-gwangalli-night": [
+      {
+        "slot": 2,
+        "file": "Busan Gwangandaegyo Bridge.jpg",
+        "stop": "Gwangalli Beach boulevard / Gwangan Bridge at night",
+        "kind": "Filming location",
+        "caption": "Gwangan Bridge illuminated at night, photographed from Gwangalli Beach sand. Distinct from the daytime elevated beachfront-road cover."
+      }
+    ],
+    "oldboy-choryang-dumpling-clue": [
+      {
+        "slot": 2,
+        "file": "Chinatown gate in Busan.jpg",
+        "stop": "Choryang Chinatown / neighborhood around Jangseonghyang",
+        "kind": "Nearby scenery",
+        "caption": "Ornate dragon paifang gate at Busan Chinatown in Choryang. Neighborhood landmark near the dumpling restaurant stop; distinct from the red/yellow commercial Chinatown arch cover. Restaurant exterior not pictured."
+      }
+    ],
+    "train-to-busan-bujeon-escape": [
+      {
+        "slot": 2,
+        "file": "Korail Bujeon Station Platform1.jpg",
+        "stop": "Bujeon railway station platforms",
+        "kind": "Filming location",
+        "caption": "Korail Mugunghwa train at Bujeon Station platform 3 under the canopy. Distinct from the station-entrance sign cover."
+      }
+    ],
+    "twentieth-century-gyeongju-school-trip": [
+      {
+        "slot": 2,
+        "file": "대릉원 (2).jpg",
+        "stop": "Daereungwon Tomb Complex",
+        "kind": "Filming location",
+        "caption": "Silla royal tumulus at Daereungwon Ancient Tomb Complex with spring blossoms. Exact second stop on this Gyeongju school-trip route; Cheomseongdae remains the cover."
+      }
+    ],
+    "moonlight-suwon-palace-days": [
+      {
+        "slot": 2,
+        "file": "2009-01-24 - Jungyangmun.JPG",
+        "stop": "Jungyangmun courtyard",
+        "kind": "Filming location",
+        "caption": "Snow-dusted Jungyangmun (中陽門) courtyard gate inside Hwaseong Haenggung. Exact third palace stop; distinct from the Bongsudang Hall cover."
+      }
+    ],
+    "host-ichon-final-pursuit": [
+      {
+        "slot": 2,
+        "file": "KORAIL Class 8200 with Mugunghwa-ho passing through Hangang Railway Bridge 20240501113050.jpg",
+        "stop": "Hangang Railway Bridge north-bank view",
+        "kind": "Filming location",
+        "caption": "Hangang Railway Bridge with a Korail train crossing the Han River, riverside park edge visible. Exact second stop; distinct from the Wonhyo Bridge cover. Aerial/FoP skyline candidates rejected."
+      }
+    ],
+    "goblin-incheon-summons": [
+      {
+        "slot": 2,
+        "file": "Jayu Park 20230430 024.jpg",
+        "stop": "Jayu Park, in front of G-Mart",
+        "kind": "Filming location",
+        "caption": "Central plaza of Jayu Park in Incheon with the clock tower and Centennial monument. Exact second park stop; distinct from the Hanmi Bookstore cover."
+      }
+    ],
+    "my-love-star-petite-france-kiss": [
+      {
+        "slot": 2,
+        "file": "Petite France Korea 01.jpg",
+        "stop": "Petite France",
+        "kind": "Filming location",
+        "caption": "Hillside white façades and terracotta roofs inside Petite France, Gapyeong. Same village as the Little Prince statue cover; distinct lower-village angle."
+      }
+    ],
+    "business-proposal-jayu-promise": [
+      {
+        "slot": 2,
+        "file": "Statue of Douglas MacArthur.jpg",
+        "stop": "Jayu Park / MacArthur statue landmark",
+        "kind": "Filming location",
+        "caption": "General Douglas MacArthur statue inside Jayu Park, Incheon. Exact park landmark on this proposal walk; distinct from the shaded walkway cover."
+      }
+    ],
+    "mr-sunshine-andong-lets-love": [
+      {
+        "slot": 2,
+        "file": "Manhyujeong 20220130 02.jpg",
+        "stop": "Manhyujeong Pavilion and bridge",
+        "kind": "Filming location",
+        "caption": "Manhyujeong Pavilion above the single-log bridge and rocky stream in Andong. Exact pavilion-and-bridge stop; winter angle distinct from the KTO cover."
+      }
+    ],
+    "winter-sonata-yongpyong-mountain-love": [
+      {
+        "slot": 2,
+        "file": "Balwangsan (2).jpg",
+        "stop": "Dragon Castle, Balwangsan / summit photo zone",
+        "kind": "Nearby scenery",
+        "caption": "발왕산 summit photo-zone frame overlooking the Taebaek range at Yongpyong. Summit scenery for the Balwangsan / Dragon Castle stop; gondola-base boarding remains the cover. Castle exterior not pictured."
+      }
+    ],
+    "avengers-gangnam-motorcycle-chase": [
+      {
+        "slot": 2,
+        "file": "Gangam 004.JPG",
+        "stop": "Gangnam-daero filming corridor",
+        "kind": "Filming location",
+        "caption": "Daytime Gangnam-daero sidewalk with media poles and Pagoda signage in the Gangnam Station corridor. Distinct from the night Gangnam-daero cover."
+      }
+    ]
+  }
+}

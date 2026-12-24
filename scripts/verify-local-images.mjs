@@ -10,11 +10,17 @@ import sharp from "sharp";
 const root = resolve(import.meta.dirname, "..");
 const approved = JSON.parse(await readFile(resolve(root, "src/domains/drama/data/approved-images.json"), "utf8"));
 const reviewedPhase1 = JSON.parse(await readFile(resolve(root, "docs/reviewed-image-assets-phase1.json"), "utf8"));
+const phase2Paths = [
+  "docs/reviewed-image-assets-phase2-batch1.json",
+  "docs/reviewed-image-assets-phase2-batch2-3.json",
+];
 let reviewedPhase2 = {};
-try {
-  reviewedPhase2 = JSON.parse(await readFile(resolve(root, "docs/reviewed-image-assets-phase2-batch1.json"), "utf8"));
-} catch {
-  reviewedPhase2 = {};
+for (const rel of phase2Paths) {
+  try {
+    Object.assign(reviewedPhase2, JSON.parse(await readFile(resolve(root, rel), "utf8")));
+  } catch {
+    // optional batch manifest
+  }
 }
 const reviewed = { ...reviewedPhase1, ...reviewedPhase2 };
 

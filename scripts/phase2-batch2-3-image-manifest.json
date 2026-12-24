@@ -1,0 +1,207 @@
+{
+  "_comment": "Phase 2 Batches 2–3: NEW local WebP slides (slot 2+) only. Slide 1 stays the existing Vercel Blob asset. Prefer fewer accurate stop-matched photos over fillers. Gaps in docs/phase2-image-rollout.md.",
+  "batch": "phase2-batch2-3",
+  "routes": {
+    "alchemy-return": [
+      {
+        "slot": 2,
+        "file": "Taejo village.jpg",
+        "stop": "Mungyeongsaejae Open Set (Kaesong mockup / village overview)",
+        "kind": "Filming location",
+        "caption": "Elevated overview of the Kaesong mockup village inside Mungyeongsaejae Open Film Set. Same open-set complex as the street cover; Seonyudong Valley left empty — no verified free-license valley photo."
+      }
+    ],
+    "startup-dream": [
+      {
+        "slot": 2,
+        "file": "문화비축기지 T6.jpg",
+        "stop": "Oil Tank Culture Park / T6",
+        "kind": "Filming location",
+        "caption": "Tank T6 community center at Mapo Oil Tank Culture Park (문화비축기지), with the T6 label on the entrance. Exact Sandbox / oil-tank stop on this Start-Up walk."
+      },
+      {
+        "slot": 3,
+        "file": "문화비축기지 T2.jpg",
+        "stop": "Oil Tank Culture Park / T2",
+        "kind": "Filming location",
+        "caption": "Tank T2 bunker facade at Oil Tank Culture Park. Second tank landmark on the same Mapo stop as T6."
+      }
+    ],
+    "king-between-worlds": [
+      {
+        "slot": 2,
+        "file": "Ahopsan forest.jpg",
+        "stop": "Ahopsan Forest bamboo path / stone pillars",
+        "kind": "Filming location",
+        "caption": "Bamboo path and perforated stone pillars inside Ahopsan Forest, Busan. Exact forest stop from The King: Eternal Monarch (Haeundae Cinema Street left empty — no verified free-license match)."
+      }
+    ],
+    "strong-girl-first-dates": [
+      {
+        "slot": 2,
+        "file": "Yeouido Han River Park 1.jpg",
+        "stop": "Yeouido Hangang Park",
+        "kind": "Filming location",
+        "caption": "Water-plaza and riverside walk at Yeouido Hangang Park. Exact Yeouido park stop, distinct from the Boramae pond cover."
+      }
+    ],
+    "something-rain-seochon": [
+      {
+        "slot": 2,
+        "file": "TongIn Market Entrance.jpg",
+        "stop": "Tongin Market / Sejong Village Food Culture Street area",
+        "kind": "Filming location",
+        "caption": "Entrance arch of Tongin Market (통인시장) in Seochon. Landmark for the Sejong Village Food Culture Street stop; Omusa café exterior not pictured."
+      }
+    ],
+    "blue-sea-seoul-promise": [
+      {
+        "slot": 2,
+        "file": "Namsan Tower, Seoul - Namsan2299.jpg",
+        "stop": "Namsan Seoul Tower exterior",
+        "kind": "Filming location",
+        "caption": "N Seoul Tower illuminated at night behind Namsan Palgakjeong. Exterior tower landmark; distinct from the northeast view-from-tower cover."
+      }
+    ],
+    "romance-bonus-recognition": [
+      {
+        "slot": 2,
+        "file": "연남동 (20240803) 1.jpg",
+        "stop": "Yeonnam-dong cafe street (Gyeongui Line Forest Park edge)",
+        "kind": "Nearby scenery",
+        "caption": "Yeonnam-dong shopfronts along the Gyeongui Line Forest Park edge. Neighborhood cafe-street atmosphere; Thanks Oat and Royal Saloon exteriors are not pictured."
+      }
+    ],
+    "she-pretty-seochon": [
+      {
+        "slot": 2,
+        "file": "Yoon Dongju 16 (7869273666).jpg",
+        "stop": "Poet’s Hill trail sign",
+        "kind": "Filming location",
+        "caption": "Trail sign reading ‘Hill of poet yundongju’ on the path up to Poet’s Hill. Approach path distinct from the Seosi poetry-stone cover; Yeonghwaru left empty — no verified free-license match."
+      }
+    ],
+    "goblin-seoul-walls": [
+      {
+        "slot": 2,
+        "file": "Deoksugung Doldamgil.jpg",
+        "stop": "Deoksugung Doldamgil / Jeong-dong stonewall",
+        "kind": "Filming location",
+        "caption": "Daytime Deoksugung Stonewall Walkway (덕수궁 돌담길) in Jeong-dong. Exact Jeong-dong stonewall stop."
+      },
+      {
+        "slot": 3,
+        "file": "밤의 덕수궁 돌담길.jpg",
+        "stop": "Deoksugung Doldamgil at night",
+        "kind": "Filming location",
+        "caption": "Night view of Deoksugung Doldamgil with lanterns along the palace wall. Same Jeong-dong stonewall walk as the daytime slide."
+      }
+    ],
+    "lovely-bukchon-future": [
+      {
+        "slot": 2,
+        "file": "Main Building of Jung-ang High School 중앙고등학교 본관.jpg",
+        "stop": "Choongang High School main building",
+        "kind": "Filming location",
+        "caption": "Historic Site No. 281 main building of Choongang (Jungang) High School at 1 Gye-dong, Bukchon. Exact school-gate / campus landmark; Bokjeong Well left empty — no verified free-license well photo."
+      }
+    ],
+    "queen-mungyeong-goodbyes": [
+      {
+        "slot": 2,
+        "file": "(신) 구랑리역사 2014-04-26 02-06.jpg",
+        "stop": "Gurang-ri Railbike / 구랑리역",
+        "kind": "Filming location",
+        "caption": "Gurang-ri Station building signed ‘Mungyeong Railbike’. Exact Gurang-ri Railbike stop; Mungyeong Eco World left empty — no verified free-license match."
+      }
+    ],
+    "winter-sonata-nami-first-kiss": [
+      {
+        "slot": 2,
+        "file": "Namiseom 1.jpg",
+        "stop": "Metasequoia Lane, Nami Island",
+        "kind": "Filming location",
+        "caption": "Straight metasequoia tree lane on Namiseom. Exact Metasequoia Lane stop; distinct from the winter island cover."
+      }
+    ],
+    "dae-jang-geum-jeju-new-calling": [
+      {
+        "slot": 2,
+        "file": "Korea-Jeju-Folk village-01.jpg",
+        "stop": "Jeju Folk Village filming houses",
+        "kind": "Filming location",
+        "caption": "Thatched Jeju houses with volcanic-stone walls at Jeju Folk Village. Filming-village houses stop for Dae Jang Geum."
+      }
+    ],
+    "kingdom-mungyeong-gates": [
+      {
+        "slot": 2,
+        "file": "Joryeong Mungyeong Gateway 1 - Juheulgwan Gate.jpg",
+        "stop": "Juheulgwan, First Gate",
+        "kind": "Filming location",
+        "caption": "Juheulgwan (주흘관), the first gate of Mungyeong Saejae, with the 문경새재 과거길 stone in the foreground. Exact First Gate stop; distinct from the Second Gate cover."
+      }
+    ],
+    "hero-busan-investigation": [
+      {
+        "slot": 2,
+        "file": "Jagalchi Market 01.jpg",
+        "stop": "Jagalchi Market",
+        "kind": "Filming location",
+        "caption": "Interior aisle of Jagalchi Fish Market with numbered stalls. Exact Jagalchi Market stop on this HERO walk."
+      },
+      {
+        "slot": 3,
+        "file": "Gukje Market in Busan.jpg",
+        "stop": "Gukje Market",
+        "kind": "Filming location",
+        "caption": "Covered alley inside Gukje Market (국제시장), Busan. Exact Gukje Market food-alley stop."
+      }
+    ],
+    "architecture-seoul-first-love": [
+      {
+        "slot": 2,
+        "file": "Jeongneung Hongsalmun.jpg",
+        "stop": "Jeongneung Royal Tomb entrance path",
+        "kind": "Filming location",
+        "caption": "Hongsalmun and entrance path at Jeongneung (貞陵) in Seongbuk-gu — not Seolleung. Exact royal-tomb path stop on this Architecture 101 walk."
+      }
+    ],
+    "navillera-seoul-remember": [
+      {
+        "slot": 2,
+        "file": "앙카라공원 전경 04.jpg",
+        "stop": "Ankara Park / Jamae Neighborhood Park",
+        "kind": "Filming location",
+        "caption": "Korea–Turkey friendship monument and pavilion at Ankara Park (Jamae Neighborhood Park) on Yeouido. Different park angle from the cover; Baekbin crossing left empty — no verified free-license match."
+      }
+    ],
+    "winter-sonata-chuncheon-promise": [
+      {
+        "slot": 2,
+        "file": "Gongji river-02.jpg",
+        "stop": "Gongjicheon riverside road",
+        "kind": "Filming location",
+        "caption": "Daytime riverside approach along Gongjicheon in Chuncheon (GPS on Gongjicheon). Distinct from the night riverside cover; Chuncheon Myeongdong Street left empty — no verified free-license match."
+      }
+    ],
+    "moon-lovers-pocheon-crossing-time": [
+      {
+        "slot": 2,
+        "file": "포천 아트밸리 beeniru 15.JPG",
+        "stop": "Cheonjuho Lake, Pocheon Art Valley",
+        "kind": "Filming location",
+        "caption": "Cheonjuho quarry lake (천주호 전경) inside Pocheon Art Valley. Exact lake stop for Moon Lovers; distinct from the Art Valley cover."
+      }
+    ],
+    "autumn-heart-sokcho-near-miss": [
+      {
+        "slot": 2,
+        "file": "Abai Village 2026 08.jpg",
+        "stop": "Abai Village shopfront street",
+        "kind": "Filming location",
+        "caption": "Restaurant alley in Abai Village (아바이마을), Sokcho. Village shopfront stop; distinct from the Gaetbae ferry cover."
+      }
+    ]
+  }
+}

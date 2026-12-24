@@ -6941,38 +6941,42 @@
       "imageCaption": "",
       "credit": "",
       "imageSource": "",
-      "id": "butterfly-busan-jagalchi",
+      "id": "butterfly-busan-chungmu-market",
       "title": "Butterfly",
       "ko": "버터플라이",
-      "course": "Jagalchi Market homecoming",
-      "hook": "Visit Busan’s Jagalchi Market, where Daniel Dae Kim has described filming in his family’s neighborhood market.",
+      "course": "Chungmu-dong Coastal Market",
+      "hook": "Visit Chungmu-dong Coastal Market, where David feeds Rebecca while on the run—and where Daniel Dae Kim invited his Busan family to watch the shoot.",
       "duration": "1.5–2 hours",
       "transport": "Walk around Jagalchi and the waterfront",
-      "start": "Jagalchi Market main entrance, Busan",
-      "visitNote": "CinemaHolic quotes Kim describing lensing Jagalchi Market at 52 Jagalchihaean-ro with family present. Treat this as a working fish market—ask before photographing vendors.",
+      "start": "Chungmu-dong Coastal Market, Seo-gu, Busan",
+      "visitNote": "Cine21’s Busan Film Commission archive places this market sequence at Chungmu-dong Coastal Market (not Jagalchi). VisitBusan also promotes the coastal market as a Butterfly stop, though it mislabels the series as tvN. Treat it as a working fish market—ask before photographing vendors.",
       "format": "Drama",
       "category": "international-series",
       "maxHours": 2,
-      "tourArea": "Jagalchi, Busan",
-      "seoTitle": "Butterfly Busan Filming Location: Jagalchi Market Visit",
-      "seoDescription": "A short Butterfly visit to Jagalchi Market in Busan, the waterfront market Daniel Dae Kim has described as a filming site in his hometown.",
+      "tourArea": "Chungmu-dong Coastal Market, Busan",
+      "seoTitle": "Butterfly Busan Filming Location: Chungmu-dong Coastal Market",
+      "seoDescription": "Visit Chungmu-dong Coastal Market in Busan, the verified Butterfly market sequence where Daniel Dae Kim invited family to set—sourced from Cine21’s Busan Film Commission archive.",
       "stops": [
         {
-          "name": "Jagalchi Market",
-          "ko": "자갈치시장",
+          "name": "Chungmu-dong Coastal Market",
+          "ko": "충무동 해안시장",
           "kind": "Filming location",
-          "sceneTitle": "Filming in Daniel Dae Kim’s hometown market",
-          "scene": "In coverage of Butterfly’s Busan shoot, Kim describes inviting relatives to set at Jagalchi Market—the famous seafood market in Jung-gu—calling it a meeting of his worlds in the neighborhood market.",
-          "visit": "Walk the public market halls and waterfront. Morning hours are busiest; ask before photographing people at work.",
-          "query": "부산 자갈치시장",
+          "sceneTitle": "Feeding Rebecca in the market chase",
+          "scene": "Cine21 reports that among Butterfly’s two Busan market sequences, the Chungmu-dong Coastal Market shoot captures David urging Rebecca to eat while they flee—drawn from Kim’s memory of love expressed as “eat something.” Kim invited about fifteen Busan relatives to watch that day’s filming.",
+          "visit": "Walk the public market lanes near Haen Saebyeok Market-gil. Morning hours are busiest; ask before photographing people at work.",
+          "query": "부산 충무동 해안시장",
           "episode": "",
-          "source": "https://thecinemaholic.com/butterfly-where-filmed/"
+          "source": "https://cine21.com/news/view/?mag_id=111261"
         }
       ],
       "sources": [
         {
-          "label": "The Cinema Holic · Butterfly filming locations",
-          "url": "https://thecinemaholic.com/butterfly-where-filmed/"
+          "label": "Cine21 · Busan Film Commission archive on Butterfly",
+          "url": "https://cine21.com/news/view/?mag_id=111261"
+        },
+        {
+          "label": "VisitBusan · Chungmu-dong Coastal Market note",
+          "url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2590"
         }
       ]
     },

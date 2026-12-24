@@ -1,35 +1,95 @@
 {
   "cities": {
-    "Seoul": { "label": "Seoul" },
-    "Busan": { "label": "Busan" },
-    "Jeju": { "label": "Jeju" },
-    "Incheon": { "label": "Incheon" },
-    "Suwon": { "label": "Suwon" },
-    "Gangneung": { "label": "Gangneung" },
-    "Pyeongchang": { "label": "Pyeongchang" },
-    "Gyeongju": { "label": "Gyeongju" },
-    "Chuncheon": { "label": "Chuncheon" },
-    "Gapyeong": { "label": "Gapyeong" },
-    "Jeonju": { "label": "Jeonju" },
-    "Pocheon": { "label": "Pocheon" },
-    "Pohang": { "label": "Pohang" },
-    "Daegu": { "label": "Daegu" },
-    "Mungyeong": { "label": "Mungyeong" },
-    "Nonsan": { "label": "Nonsan" },
-    "Chungju": { "label": "Chungju" },
-    "Sokcho": { "label": "Sokcho" },
-    "Goseong": { "label": "Goseong" },
-    "Gunsan": { "label": "Gunsan" },
-    "Cheongju": { "label": "Cheongju" },
-    "Cheonan": { "label": "Cheonan" },
-    "Dangjin": { "label": "Dangjin" },
-    "Yeongwol": { "label": "Yeongwol" },
-    "Taebaek": { "label": "Taebaek" },
-    "Andong": { "label": "Andong" },
-    "Mokpo": { "label": "Mokpo" },
-    "Namhae": { "label": "Namhae" },
-    "Gwacheon": { "label": "Gwacheon" },
-    "Korea": { "label": "Korea" }
+    "Seoul": {
+      "label": "Seoul"
+    },
+    "Busan": {
+      "label": "Busan"
+    },
+    "Jeju": {
+      "label": "Jeju"
+    },
+    "Incheon": {
+      "label": "Incheon"
+    },
+    "Suwon": {
+      "label": "Suwon"
+    },
+    "Gangneung": {
+      "label": "Gangneung"
+    },
+    "Pyeongchang": {
+      "label": "Pyeongchang"
+    },
+    "Gyeongju": {
+      "label": "Gyeongju"
+    },
+    "Chuncheon": {
+      "label": "Chuncheon"
+    },
+    "Gapyeong": {
+      "label": "Gapyeong"
+    },
+    "Jeonju": {
+      "label": "Jeonju"
+    },
+    "Pocheon": {
+      "label": "Pocheon"
+    },
+    "Pohang": {
+      "label": "Pohang"
+    },
+    "Daegu": {
+      "label": "Daegu"
+    },
+    "Mungyeong": {
+      "label": "Mungyeong"
+    },
+    "Nonsan": {
+      "label": "Nonsan"
+    },
+    "Chungju": {
+      "label": "Chungju"
+    },
+    "Sokcho": {
+      "label": "Sokcho"
+    },
+    "Goseong": {
+      "label": "Goseong"
+    },
+    "Gunsan": {
+      "label": "Gunsan"
+    },
+    "Cheongju": {
+      "label": "Cheongju"
+    },
+    "Cheonan": {
+      "label": "Cheonan"
+    },
+    "Dangjin": {
+      "label": "Dangjin"
+    },
+    "Yeongwol": {
+      "label": "Yeongwol"
+    },
+    "Taebaek": {
+      "label": "Taebaek"
+    },
+    "Andong": {
+      "label": "Andong"
+    },
+    "Mokpo": {
+      "label": "Mokpo"
+    },
+    "Namhae": {
+      "label": "Namhae"
+    },
+    "Gwacheon": {
+      "label": "Gwacheon"
+    },
+    "Korea": {
+      "label": "Korea"
+    }
   },
   "tourAreaAliases": {
     "Pyeongchang and Gangneung": "Gangneung",
@@ -90,7 +150,6 @@
     "Gujwa and Jocheon, Jeju": "Jeju",
     "Yeouido, Mapo and Noryangjin, Seoul": "Seoul",
     "Central Seoul and the Han River": "Seoul",
-    "Jagalchi, Busan": "Busan",
     "Jongno walking routes, Seoul": "Seoul",
     "Downtown Seoul": "Seoul",
     "Gosanjeong, Andong": "Andong",
@@ -98,7 +157,8 @@
     "Inha University, Incheon": "Incheon",
     "Gimnyeong and Seongsan, Jeju": "Jeju",
     "Borinara Hagwon Farm, Gochang": "Korea",
-    "Jongno and Euljiro, Seoul": "Seoul"
+    "Jongno and Euljiro, Seoul": "Seoul",
+    "Chungmu-dong Coastal Market, Busan": "Busan"
   },
   "routeOverrides": {}
 }

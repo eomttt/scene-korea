@@ -13,6 +13,7 @@
 - **XO, Kitty · exact Hanaro Mart branch** — Tudum confirms a Hanaro Mart stood in for Seoul Central Market without naming the store; visit copy tells readers to verify before treating a pin as exact.
 - **Weightlifting Fairy · cafeteria interior** — Episode 14 interior filming is documented; outsider access is not promised (exterior campus walk only).
 - **KPop Demon Hunters · Jamsil Olympic Stadium bowl access** — Seoul Love notes remodeling; visitors should confirm exterior usefulness on the day.
+- **Butterfly · Jagalchi Market** — CinemaHolic misattributed Kim’s family-visit anecdote; Cine21/Busan Film Commission place the sequence at Chungmu-dong Coastal Market.
 - Invented coordinates, transit fares, and opening hours were not added.
 
 ## New categories
@@ -33,7 +34,7 @@ All newly added route IDs need reviewed location photographs uploaded to `scene-
 - dynamite-kiss-east-jeju
 - dynamite-kiss-seoul-riverside
 - butterfly-seoul-espionage
-- butterfly-busan-jagalchi
+- butterfly-busan-chungmu-market
 - love-next-door-jongno-walk
 - marry-my-husband-downtown
 - bon-appetit-andong-gosanjeong

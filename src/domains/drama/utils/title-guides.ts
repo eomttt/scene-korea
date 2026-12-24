@@ -155,7 +155,7 @@ const guideIntroductions = [
     slug: "butterfly",
     title: "Butterfly",
     ko: "버터플라이",
-    intro: "Trace Seoul Station, Bukchon, Dongdaemun and the Han River bridges used for the Amazon series, or visit Jagalchi Market in Busan on another day.",
+    intro: "Trace Seoul Station, Bukchon, Dongdaemun and the Han River bridges used for the Amazon series, or visit Chungmu-dong Coastal Market in Busan on another day.",
   },
   {
     slug: "can-this-love-be-translated",

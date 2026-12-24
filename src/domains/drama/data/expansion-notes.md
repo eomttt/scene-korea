@@ -21,28 +21,8 @@
 - `international-series` — XO, Kitty; Butterfly
 - `real-life-inspiration` — KPop Demon Hunters (animated; UI copy distinguishes inspiration from live-action filming)
 
-## Vercel Blob image follow-ups
+## Phase 1 local WebP galleries (2026-12-24)
 
-All newly added route IDs need reviewed location photographs uploaded to `scene-trip-images` and registered in `approved-images.json` before cards show photography:
+Stop-matched only: **15 / 19** expansion routes have verified local WebP galleries (**35 files**, not 57) under `public/images/tours/`, registered in `approved-images.json` with an `images[]` gallery. Four routes stay on the itinerary cover (0 photos) rather than padding with wrong landmarks. Provenance + verification table: `docs/reviewed-image-assets-phase1.json` and `docs/phase1-image-carousel-notes.md`.
 
-- kpop-demon-hunters-downtown-seoul
-- kpop-demon-hunters-gangnam-jamsil
-- xo-kitty-ddp-lotte
-- can-this-love-seoul-stand-ins
-- can-this-love-gyeonggi-italy
-- tastefully-yours-jeonju
-- dynamite-kiss-east-jeju
-- dynamite-kiss-seoul-riverside
-- butterfly-seoul-espionage
-- butterfly-busan-chungmu-market
-- love-next-door-jongno-walk
-- marry-my-husband-downtown
-- bon-appetit-andong-gosanjeong
-- bon-appetit-mungyeong-saejae
-- love-in-the-big-city-seoul
-- weightlifting-fairy-inha
-- tangerines-east-jeju-childhood
-- tangerines-gochang-canola
-- squid-s2-jongno-recruiter
-
-Until then, story pages fall back to itinerary covers without Blob photos (existing `drama-routes` / approved-image behavior).
+Original 100 tours keep their single Vercel Blob photographs (carousel chrome hidden when `images.length <= 1`). Phase 2 will expand those in batches under the same accuracy bar.

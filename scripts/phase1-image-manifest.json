@@ -1,0 +1,284 @@
+{
+  "_comment": "STRICT stop-matched Phase 1 sources. Prefer fewer accurate photos over fillers. Gaps listed in docs/phase1-image-carousel-notes.md.",
+  "routes": {
+    "kpop-demon-hunters-downtown-seoul": [
+      {
+        "slot": 1,
+        "file": "Bukchon Hanok Village 05.jpg",
+        "stop": "Bukchon Hanok Village",
+        "kind": "Real-life inspiration",
+        "caption": "Hanok wall and entrance on Bukchon-ro 11-gil. Exact Bukchon Hanok Village stop on this downtown inspiration walk."
+      },
+      {
+        "slot": 2,
+        "file": "Front view of Heungnyemun Gate in Gyeongbokgung Palace Seoul South Korea.jpg",
+        "stop": "Gyeongbokgung Palace",
+        "kind": "Real-life inspiration",
+        "caption": "Heungnyemun Gate at Gyeongbokgung Palace. Exact palace stop on this route."
+      },
+      {
+        "slot": 3,
+        "file": "Namsan Tower sunset, Seoul.jpg",
+        "stop": "N Seoul Tower",
+        "kind": "Real-life inspiration",
+        "caption": "N Seoul Tower silhouette on Namsan with Palgakjeong. Exact tower stop (replaces a prior skyline-from-tower photo that did not show the tower)."
+      }
+    ],
+    "kpop-demon-hunters-gangnam-jamsil": [
+      {
+        "slot": 1,
+        "file": "20250613 코엑스몰 부근.jpg",
+        "stop": "COEX K-Pop Square",
+        "kind": "Real-life inspiration",
+        "caption": "Public plaza beside COEX Mall / Glass Tower in Samseong-dong (Commons GPS near COEX). Exterior plaza for the COEX K-Pop Square stop."
+      },
+      {
+        "slot": 2,
+        "file": "Cheongdam Bridge1.jpg",
+        "stop": "Cheongdam Bridge",
+        "kind": "Real-life inspiration",
+        "caption": "Cheongdam Bridge spanning the Han River, with Lotte World Tower visible beyond. Exact bridge stop on this route."
+      },
+      {
+        "slot": 3,
+        "file": "Seoul Jamsil Main Stadium.jpg",
+        "stop": "Seoul Olympic Stadium",
+        "kind": "Real-life inspiration",
+        "caption": "Interior bowl of Seoul Olympic Stadium (Jamsil Main Stadium). Exact stadium stop; bowl access may be limited during remodeling."
+      }
+    ],
+    "xo-kitty-ddp-lotte": [
+      {
+        "slot": 1,
+        "file": "20240601 144028 Dongdaemun Design Plaza, Seoul 08.jpg",
+        "stop": "Dongdaemun Design Plaza",
+        "kind": "Filming location",
+        "caption": "Dongdaemun Design Plaza daytime exterior beside Goodmorning City. Exact DDP stop (replaces DDP2369.jpg, which is under Commons deletion request)."
+      },
+      {
+        "slot": 2,
+        "file": "Lotte World day view 5.jpg",
+        "stop": "Lotte World Adventure",
+        "kind": "Filming location",
+        "caption": "Lotte World Adventure Magic Island and Lotte World Tower by day. Exact theme-park stop on this route."
+      }
+    ],
+    "can-this-love-seoul-stand-ins": [
+      {
+        "slot": 1,
+        "file": "Night view of Euljiro 1-ga intersection and the Sogong-dong Lotte town.jpg",
+        "stop": "Peninsula Lounge, Lotte Hotel Seoul",
+        "kind": "Filming location",
+        "caption": "Night view toward Sogong-dong Lotte Hotel Seoul from Euljiro 1-ga. Hotel exterior for the Peninsula Lounge stop (lounge interior not pictured)."
+      },
+      {
+        "slot": 2,
+        "file": "Haebangchon (55191212662).jpg",
+        "stop": "Sinheung Market, Haebangchon",
+        "kind": "Filming location",
+        "caption": "Haebangchon hillside with Sinheung Market (신흥시장) signage and N Seoul Tower beyond. Exact Sinheung Market / Haebangchon stop."
+      }
+    ],
+    "can-this-love-gyeonggi-italy": [],
+    "tastefully-yours-jeonju": [
+      {
+        "slot": 1,
+        "file": "Jeonju Hanok Maeul 02.jpg",
+        "stop": "Doldam-jip Hanbok Alley, Jeonju Hanok Village",
+        "kind": "Filming location",
+        "caption": "Hanok rooftops inside Jeonju Hanok Village. Exact village containing the Doldam-jip hanbok alley stop."
+      },
+      {
+        "slot": 2,
+        "file": "20240725 Jeonju southern market 001.jpg",
+        "stop": "Nambu Market",
+        "kind": "Filming location",
+        "caption": "East Gate of Jeonju Nambu Market (남부시장). Exact Nambu Market stop on this route."
+      }
+    ],
+    "dynamite-kiss-east-jeju": [],
+    "dynamite-kiss-seoul-riverside": [
+      {
+        "slot": 1,
+        "file": "Entrance of Yeouido park.jpg",
+        "stop": "Yeouido Park",
+        "kind": "Filming location",
+        "caption": "Entrance sign for Yeouido Park (여의도공원). Exact park stop on this riverside route."
+      },
+      {
+        "slot": 2,
+        "file": "Yanghwa Bridge.jpg",
+        "stop": "Yanghwa-ro",
+        "kind": "Filming location",
+        "caption": "Yanghwa Bridge over the Han River with Bukhansan behind (Public domain). Exact bridge landmark for the Yanghwa-ro stop (replaces Yanghwa Bridge1.jpg, which depicted Cheongdam Bridge)."
+      },
+      {
+        "slot": 3,
+        "file": "노량진역, 2번 출입구.jpg",
+        "stop": "Noryangjin Station area",
+        "kind": "Filming location",
+        "caption": "Noryangjin Station Exit 2 exterior. Exact station-area stop on this route."
+      }
+    ],
+    "butterfly-seoul-espionage": [
+      {
+        "slot": 1,
+        "file": "Seoul Station Building 1925 front 20240219.jpg",
+        "stop": "Seoul Station",
+        "kind": "Filming location",
+        "caption": "Historic Seoul Station (Culture Station Seoul 284) facade. Exact Seoul Station stop."
+      },
+      {
+        "slot": 2,
+        "file": "Bukchon Hanok Village 06.jpg",
+        "stop": "Bukchon Hanok Village",
+        "kind": "Filming location",
+        "caption": "Hanok on Bukchon-ro 11ga-gil. Exact Bukchon stop on this route."
+      },
+      {
+        "slot": 3,
+        "file": "20240601 144028 Heunginjimun, Seoul 07.jpg",
+        "stop": "Dongdaemun",
+        "kind": "Filming location",
+        "caption": "Heunginjimun (Dongdaemun Gate). Exact Dongdaemun landmark stop on this route."
+      }
+    ],
+    "butterfly-busan-chungmu-market": [],
+    "love-next-door-jongno-walk": [
+      {
+        "slot": 1,
+        "file": "Ihwa Mural Village, Ihwa-dong.jpg",
+        "stop": "Ihwa Mural Village",
+        "kind": "Filming location",
+        "caption": "Stairs and murals at Ihwa Mural Village (Cafe San / goldfish mural). Exact opening stop on this Jongno walk."
+      },
+      {
+        "slot": 2,
+        "file": "Ihwa Mural Village 11.jpg",
+        "stop": "Ihwa Mural Village",
+        "kind": "Filming location",
+        "caption": "View from Ihwa Mural Village up the hill toward Namsan. Second verified Ihwa viewpoint (no free-license Gamgodang-gil / Yunboseon-gil / Cheongun Park photos found)."
+      }
+    ],
+    "marry-my-husband-downtown": [
+      {
+        "slot": 1,
+        "file": "20240413 Cheonggyecheon.jpg",
+        "stop": "Cheonggyecheon",
+        "kind": "Filming location",
+        "caption": "Cheonggyecheon stream path near the plaza end. Exact stream stop on this route."
+      },
+      {
+        "slot": 2,
+        "file": "Night view of Euljiro 1-ga intersection and the Sogong-dong Lotte town.jpg",
+        "stop": "Euljiro 1-ga Station / Gwanggyo",
+        "kind": "Filming location",
+        "caption": "Euljiro 1-ga intersection at night. Exact Euljiro 1-ga / Gwanggyo area stop."
+      },
+      {
+        "slot": 3,
+        "file": "Nodeulseom (14005438206).jpg",
+        "stop": "Nodeul Island",
+        "kind": "Filming location",
+        "caption": "Nodeulseom (Nodeul Island) in the Han River with Hangang Railway Bridge. Exact island stop (replaces a concert portrait taken at the venue that did not show the island)."
+      }
+    ],
+    "bon-appetit-andong-gosanjeong": [],
+    "bon-appetit-mungyeong-saejae": [
+      {
+        "slot": 1,
+        "file": "Mungyeong Saejae Open Film Set.jpg",
+        "stop": "Mungyeong Saejae Open Film Set",
+        "kind": "Filming location",
+        "caption": "Mungyeong Saejae Open Film Set village paths and hanok. Exact open-set stop."
+      }
+    ],
+    "love-in-the-big-city-seoul": [
+      {
+        "slot": 1,
+        "file": "Itaewon bar and restaurant street, March 18, 2016.jpg",
+        "stop": "Itaewon nightlife streets / King Club area",
+        "kind": "Filming location",
+        "caption": "Bar and restaurant alley on Itaewon-ro 27ga-gil (Itaewon Blues / Tapas Bar). Exact nightlife-street stop; King Club interior not pictured. Replaces Itaewon summer.jpg (visually Haebangchon hillside, not Itaewon)."
+      },
+      {
+        "slot": 2,
+        "file": "Namsan Park Entrance.jpg",
+        "stop": "Namsan Park",
+        "kind": "Filming location",
+        "caption": "Namsan Park entrance sign (남산공원) and stairs. Exact park stop on this route."
+      },
+      {
+        "slot": 3,
+        "file": "홍대입구역 6번 출입구 - Hongik University Station Exit 6.jpg",
+        "stop": "Unplugged, Hongdae",
+        "kind": "Filming location",
+        "caption": "Hongik University Station Exit 6 pylon in Hongdae. Exact Hongdae neighborhood access for the Unplugged stop (venue interior not pictured)."
+      }
+    ],
+    "weightlifting-fairy-inha": [
+      {
+        "slot": 1,
+        "file": "인하대학교 비룡탑.jpg",
+        "stop": "Biryong Tower area",
+        "kind": "Filming location",
+        "caption": "Biryong Tower (비룡탑) on the Inha University campus. Exact tower-area stop; cafeteria interior and Ingyeong Lake lack free-license photos."
+      }
+    ],
+    "tangerines-east-jeju-childhood": [
+      {
+        "slot": 1,
+        "file": "Gimnyeong Seongsegi Beach Certification Center.jpg",
+        "stop": "Gimnyeong Beach haenyeo cove",
+        "kind": "Filming location",
+        "caption": "Gimnyeong Seongsegi Beach cycle-route certification booth. Exact Gimnyeong Beach stop marker."
+      },
+      {
+        "slot": 2,
+        "file": "Seongsan Ilchulbong 01.jpg",
+        "stop": "Seongsan Ilchulbong and nearby canola fields",
+        "kind": "Filming location",
+        "caption": "Seongsan Ilchulbong volcanic tuff cone from the visitor entrance. Exact peak stop on this route."
+      },
+      {
+        "slot": 3,
+        "file": "Seongsan-ri town at blue hour seen from Seongsan Ilchulbong volcano Jeju Island South Korea.jpg",
+        "stop": "Seongsan Ilchulbong and nearby canola fields",
+        "kind": "Filming location",
+        "caption": "Seongsan-ri and nearby fields at blue hour from Ilchulbong. Exact base/fields view beside the peak stop."
+      }
+    ],
+    "tangerines-gochang-canola": [
+      {
+        "slot": 1,
+        "file": "Barley field 2.jpg",
+        "stop": "Borinara Hagwon Farm",
+        "kind": "Filming location",
+        "caption": "Gochang barley field with yellow canola blooms and hillside ginseng nets (Commons Category:Gochang). Closest verified free-license visitor landscape for Borinara Hagwon Farm; the file page does not name the farm itself."
+      }
+    ],
+    "squid-s2-jongno-recruiter": [
+      {
+        "slot": 1,
+        "file": "Tapgol Park, Seoul.jpg",
+        "stop": "Tapgol Park",
+        "kind": "Filming location",
+        "caption": "Tapgol Park pavilion in Jongno. Exact park stop on the Season 2 Recruiter loop."
+      },
+      {
+        "slot": 2,
+        "file": "Seoul-metro-131-Jonggak-station-entrance-06-20181125-172258.jpg",
+        "stop": "Jonggak Station",
+        "kind": "Filming location",
+        "caption": "Jonggak Station Exit 6 exterior. Exact station stop on this route."
+      },
+      {
+        "slot": 3,
+        "file": "대림상가 광각.jpg",
+        "stop": "Daerim Sangga (Daelim Plaza), Euljiro 4-ga",
+        "kind": "Filming location",
+        "caption": "Daerim Plaza (대림상가) exterior at Euljiro. Exact Daerim Sangga stop on this route."
+      }
+    ]
+  }
+}

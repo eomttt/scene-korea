@@ -1099,5 +1099,898 @@
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+  },
+  {
+    "routeId": "kpop-demon-hunters-downtown-seoul",
+    "image": "/images/tours/kpop-demon-hunters-downtown-seoul-1.webp",
+    "imageType": "Real-life inspiration",
+    "imageCaption": "Rooftops and tiled lanes in Bukchon Hanok Village. A real-life Seoul backdrop that inspired animated skyline walks, not a live-action filming still.",
+    "credit": "Bgag / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_05.jpg",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/kpop-demon-hunters-downtown-seoul-1.webp",
+        "imageType": "Real-life inspiration",
+        "imageCaption": "Rooftops and tiled lanes in Bukchon Hanok Village. A real-life Seoul backdrop that inspired animated skyline walks, not a live-action filming still.",
+        "credit": "Bgag / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_05.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/kpop-demon-hunters-downtown-seoul-2.webp",
+        "imageType": "Real-life inspiration",
+        "imageCaption": "Heungnyemun Gate at Gyeongbokgung Palace under a clear sky. Palace grounds on this downtown inspiration walk, not a production frame.",
+        "credit": "Basile Morin / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Front_view_of_Heungnyemun_Gate_in_Gyeongbokgung_Palace_Seoul_South_Korea.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/kpop-demon-hunters-downtown-seoul-3.webp",
+        "imageType": "Real-life inspiration",
+        "imageCaption": "N Seoul Tower and the city skyline at dusk from Namsan. The beacon landmark on this route, photographed as a location view.",
+        "credit": "kallerna / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_view_2.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "kpop-demon-hunters-gangnam-jamsil",
+    "image": "/images/tours/kpop-demon-hunters-gangnam-jamsil-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Streetscape beside COEX Mall in Gangnam. Nearby scenery for the K-Pop Square stop; not a photograph of the digital screens themselves.",
+    "credit": "Striker9498 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:20250613_코엑스몰_부근.jpg",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/kpop-demon-hunters-gangnam-jamsil-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Streetscape beside COEX Mall in Gangnam. Nearby scenery for the K-Pop Square stop; not a photograph of the digital screens themselves.",
+        "credit": "Striker9498 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:20250613_코엑스몰_부근.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/kpop-demon-hunters-gangnam-jamsil-2.webp",
+        "imageType": "Real-life inspiration",
+        "imageCaption": "Lotte World Tower seen near Cheongdam Bridge. Landmark on the Jamsil side of this inspiration walk.",
+        "credit": "Ox1997cow / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_near_Cheongdam_Bridge_2022.jpg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/kpop-demon-hunters-gangnam-jamsil-3.webp",
+        "imageType": "Real-life inspiration",
+        "imageCaption": "Exterior of Seoul Olympic Stadium in Jamsil. Confirm access on the day; remodeling can limit bowl entry. Location exterior, not a concert still.",
+        "credit": "Jeong seolah / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seoul_Jamsil_Main_Stadium.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "xo-kitty-ddp-lotte",
+    "image": "/images/tours/xo-kitty-ddp-lotte-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Dongdaemun Design Plaza exterior curves in daylight. Filming-area landmark on this XO, Kitty Seoul day.",
+    "credit": "lumoplank / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_-_DDP2369.jpg",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/xo-kitty-ddp-lotte-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Dongdaemun Design Plaza exterior curves in daylight. Filming-area landmark on this XO, Kitty Seoul day.",
+        "credit": "lumoplank / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_-_DDP2369.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/xo-kitty-ddp-lotte-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Dongdaemun shopping streets near DDP. Tudum confirms a Hanaro Mart stood in for Seoul Central Market without naming the branch; this is the surrounding Dongdaemun shopping fabric, not a labeled mart pin.",
+        "credit": "kallerna / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/xo-kitty-ddp-lotte-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Lotte World Adventure and the Jamsil skyline by day. Theme-park stop on this route, not a drama still.",
+        "credit": "kallerna / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Lotte_World_day_view_5.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "can-this-love-seoul-stand-ins",
+    "image": "/images/tours/can-this-love-seoul-stand-ins-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Night view toward the Sogong-dong Lotte Hotel area from Euljiro 1-ga. Exterior context for the Peninsula Lounge hotel stop, not an interior lounge photograph.",
+    "credit": "서울연구원 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Night_view_of_Euljiro_1-ga_intersection_and_the_Sogong-dong_Lotte_town.jpg",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/can-this-love-seoul-stand-ins-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Night view toward the Sogong-dong Lotte Hotel area from Euljiro 1-ga. Exterior context for the Peninsula Lounge hotel stop, not an interior lounge photograph.",
+        "credit": "서울연구원 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Night_view_of_Euljiro_1-ga_intersection_and_the_Sogong-dong_Lotte_town.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/can-this-love-seoul-stand-ins-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Haebangchon hillside streets. Neighborhood setting around Sinheung Market on this stand-in route.",
+        "credit": "Lee Jeong Woo (이정우) / Ministry of Culture, Sports and Tourism via Republic of Korea from Seoul, Republic of Korea / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Haebangchon_(55192500745).jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/can-this-love-seoul-stand-ins-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "A cafe storefront in Seongsu-dong. Nearby Seongsu streetscape for the Movieland area stop, not the cafe interior.",
+        "credit": "CartoonChess / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Cafe_storefront_in_Seongsu-dong.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "can-this-love-gyeonggi-italy",
+    "image": "/images/tours/can-this-love-gyeonggi-italy-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Heyri Art Valley architecture in Paju. Nearby Paju countryside/arts-district scenery for the Sanmeoru Farm vineyard outing; not the vineyard rows themselves.",
+    "credit": "골뱅이 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gallery_MOA,_Heyri,_Paju_(갤러리_모아,_헤이리)_-_panoramio.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/can-this-love-gyeonggi-italy-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Heyri Art Valley architecture in Paju. Nearby Paju countryside/arts-district scenery for the Sanmeoru Farm vineyard outing; not the vineyard rows themselves.",
+        "credit": "골뱅이 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gallery_MOA,_Heyri,_Paju_(갤러리_모아,_헤이리)_-_panoramio.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/can-this-love-gyeonggi-italy-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Ilsan Lake Park in Goyang. Nearby Goyang scenery for the Hwiwoo Coffee stop.",
+        "credit": "travel oriented / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Goyang_Lake_Park.jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/can-this-love-gyeonggi-italy-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Panoramic view across Ilsandong-gu, Goyang. Wider Goyang context for this Gyeonggi stand-in day.",
+        "credit": "Live Studio Kim Hakri / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Ilsandong-gu.jpg",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "tastefully-yours-jeonju",
+    "image": "/images/tours/tastefully-yours-jeonju-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Hanok rooftops in Jeonju Hanok Village. Village lanes that include the Doldam-jip hanbok alley stop on this route.",
+    "credit": "Bernard Gagnon / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Maeul_02.jpg",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/tastefully-yours-jeonju-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Hanok rooftops in Jeonju Hanok Village. Village lanes that include the Doldam-jip hanbok alley stop on this route.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Maeul_02.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/tastefully-yours-jeonju-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "A street scene inside Jeonju Hanok Village. Location photography for the Tastefully Yours Jeonju walk.",
+        "credit": "Jjw / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:20240727_Jeonju_Hanok_Village_001.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/tastefully-yours-jeonju-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Cheongyeonru Pavilion in Jeonju. The pavilion stop named on this route; Cultural Heritage Administration KOGL Type 1 photograph.",
+        "credit": "문화재청 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:청연루.jpg",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "dynamite-kiss-east-jeju",
+    "image": "/images/tours/dynamite-kiss-east-jeju-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Gotjawal forest canopy on Jeju. Nearby east-island forest scenery for the Secret Forest stop; a free-license photograph of Secret Forest / Bijarim itself was not available for this release.",
+    "credit": "Grapesurgeon / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeju_Gotjawal_Provincial_Park_01.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/dynamite-kiss-east-jeju-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Gotjawal forest canopy on Jeju. Nearby east-island forest scenery for the Secret Forest stop; a free-license photograph of Secret Forest / Bijarim itself was not available for this release.",
+        "credit": "Grapesurgeon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jeju_Gotjawal_Provincial_Park_01.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/dynamite-kiss-east-jeju-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Dolhareubang stone statues at Seongeup Historic Village. Jeju dolhareubang sculpture tradition related to the Dolharubang Art Museum stop; museum grounds themselves are not pictured.",
+        "credit": "Trainholic / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seongeup_Historic_Village_Dol_hareubang.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/dynamite-kiss-east-jeju-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Dolhareubang figures at Jungmun Tourist Complex. Additional Jeju stone-grandfather sculptures for this east-island sculpture day.",
+        "credit": "대한민국역사박물관 현대사아카이브 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:제주_중문관광단지_돌하르방_(1).jpg",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "dynamite-kiss-seoul-riverside",
+    "image": "/images/tours/dynamite-kiss-seoul-riverside-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Yeouido Hangang Park along the Han River. Park stop on this riverside Seoul route.",
+    "credit": "Striker9498 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:20250927_여의도한강공원.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/dynamite-kiss-seoul-riverside-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Yeouido Hangang Park along the Han River. Park stop on this riverside Seoul route.",
+        "credit": "Striker9498 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:20250927_여의도한강공원.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/dynamite-kiss-seoul-riverside-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Yanghwa Bridge over the Han River. Bridge and riverside context for the Yanghwa-ro stretch on this route.",
+        "credit": "Glabb / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Yanghwa_Bridge1.jpg",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/dynamite-kiss-seoul-riverside-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Seonyudo Park on the Han near Yanghwa. Nearby riverside scenery toward the Noryangjin side of this outing.",
+        "credit": "https://www.flickr.com/traveloriented/ / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seonyudo_Park.jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "butterfly-seoul-espionage",
+    "image": "/images/tours/butterfly-seoul-espionage-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Historic Seoul Station building facade. Station stop on this Butterfly Seoul walk.",
+    "credit": "Sean Young (@assanges) / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Seoul_Station_Building_1925_front_20240219.jpg",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/butterfly-seoul-espionage-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Historic Seoul Station building facade. Station stop on this Butterfly Seoul walk.",
+        "credit": "Sean Young (@assanges) / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seoul_Station_Building_1925_front_20240219.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/butterfly-seoul-espionage-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Hanok lanes in Bukchon Hanok Village. Village stop on this central Seoul route.",
+        "credit": "Bgag / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_06.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/butterfly-seoul-espionage-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Mapo Bridge spanning the Han River. Riverside bridge stop paired with Seogang/Mapo views on this route.",
+        "credit": "Seongryong Hong / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:마포대교.jpg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "butterfly-busan-chungmu-market",
+    "image": "/images/tours/butterfly-busan-chungmu-market-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Jagalchi Market stalls near Busan’s waterfront. Nearby coastal-market scenery for Chungmu-dong Coastal Market; Cine21 places Butterfly’s sequence at Chungmu-dong, not Jagalchi itself.",
+    "credit": "Mobius6 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_20200523_018.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/butterfly-busan-chungmu-market-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Jagalchi Market stalls near Busan’s waterfront. Nearby coastal-market scenery for Chungmu-dong Coastal Market; Cine21 places Butterfly’s sequence at Chungmu-dong, not Jagalchi itself.",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_20200523_018.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/butterfly-busan-chungmu-market-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Morning catch displays at Jagalchi. Additional Busan waterfront market atmosphere adjacent to Chungmu-dong.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/butterfly-busan-chungmu-market-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Shoppers along Jagalchi Market lanes. Nearby Busan fish-market streets used as honest stand-in scenery for the Chungmu-dong coastal market stop.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_02.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "love-next-door-jongno-walk",
+    "image": "/images/tours/love-next-door-jongno-walk-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Stairs and murals at Ihwa Mural Village. Opening stop on this Jongno walking route.",
+    "credit": "Stephen Kelly / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ihwa_Mural_Village,_Ihwa-dong.jpg",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/love-next-door-jongno-walk-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Stairs and murals at Ihwa Mural Village. Opening stop on this Jongno walking route.",
+        "credit": "Stephen Kelly / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Ihwa_Mural_Village,_Ihwa-dong.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/love-next-door-jongno-walk-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Mural walls in Ihwa-dong. Village detail along the Ihwa stairs stretch.",
+        "credit": "Bonnielou2013 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Ihwa_Mural_Village_11.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/love-next-door-jongno-walk-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "City view from Naksan Park above Ihwa. Nearby hilltop scenery for the Jongno walk toward Cheongun Park.",
+        "credit": "한국의 멋 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Naksan_Park,_Seoul,_South_Korea_12.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "marry-my-husband-downtown",
+    "image": "/images/tours/marry-my-husband-downtown-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Cheonggyecheon stream path through downtown Seoul. Stream stop on this Marry My Husband day.",
+    "credit": "Jjw / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:20240413_Cheonggyecheon.jpg",
+    "imageLicense": "CC BY 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/marry-my-husband-downtown-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Cheonggyecheon stream path through downtown Seoul. Stream stop on this Marry My Husband day.",
+        "credit": "Jjw / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:20240413_Cheonggyecheon.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/marry-my-husband-downtown-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Namsangol Hanok Village courtyards near Korea House. Nearby traditional-house complex for the Korea House stop area.",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Namsangol_Hanok_Village_20240409_072.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/marry-my-husband-downtown-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Nodeul Island in the Han River. Island stop closing this downtown Seoul outing.",
+        "credit": "Kangwonp / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Photo_by_Nodeul_Island.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "bon-appetit-andong-gosanjeong",
+    "image": "/images/tours/bon-appetit-andong-gosanjeong-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Woryeonggyo Bridge spanning the Andong riverside. Nearby Andong river scenery for the Gosanjeong pavilion stop; the pavilion itself is not pictured under a free commercial-reuse license in this release.",
+    "credit": "Bernard Gagnon / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Weolyeonggyo_Bridge_01.jpg",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/bon-appetit-andong-gosanjeong-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Woryeonggyo Bridge spanning the Andong riverside. Nearby Andong river scenery for the Gosanjeong pavilion stop; the pavilion itself is not pictured under a free commercial-reuse license in this release.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Weolyeonggyo_Bridge_01.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/bon-appetit-andong-gosanjeong-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Woryeonggyo wooden bridge details in Andong. Additional riverside context for the Gosanjeong outing.",
+        "credit": "Christian Bolz / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Woryeonggyo_(1).jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/bon-appetit-andong-gosanjeong-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "A riverside pavilion beside the Nakdong near Andong. Related Andong pavilion-and-river scenery for Bon Appétit’s Gosanjeong day.",
+        "credit": "Robert at Picasa / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korea-Andong-Pavilion_and_Nakdong_River_near_Baeun_Farm-01.jpg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "bon-appetit-mungyeong-saejae",
+    "image": "/images/tours/bon-appetit-mungyeong-saejae-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Second gate area at Mungyeong Saejae. Historic pass surrounding the open film set stop.",
+    "credit": "hyolee2 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mungyeong_Saejae_Second_Gate_2.JPG",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/bon-appetit-mungyeong-saejae-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Second gate area at Mungyeong Saejae. Historic pass surrounding the open film set stop.",
+        "credit": "hyolee2 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Mungyeong_Saejae_Second_Gate_2.JPG",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/bon-appetit-mungyeong-saejae-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Gyogwijeong pavilion at Mungyeong Saejae. Pass architecture on this Bon Appétit filming-set day.",
+        "credit": "No machine-readable author provided. Visviva assumed (based on copyright claims). / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Saejae_Gyogwijeong.jpg",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/bon-appetit-mungyeong-saejae-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Approach to Mungyeong Saejae. Entrance landscape for the open film set visit.",
+        "credit": "P.YEJI / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:문경새재_초입부분.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "love-in-the-big-city-seoul",
+    "image": "/images/tours/love-in-the-big-city-seoul-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Itaewon street life. Neighborhood streets for the nightlife / King Club area stop; club interiors are not pictured.",
+    "credit": "KylaBorg / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Itaewon.jpg",
+    "imageLicense": "CC BY 2.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/love-in-the-big-city-seoul-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Itaewon street life. Neighborhood streets for the nightlife / King Club area stop; club interiors are not pictured.",
+        "credit": "KylaBorg / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Itaewon.jpg",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/love-in-the-big-city-seoul-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Autumn paths in Namsan Park. Park stop on this Itaewon–Namsan–Hongdae Seoul night-out route.",
+        "credit": "Ken Eckert / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Namsan_Park_Orange_Leaves,_Seoul.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/love-in-the-big-city-seoul-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Hongdae street scene. Neighborhood context for the Unplugged / Hongdae live-music stop; venue interior not pictured.",
+        "credit": "lumoplank / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2252.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "weightlifting-fairy-inha",
+    "image": "/images/tours/weightlifting-fairy-inha-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Inha University campus exterior. Campus walk stop; cafeteria interiors are not promised for visitor access.",
+    "credit": "분당선M / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Q1593043_Inha_University_A01.jpg",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/weightlifting-fairy-inha-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Inha University campus exterior. Campus walk stop; cafeteria interiors are not promised for visitor access.",
+        "credit": "분당선M / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Q1593043_Inha_University_A01.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/weightlifting-fairy-inha-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Another Inha University campus view. Exterior campus photography for the Weightlifting Fairy outing.",
+        "credit": "분당선M / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Q1593043_Inha_University_A02.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/weightlifting-fairy-inha-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Songdo street scene in Incheon. Nearby Incheon scenery beyond the Inha campus; a free-license Biryong Tower / Ingyeong Lake photograph was not available for this release.",
+        "credit": "Vincent van Zeijst / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:South_Korea,_Incheon,_Songdo_(02),_street_scene.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "tangerines-east-jeju-childhood",
+    "image": "/images/tours/tangerines-east-jeju-childhood-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Gimnyeong Seongsegi Beach area signage. East-Jeju shore context for the Gimnyeong haenyeo cove stop.",
+    "credit": "Kstevens97 / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gimnyeong_Seongsegi_Beach_Certification_Center.jpg",
+    "imageLicense": "CC0",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/tangerines-east-jeju-childhood-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Gimnyeong Seongsegi Beach area signage. East-Jeju shore context for the Gimnyeong haenyeo cove stop.",
+        "credit": "Kstevens97 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gimnyeong_Seongsegi_Beach_Certification_Center.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/tangerines-east-jeju-childhood-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Seongsan Ilchulbong volcanic tuff cone. Landmark silhouette on this childhood east-Jeju route.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_01.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/tangerines-east-jeju-childhood-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Seongsan-ri and nearby fields at blue hour from Ilchulbong. Village and field context beside the peak, including canola-season surroundings when in bloom.",
+        "credit": "Basile Morin / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seongsan-ri_town_at_blue_hour_seen_from_Seongsan_Ilchulbong_volcano_Jeju_Island_South_Korea.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "tangerines-gochang-canola",
+    "image": "/images/tours/tangerines-gochang-canola-1.webp",
+    "imageType": "Nearby scenery",
+    "imageCaption": "Barley field landscape in Gochang. Mainland field scenery for the Borinara Hagwon Farm canola outing; photographed as agricultural fields, not a drama kiss frame.",
+    "credit": "Melsj / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Barley_field_1.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/tangerines-gochang-canola-1.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Barley field landscape in Gochang. Mainland field scenery for the Borinara Hagwon Farm canola outing; photographed as agricultural fields, not a drama kiss frame.",
+        "credit": "Melsj / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Barley_field_1.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/tangerines-gochang-canola-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Wide Gochang barley field under open sky. Additional field atmosphere for the canola-route visit.",
+        "credit": "Melsj / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Barley_field_3.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/tangerines-gochang-canola-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Green barley field rows. Related Gochang field photography for this mainland kiss-location day.",
+        "credit": "KIMJUNGWOOK / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:청보리밭.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
+  },
+  {
+    "routeId": "squid-s2-jongno-recruiter",
+    "image": "/images/tours/squid-s2-jongno-recruiter-1.webp",
+    "imageType": "Filming location",
+    "imageCaption": "Tapgol Park in Jongno. Park stop on the Season 2 Recruiter loop.",
+    "credit": "Tristan Surtel / Wikimedia Commons",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tapgol_Park,_Seoul.jpg",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "imagePosition": "center",
+    "images": [
+      {
+        "image": "/images/tours/squid-s2-jongno-recruiter-1.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Tapgol Park in Jongno. Park stop on the Season 2 Recruiter loop.",
+        "credit": "Tristan Surtel / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Tapgol_Park,_Seoul.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/squid-s2-jongno-recruiter-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Entrance to Jonggak Station. Station stop on this Jongno recruiter walk.",
+        "credit": "LERK / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seoul-metro-131-Jonggak-station-entrance-06-20181125-172258.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/squid-s2-jongno-recruiter-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Euljiro 3-ga Station area toward Euljiro. Nearby Euljiro street fabric for the Daerim Sangga / Euljiro 4-ga stop.",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Euljiro_3-ga_Station_20240929_001.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   }
 ]

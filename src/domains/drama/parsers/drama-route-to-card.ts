@@ -17,6 +17,7 @@ export function dramaRouteToCard(route: DramaRoute): DramaCardData {
     imageCaption: route.imageCaption,
     imagePosition: route.imagePosition,
     imageType: route.imageType,
+    images: route.images,
     stopNames: route.stops.map((stop) => stop.name),
   };
 }

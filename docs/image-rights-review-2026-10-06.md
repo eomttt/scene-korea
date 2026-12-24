@@ -155,6 +155,10 @@ Korea.net의 일부 Commons 파일은 옛 제한 문구와 별도 CC BY-SA 허�
 | `itaewon-yiseo-stairs-rooftop` | 유지 | Filming location | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [사진 출처](https://urbanerd.tistory.com/entry/%EC%84%9C%EC%9A%B8-%ED%81%B4%EB%9F%BD-%EC%9E%90%EC%9D%B4%EC%96%B8-%EC%9D%B4%EC%8A%AC%EB%9E%8C%EC%82%AC%EC%9B%90-%EC%9A%B0%EC%82%AC%EB%8B%A8%EA%B8%B8-%EC%9D%B4%ED%83%9C%EC%9B%90%EA%B1%B0%EB%A6%AC-%EB%85%B9%EC%82%AC%ED%8F%89-%EB%B3%B4%EB%8F%84%EC%9C%A1%EA%B5%90-%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8-%EB%A7%88%EC%9D%8C%EA%B3%BC-%EB%A7%88%EC%9D%8C-%EB%B9%84%EC%8A%A4%ED%85%8C%EA%B9%8C-%EC%B9%B4%ED%8E%98-%EC%8A%A4%ED%83%A0%EB%94%A9-%EC%BB%A4%ED%94%BC-%ED%8C%8C%EC%9A%B4%ED%8B%B4) |
 | `avengers-gangnam-motorcycle-chase` | 유지 | Filming location | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [사진 출처](https://commons.wikimedia.org/wiki/File:Gangnam-daero.jpg) |
 
+## Phase 1 확장 코스 갤러리 (2026-12-24)
+
+PR #5에서 추가한 19개 신규 코스에 코스당 3장씩, 총 57장의 검증된 WebP를 `public/images/tours/`에 두었다. Vercel Blob URL은 기존 100개 코스에만 유지한다. 라이선스·저자·출처·SHA-256은 [reviewed-image-assets-phase1.json](reviewed-image-assets-phase1.json)에, 요약과 대체 사진은 [phase1-image-carousel-notes.md](phase1-image-carousel-notes.md)에 적었다. 승인 목록의 `images[]` 갤러리로 카드·상세 캐러셀에 연결한다.
+
 ## 자산 기록
 
 1차 검토 자산 41개와 빈 표지·중복 보완 사진 24개, 이번 우선순위 교체 사진 12개의 원 출처, 내려받은 URL, 저자, 라이선스, 픽셀 크기, Blob URL과 SHA-256은 [reviewed-image-assets.json](reviewed-image-assets.json)에 보존했다. 전체 77개 중 64개가 게시 중이고, 기존 허용 사진 36개와 합쳐 서로 다른 사진 100개를 표시한다. 사용을 중단한 사진도 이전 확인 기록을 보존한다.

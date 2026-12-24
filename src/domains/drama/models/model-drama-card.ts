@@ -1,3 +1,5 @@
+import type { RouteImage } from "../utils/route-images";
+
 export type RouteSearchIndex = {
   searchText: string;
   compactTitles: string[];
@@ -16,6 +18,7 @@ export type DramaCardData = {
   imageCaption: string;
   imagePosition: string;
   imageType: string;
+  images: RouteImage[];
   stopNames: string[];
 };
 

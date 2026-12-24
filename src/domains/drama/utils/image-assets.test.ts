@@ -5,7 +5,7 @@ import { dramaRouteToCard } from "../parsers/drama-route-to-card";
 import { dramaRoutes } from "./drama-routes";
 import { getImageUrl } from "./image-assets";
 
-test("published images resolve to immutable files in the connected public Blob store", () => {
+test("published Blob images resolve to immutable files in the connected public Blob store", () => {
   assert.ok(Object.keys(imageAssets).length > 0);
 
   for (const [imageId, asset] of Object.entries(imageAssets)) {
@@ -24,18 +24,24 @@ test("published images resolve to immutable files in the connected public Blob s
   }
 });
 
+test("local public image paths are returned unchanged", () => {
+  assert.equal(getImageUrl("/images/tours/example-1.webp"), "/images/tours/example-1.webp");
+});
+
 test("unknown image IDs cannot produce guessed or inherited image URLs", () => {
   for (const imageId of ["", "missing-image", "__proto__", "constructor", "../../outside"]) {
     assert.throws(() => getImageUrl(imageId), /Image asset is missing/);
   }
 });
 
-test("cards receive resolved image URLs and retain captions and image labels", () => {
+test("cards receive resolved image URLs and retain captions, galleries and image labels", () => {
   for (const route of dramaRoutes) {
     const card = dramaRouteToCard(route);
 
     assert.equal(card.imageUrl, route.image ? getImageUrl(route.image) : "", route.id);
     assert.equal(card.imageCaption, route.imageCaption, route.id);
     assert.equal(card.imageType, route.imageType, route.id);
+    assert.deepEqual(card.images, route.images, route.id);
+    assert.ok(card.images.length <= 5, route.id);
   }
 });

@@ -42,6 +42,7 @@ test("cards receive resolved image URLs and retain captions, galleries and image
     assert.equal(card.imageCaption, route.imageCaption, route.id);
     assert.equal(card.imageType, route.imageType, route.id);
     assert.deepEqual(card.images, route.images, route.id);
+    assert.deepEqual(card.officialClip, route.officialClip, route.id);
     assert.ok(card.images.length <= 5, route.id);
   }
 });

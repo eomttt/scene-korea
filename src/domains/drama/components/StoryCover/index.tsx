@@ -2,8 +2,15 @@ import type { DramaCardData } from "../../models/model-drama-card";
 import { ImageCarousel } from "../ImageCarousel";
 
 export function StoryCover({ route, priority = false }: { route: DramaCardData; priority?: boolean }) {
-  if (route.images.length > 0) {
-    return <ImageCarousel images={route.images} priority={priority} variant="card" />;
+  if (route.images.length > 0 || route.officialClip) {
+    return (
+      <ImageCarousel
+        images={route.images}
+        officialClip={route.officialClip}
+        priority={priority}
+        variant="card"
+      />
+    );
   }
   return (
     <div className={`story-cover ${route.format === "Film" ? "cover-film" : ""}`} aria-label={`Itinerary: ${route.stopNames.join(" to ")}`}>

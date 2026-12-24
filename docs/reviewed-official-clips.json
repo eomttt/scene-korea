@@ -1,0 +1,569 @@
+{
+  "verifiedAt": "2026-12-24",
+  "method": "YouTube oEmbed + thumbnail HTTP check; official broadcaster/platform/distributor channels only",
+  "clips": [
+    {
+      "id": "AKovyWZKBpw",
+      "videoId": "AKovyWZKBpw",
+      "watchUrl": "https://www.youtube.com/watch?v=AKovyWZKBpw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AKovyWZKBpw/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "[귀녀 티저] 과거에 떨어진 임윤아, 절대미각 폭군 이채민을 만나다!😱 #폭군의셰프 EP.0",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Bon Appétit, Your Majesty",
+      "routeIds": [
+        "bon-appetit-andong-gosanjeong",
+        "bon-appetit-mungyeong-saejae"
+      ]
+    },
+    {
+      "id": "M-PHcxPyasA",
+      "videoId": "M-PHcxPyasA",
+      "watchUrl": "https://www.youtube.com/watch?v=M-PHcxPyasA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/M-PHcxPyasA/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Business Proposal | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Business Proposal",
+      "routeIds": [
+        "business-proposal-date"
+      ]
+    },
+    {
+      "id": "RBmyiyZba3s",
+      "videoId": "RBmyiyZba3s",
+      "watchUrl": "https://www.youtube.com/watch?v=RBmyiyZba3s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RBmyiyZba3s/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Prime Video",
+      "channelUrl": "https://www.youtube.com/@PrimeVideo",
+      "title": "Butterfly - Official Trailer | Prime Video",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Butterfly",
+      "routeIds": [
+        "butterfly-busan-chungmu-market",
+        "butterfly-seoul-espionage"
+      ]
+    },
+    {
+      "id": "tNZG1aLBATY",
+      "videoId": "tNZG1aLBATY",
+      "watchUrl": "https://www.youtube.com/watch?v=tNZG1aLBATY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tNZG1aLBATY/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "Can This Love Be Translated? | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Can This Love Be Translated?",
+      "routeIds": [
+        "can-this-love-gyeonggi-italy",
+        "can-this-love-seoul-stand-ins"
+      ]
+    },
+    {
+      "id": "eXMjTXL2Vks",
+      "videoId": "eXMjTXL2Vks",
+      "watchUrl": "https://www.youtube.com/watch?v=eXMjTXL2Vks",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eXMjTXL2Vks/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Crash Landing on You | Official Trailer #1 | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Crash Landing on You",
+      "routeIds": [
+        "cloy"
+      ]
+    },
+    {
+      "id": "x4W9cq3O3nE",
+      "videoId": "x4W9cq3O3nE",
+      "watchUrl": "https://www.youtube.com/watch?v=x4W9cq3O3nE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/x4W9cq3O3nE/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Dynamite Kiss | Final Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Dynamite Kiss",
+      "routeIds": [
+        "dynamite-kiss-east-jeju",
+        "dynamite-kiss-seoul-riverside"
+      ]
+    },
+    {
+      "id": "MxeXECe2t-c",
+      "videoId": "MxeXECe2t-c",
+      "watchUrl": "https://www.youtube.com/watch?v=MxeXECe2t-c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MxeXECe2t-c/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Extraordinary Attorney Woo | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Extraordinary Attorney Woo",
+      "routeIds": [
+        "woo"
+      ]
+    },
+    {
+      "id": "GIAnKeKXzGU",
+      "videoId": "GIAnKeKXzGU",
+      "watchUrl": "https://www.youtube.com/watch?v=GIAnKeKXzGU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GIAnKeKXzGU/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "Guardian : The Lonely and Great God [하이라이트] 올 겨울 최고의 기대작 도깨비 50초 하이라이트 161202 EP.1",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Goblin",
+      "routeIds": [
+        "goblin"
+      ]
+    },
+    {
+      "id": "z66fazyp3-M",
+      "videoId": "z66fazyp3-M",
+      "watchUrl": "https://www.youtube.com/watch?v=z66fazyp3-M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/z66fazyp3-M/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Hometown Cha-Cha-Cha | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Hometown Cha-Cha-Cha",
+      "routeIds": [
+        "hometown"
+      ]
+    },
+    {
+      "id": "zMWpcJ_n3_o",
+      "videoId": "zMWpcJ_n3_o",
+      "watchUrl": "https://www.youtube.com/watch?v=zMWpcJ_n3_o",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zMWpcJ_n3_o/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM Global",
+      "channelUrl": "https://www.youtube.com/@CJENM_Global",
+      "title": "Hotel Del Luna | Official Trailer | CJ ENM",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Hotel del Luna",
+      "routeIds": [
+        "hotel-del-luna-memories"
+      ]
+    },
+    {
+      "id": "NeaHNQJ1kCo",
+      "videoId": "NeaHNQJ1kCo",
+      "watchUrl": "https://www.youtube.com/watch?v=NeaHNQJ1kCo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NeaHNQJ1kCo/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Itaewon Class | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Itaewon Class",
+      "routeIds": [
+        "itaewon"
+      ]
+    },
+    {
+      "id": "89i-Fn2CqQg",
+      "videoId": "89i-Fn2CqQg",
+      "watchUrl": "https://www.youtube.com/watch?v=89i-Fn2CqQg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/89i-Fn2CqQg/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "It's Okay to Not Be Okay | Official Trailer #2 | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "It’s Okay to Not Be Okay",
+      "routeIds": [
+        "okay"
+      ]
+    },
+    {
+      "id": "AGF16szMOmo",
+      "videoId": "AGF16szMOmo",
+      "watchUrl": "https://www.youtube.com/watch?v=AGF16szMOmo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AGF16szMOmo/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "King the Land | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "King the Land",
+      "routeIds": [
+        "king-the-land-jeju"
+      ]
+    },
+    {
+      "id": "4l-yByZpaaM",
+      "videoId": "4l-yByZpaaM",
+      "watchUrl": "https://www.youtube.com/watch?v=4l-yByZpaaM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4l-yByZpaaM/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "Kingdom | Official Trailer [HD] | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Kingdom",
+      "routeIds": [
+        "kingdom-palace"
+      ]
+    },
+    {
+      "id": "AzCAwdp1uIQ",
+      "videoId": "AzCAwdp1uIQ",
+      "watchUrl": "https://www.youtube.com/watch?v=AzCAwdp1uIQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AzCAwdp1uIQ/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "KPop Demon Hunters | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "KPop Demon Hunters",
+      "routeIds": [
+        "kpop-demon-hunters-downtown-seoul",
+        "kpop-demon-hunters-gangnam-jamsil"
+      ]
+    },
+    {
+      "id": "C3TpiZndAOo",
+      "videoId": "C3TpiZndAOo",
+      "watchUrl": "https://www.youtube.com/watch?v=C3TpiZndAOo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/C3TpiZndAOo/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Love Next Door | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Love Next Door",
+      "routeIds": [
+        "love-next-door-jongno-walk"
+      ]
+    },
+    {
+      "id": "5kk0dYa8Ccc",
+      "videoId": "5kk0dYa8Ccc",
+      "watchUrl": "https://www.youtube.com/watch?v=5kk0dYa8Ccc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5kk0dYa8Ccc/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM Global",
+      "channelUrl": "https://www.youtube.com/@CJENM_Global",
+      "title": "Lovely Runner | Official Trailer | CJ ENM",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Lovely Runner",
+      "routeIds": [
+        "lovely"
+      ]
+    },
+    {
+      "id": "pDFgzRfHkto",
+      "videoId": "pDFgzRfHkto",
+      "watchUrl": "https://www.youtube.com/watch?v=pDFgzRfHkto",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pDFgzRfHkto/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "[종합예고 FULL] 네가 탐낸 내 쓰레기, 네가 처리해. 남편x절친에게 복수할 두 번째 인생이 찾아온다💥 #내남편과결혼해줘 EP.0",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Marry My Husband",
+      "routeIds": [
+        "marry-my-husband-downtown"
+      ]
+    },
+    {
+      "id": "rPJSo4fhtRU",
+      "videoId": "rPJSo4fhtRU",
+      "watchUrl": "https://www.youtube.com/watch?v=rPJSo4fhtRU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rPJSo4fhtRU/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix Malaysia",
+      "channelUrl": "https://www.youtube.com/@NetflixMY",
+      "title": "Mr. Sunshine | Official Trailer [HD] | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Mr. Sunshine",
+      "routeIds": [
+        "mr-sunshine-hanseong"
+      ]
+    },
+    {
+      "id": "8452AW5GIjM",
+      "videoId": "8452AW5GIjM",
+      "watchUrl": "https://www.youtube.com/watch?v=8452AW5GIjM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8452AW5GIjM/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "SBS",
+      "channelUrl": "https://www.youtube.com/@SBSNOW",
+      "title": "SBS [별에서온그대] - Coming soon Teaser 5차",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "My Love from the Star",
+      "routeIds": [
+        "my-love-star-seoul"
+      ]
+    },
+    {
+      "id": "p_dDoDQ8u94",
+      "videoId": "p_dDoDQ8u94",
+      "watchUrl": "https://www.youtube.com/watch?v=p_dDoDQ8u94",
+      "thumbnailUrl": "https://i.ytimg.com/vi/p_dDoDQ8u94/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Our Beloved Summer | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Our Beloved Summer",
+      "routeIds": [
+        "summer"
+      ]
+    },
+    {
+      "id": "Gg2D8zrzlOA",
+      "videoId": "Gg2D8zrzlOA",
+      "watchUrl": "https://www.youtube.com/watch?v=Gg2D8zrzlOA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Gg2D8zrzlOA/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Queen of Tears | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Queen of Tears",
+      "routeIds": [
+        "queen-of-tears-seoul"
+      ]
+    },
+    {
+      "id": "SbwK0W-qEFs",
+      "videoId": "SbwK0W-qEFs",
+      "watchUrl": "https://www.youtube.com/watch?v=SbwK0W-qEFs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SbwK0W-qEFs/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "tvN DRAMA",
+      "channelUrl": "https://www.youtube.com/@tvNDRAMA_official",
+      "title": "Reply1988 [Trailer] Ssang-mun dong Deok-seon and Taek, long waited first broadcast!151109 EP1",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Reply 1988",
+      "routeIds": [
+        "reply-1988-first-love"
+      ]
+    },
+    {
+      "id": "oqxAJKy0ii4",
+      "videoId": "oqxAJKy0ii4",
+      "watchUrl": "https://www.youtube.com/watch?v=oqxAJKy0ii4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/oqxAJKy0ii4/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "Squid Game | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Squid Game",
+      "routeIds": [
+        "squid"
+      ]
+    },
+    {
+      "id": "Ed1sGgHUo88",
+      "videoId": "Ed1sGgHUo88",
+      "watchUrl": "https://www.youtube.com/watch?v=Ed1sGgHUo88",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Ed1sGgHUo88/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "Squid Game: Season 2 | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Squid Game",
+      "routeIds": [
+        "squid-s2-jongno-recruiter"
+      ]
+    },
+    {
+      "id": "o6xbeR_eV5M",
+      "videoId": "o6xbeR_eV5M",
+      "watchUrl": "https://www.youtube.com/watch?v=o6xbeR_eV5M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/o6xbeR_eV5M/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Tastefully Yours | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Tastefully Yours",
+      "routeIds": [
+        "tastefully-yours-jeonju"
+      ]
+    },
+    {
+      "id": "BhP1eYQ5Pxk",
+      "videoId": "BhP1eYQ5Pxk",
+      "watchUrl": "https://www.youtube.com/watch?v=BhP1eYQ5Pxk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BhP1eYQ5Pxk/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "CJ ENM Global",
+      "channelUrl": "https://www.youtube.com/@CJENM_Global",
+      "title": "True Beauty | Official Trailer | CJ ENM",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "True Beauty",
+      "routeIds": [
+        "true-beauty-secret"
+      ]
+    },
+    {
+      "id": "gYp4cKumTwU",
+      "videoId": "gYp4cKumTwU",
+      "watchUrl": "https://www.youtube.com/watch?v=gYp4cKumTwU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gYp4cKumTwU/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Twenty Five Twenty One | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Twenty-Five Twenty-One",
+      "routeIds": [
+        "twenty-five-jeonju"
+      ]
+    },
+    {
+      "id": "S12-4mXCNj4",
+      "videoId": "S12-4mXCNj4",
+      "watchUrl": "https://www.youtube.com/watch?v=S12-4mXCNj4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/S12-4mXCNj4/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix K-Content",
+      "channelUrl": "https://www.youtube.com/@netflixkcontent",
+      "title": "Vincenzo | Official Trailer | Netflix [ENG SUB]",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Vincenzo",
+      "routeIds": [
+        "vincenzo"
+      ]
+    },
+    {
+      "id": "ESiZXLp8u4M",
+      "videoId": "ESiZXLp8u4M",
+      "watchUrl": "https://www.youtube.com/watch?v=ESiZXLp8u4M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ESiZXLp8u4M/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "MBCdrama",
+      "channelUrl": "https://www.youtube.com/@mbc_drama",
+      "title": "[NEW] Weightlifting Fairy Kim Bok Ju 2nd teaser, 역도요정 김복주 2차 티저",
+      "clipType": "teaser",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "Weightlifting Fairy Kim Bok-joo",
+      "routeIds": [
+        "weightlifting-fairy-inha"
+      ]
+    },
+    {
+      "id": "4ECAaQkNAbc",
+      "videoId": "4ECAaQkNAbc",
+      "watchUrl": "https://www.youtube.com/watch?v=4ECAaQkNAbc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4ECAaQkNAbc/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "When Life Gives You Tangerines | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "When Life Gives You Tangerines",
+      "routeIds": [
+        "tangerines-east-jeju-childhood",
+        "tangerines-gochang-canola"
+      ]
+    },
+    {
+      "id": "qkaNg-0RIsM",
+      "videoId": "qkaNg-0RIsM",
+      "watchUrl": "https://www.youtube.com/watch?v=qkaNg-0RIsM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qkaNg-0RIsM/maxresdefault.jpg",
+      "thumbnailStatus": 200,
+      "thumbnailVariant": "maxresdefault",
+      "channelName": "Netflix",
+      "channelUrl": "https://www.youtube.com/@Netflix",
+      "title": "XO, Kitty: Season 2 | Official Trailer | Netflix",
+      "clipType": "trailer",
+      "verifiedAt": "2026-12-24",
+      "workTitle": "XO, Kitty",
+      "routeIds": [
+        "xo-kitty-ddp-lotte"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "workTitle": "Love in the Big City",
+      "routeIds": [
+        "love-in-the-big-city-seoul"
+      ],
+      "reason": "No embeddable trailer found on an allowlisted official distributor/broadcaster channel (candidates were Cinépolis Indonesia theater chain and a fan/clip channel). Deferred to a future batch."
+    }
+  ],
+  "sharedClipNotes": [
+    "Multiple tours for the same work share one verified official clip when accurate (e.g. KPop Demon Hunters, Tangerines, Can This Love Be Translated?, Dynamite Kiss, Butterfly, Bon Appétit).",
+    "Squid Game S1 trailer maps to route `squid`; Squid Game Season 2 trailer maps to `squid-s2-jongno-recruiter`."
+  ]
+}

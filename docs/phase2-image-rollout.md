@@ -1,6 +1,6 @@
-# Phase 2 · Multi-photo carousel rollout · Batches 1–3 · 2026-12-24
+# Phase 2 · Multi-photo carousel rollout · Batches 1–5 · 2026-12-24
 
-Phase 2 expands the **original 100 single-image (Vercel Blob) tours** into stop-matched galleries. Batch 1 covers the first 20 Blob singles; Batches 2–3 cover the next 40 (routes 21–60 in `approved-images.json` order).
+Phase 2 expands the **original 100 single-image (Vercel Blob) tours** into stop-matched galleries. Batch 1 covers the first 20 Blob singles; Batches 2–3 cover routes 21–60; Batches 4–5 cover the final 40 (routes 61–100). **All 100 original Blob tours have been reviewed.**
 
 **Hard rules (same as Phase 1):** keep Blob slide 1 intact; every new photo must unmistakably depict a distinct stop/landmark; zero Commons/KOGL source reuse; commercially reusable licenses only; visual QA required; honesty over padding.
 
@@ -224,19 +224,161 @@ Provenance: [reviewed-image-assets-phase2-batch2-3.json](reviewed-image-assets-p
 | Sinyongsan Station interiors | Subway station — not Mimiok / Gyeongju Sikdang |
 | Unlabeled Hallim / Hyeopjae beach files | Not unmistakably Geumneung Beach or Hallim Port |
 
-## Remaining 40 single-image (Blob-only) tours
+## Batch 4 selection (61–80)
 
-Use these exact IDs for Batches 4–5 with **zero overlap** with Batches 1–3. Suggested groups of 20:
+| # | Route ID | Title |
+| --- | --- | --- |
+| 61 | `boys-flowers-daegu-shinhwa` | Boys Over Flowers |
+| 62 | `misaeng-seoul-square-first-day` | Misaeng: Incomplete Life |
+| 63 | `avengers-sevit-lab` | Avengers: Age of Ultron |
+| 64 | `avengers-sangam-quinjet` | Avengers: Age of Ultron |
+| 65 | `black-panther-jagalchi-pursuit` | Black Panther |
+| 66 | `black-panther-gwangalli-night` | Black Panther |
+| 67 | `past-lives-gwacheon-memory` | Past Lives |
+| 68 | `broker-jeonpo-first-choice` | Broker |
+| 69 | `oldboy-choryang-dumpling-clue` | Oldboy |
+| 70 | `train-to-busan-bujeon-escape` | Train to Busan |
+| 71 | `twentieth-century-gyeongju-school-trip` | 20th Century Girl |
+| 72 | `moonlight-suwon-palace-days` | Love in the Moonlight |
+| 73 | `liberation-seonghwan-small-moments` | My Liberation Notes |
+| 74 | `host-ichon-final-pursuit` | The Host |
+| 75 | `little-forest-gunwi-homecoming` | Little Forest |
+| 76 | `ode-to-father-busan-kept-promise` | Ode to My Father |
+| 77 | `romantic-pocheon-doldam-doorstep` | Dr. Romantic |
+| 78 | `watermelon-gangneung-first-guitar` | Twinkling Watermelon |
+| 79 | `another-oh-songdo-lonely-walk` | Another Miss Oh |
+| 80 | `goblin-incheon-summons` | Goblin |
 
-### Batch 4 (61–80)
+## Batch 5 selection (81–100)
 
-`boys-flowers-daegu-shinhwa`, `misaeng-seoul-square-first-day`, `avengers-sevit-lab`, `avengers-sangam-quinjet`, `black-panther-jagalchi-pursuit`, `black-panther-gwangalli-night`, `past-lives-gwacheon-memory`, `broker-jeonpo-first-choice`, `oldboy-choryang-dumpling-clue`, `train-to-busan-bujeon-escape`, `twentieth-century-gyeongju-school-trip`, `moonlight-suwon-palace-days`, `liberation-seonghwan-small-moments`, `host-ichon-final-pursuit`, `little-forest-gunwi-homecoming`, `ode-to-father-busan-kept-promise`, `romantic-pocheon-doldam-doorstep`, `watermelon-gangneung-first-guitar`, `another-oh-songdo-lonely-walk`, `goblin-incheon-summons`
+| # | Route ID | Title |
+| --- | --- | --- |
+| 81 | `lovely-sapgyoho-second-ride` | Lovely Runner |
+| 82 | `queen-irwol-rooftop-garden` | Queen of Tears |
+| 83 | `cloy-yeongwol-first-flight` | Crash Landing on You |
+| 84 | `hometown-wolpo-first-meeting` | Hometown Cha-Cha-Cha |
+| 85 | `summer-onbit-documentary-retreat` | Our Beloved Summer |
+| 86 | `my-love-star-petite-france-kiss` | My Love from the Star |
+| 87 | `business-proposal-jayu-promise` | Business Proposal |
+| 88 | `king-the-land-parnas-lobby` | King the Land |
+| 89 | `true-beauty-namhae-seaside-date` | True Beauty |
+| 90 | `hotel-del-luna-mokpo-front-door` | Hotel del Luna |
+| 91 | `goblin-yongdap-fateful-meeting` | Goblin |
+| 92 | `vincenzo-seongsu-coffee-truce` | Vincenzo |
+| 93 | `vincenzo-chungju-riverside-confession` | Vincenzo |
+| 94 | `mr-sunshine-andong-lets-love` | Mr. Sunshine |
+| 95 | `glory-cheongna-board-of-revenge` | The Glory |
+| 96 | `okay-incheon-first-impressions` | It’s Okay to Not Be Okay |
+| 97 | `winter-sonata-yongpyong-mountain-love` | Winter Sonata |
+| 98 | `parasite-noryangjin-pizza-scheme` | Parasite |
+| 99 | `itaewon-yiseo-stairs-rooftop` | Itaewon Class |
+| 100 | `avengers-gangnam-motorcycle-chase` | Avengers: Age of Ultron |
 
-### Batch 5 (81–100)
+## Batches 4–5 results (honest)
 
-`lovely-sapgyoho-second-ride`, `queen-irwol-rooftop-garden`, `cloy-yeongwol-first-flight`, `hometown-wolpo-first-meeting`, `summer-onbit-documentary-retreat`, `my-love-star-petite-france-kiss`, `business-proposal-jayu-promise`, `king-the-land-parnas-lobby`, `true-beauty-namhae-seaside-date`, `hotel-del-luna-mokpo-front-door`, `goblin-yongdap-fateful-meeting`, `vincenzo-seongsu-coffee-truce`, `vincenzo-chungju-riverside-confession`, `mr-sunshine-andong-lets-love`, `glory-cheongna-board-of-revenge`, `okay-incheon-first-impressions`, `winter-sonata-yongpyong-mountain-love`, `parasite-noryangjin-pizza-scheme`, `itaewon-yiseo-stairs-rooftop`, `avengers-gangnam-motorcycle-chase`
+| Metric | Value |
+| --- | --- |
+| Batch 4–5 routes considered | 40 |
+| Routes with ≥1 new verified local WebP | **15** |
+| Routes left untouched (no verified match) | **25** |
+| New WebP files | **16** |
+| Approx. size added | **~3.5 MB** |
+| Blob slide 1 URLs altered | **0** |
 
-**Note:** Earlier Blob-only routes from Batches 1–3 may be revisited in a later “gap fill” PR once verified stop-matched sources appear — they are **not** reassigned into Batches 4–5 above.
+Provenance: [reviewed-image-assets-phase2-batch4-5.json](reviewed-image-assets-phase2-batch4-5.json). Manifest: `scripts/phase2-batch4-5-image-manifest.json`.
+
+## Batches 4–5 verification table (every added photo)
+
+| Route | Slide # | File | Exact stop/landmark | Source URL | License |
+| --- | --- | --- | --- | --- | --- |
+| `misaeng-seoul-square-first-day` | 2 | `/images/tours/misaeng-seoul-square-first-day-2.webp` | Seoul Square exterior (street-level) | https://commons.wikimedia.org/wiki/File:서울스퀘어_2024.jpg | CC BY 4.0 |
+| `avengers-sevit-lab` | 2 | `/images/tours/avengers-sevit-lab-2.webp` | Some Sevit / Chavit lattice island | https://commons.wikimedia.org/wiki/File:Korea_Sevit_Island_02_(15354607748).jpg | CC BY-SA 2.0 |
+| `avengers-sevit-lab` | 3 | `/images/tours/avengers-sevit-lab-3.webp` | Some Sevit deck walkway | https://commons.wikimedia.org/wiki/File:Korea_Sevit_Island_03_(15517056026).jpg | CC BY-SA 2.0 |
+| `black-panther-jagalchi-pursuit` | 2 | `/images/tours/black-panther-jagalchi-pursuit-2.webp` | Jagalchi Market entrance arch | https://commons.wikimedia.org/wiki/File:Jagalchi_Market_entrance.jpg | CC BY-SA 4.0 |
+| `black-panther-gwangalli-night` | 2 | `/images/tours/black-panther-gwangalli-night-2.webp` | Gwangan Bridge at night from beach | https://commons.wikimedia.org/wiki/File:Busan_Gwangandaegyo_Bridge.jpg | Public domain |
+| `oldboy-choryang-dumpling-clue` | 2 | `/images/tours/oldboy-choryang-dumpling-clue-2.webp` | Choryang Chinatown paifang (nearby) | https://commons.wikimedia.org/wiki/File:Chinatown_gate_in_Busan.jpg | CC BY-SA 4.0 |
+| `train-to-busan-bujeon-escape` | 2 | `/images/tours/train-to-busan-bujeon-escape-2.webp` | Bujeon Station platform | https://commons.wikimedia.org/wiki/File:Korail_Bujeon_Station_Platform1.jpg | CC BY 3.0 |
+| `twentieth-century-gyeongju-school-trip` | 2 | `/images/tours/twentieth-century-gyeongju-school-trip-2.webp` | Daereungwon Tomb Complex | https://commons.wikimedia.org/wiki/File:대릉원_(2).jpg | CC BY-SA 4.0 |
+| `moonlight-suwon-palace-days` | 2 | `/images/tours/moonlight-suwon-palace-days-2.webp` | Jungyangmun courtyard | https://commons.wikimedia.org/wiki/File:2009-01-24_-_Jungyangmun.JPG | Public domain |
+| `host-ichon-final-pursuit` | 2 | `/images/tours/host-ichon-final-pursuit-2.webp` | Hangang Railway Bridge | https://commons.wikimedia.org/wiki/File:KORAIL_Class_8200_with_Mugunghwa-ho_passing_through_Hangang_Railway_Bridge_20240501113050.jpg | CC BY-SA 4.0 |
+| `goblin-incheon-summons` | 2 | `/images/tours/goblin-incheon-summons-2.webp` | Jayu Park plaza | https://commons.wikimedia.org/wiki/File:Jayu_Park_20230430_024.jpg | CC BY-SA 4.0 |
+| `my-love-star-petite-france-kiss` | 2 | `/images/tours/my-love-star-petite-france-kiss-2.webp` | Petite France hillside village | https://commons.wikimedia.org/wiki/File:Petite_France_Korea_01.jpg | CC BY 2.0 |
+| `business-proposal-jayu-promise` | 2 | `/images/tours/business-proposal-jayu-promise-2.webp` | Jayu Park / MacArthur statue | https://commons.wikimedia.org/wiki/File:Statue_of_Douglas_MacArthur.jpg | CC0 |
+| `mr-sunshine-andong-lets-love` | 2 | `/images/tours/mr-sunshine-andong-lets-love-2.webp` | Manhyujeong Pavilion and log bridge | https://commons.wikimedia.org/wiki/File:Manhyujeong_20220130_02.jpg | CC BY-SA 4.0 |
+| `winter-sonata-yongpyong-mountain-love` | 2 | `/images/tours/winter-sonata-yongpyong-mountain-love-2.webp` | Balwangsan summit photo zone (nearby) | https://commons.wikimedia.org/wiki/File:Balwangsan_(2).jpg | CC BY-SA 4.0 |
+| `avengers-gangnam-motorcycle-chase` | 2 | `/images/tours/avengers-gangnam-motorcycle-chase-2.webp` | Gangnam-daero filming corridor (day) | https://commons.wikimedia.org/wiki/File:Gangam_004.JPG | CC BY-SA 3.0 |
+
+## Gaps left short (Batches 4–5)
+
+| Route | Photos after Batches 4–5 | Why short / untouched |
+| --- | --- | --- |
+| `boys-flowers-daegu-shinhwa` | 1 (Blob only) | Keimyung Daemyeong campus arts street — Seongseo campus / generic campus files rejected |
+| `avengers-sangam-quinjet` | 1 | MBC Cultural Plaza / Square M — no verified free-license plaza match |
+| `past-lives-gwacheon-memory` | 1 | Singing Man / New Gaze sculptures — MMCA Seoul / wrong-campus files rejected |
+| `broker-jeonpo-first-choice` | 1 | Nambusan Church / phone booths — cover already booths; church exterior not found |
+| `liberation-seonghwan-small-moments` | 1 | Plus Supermarket / Moon Toast — private storefronts; station already cover |
+| `little-forest-gunwi-homecoming` | 1 | Hye-won’s House — house already cover; no second verified angle |
+| `ode-to-father-busan-kept-promise` | 1 | Kkotbunine already cover — Gukje Market near-duplicates rejected |
+| `romantic-pocheon-doldam-doorstep` | 1 | Doldam Hospital exterior already cover — no second verified angle |
+| `watermelon-gangneung-first-guitar` | 1 | Bonbon Roastery — near-duplicates of 2016 café cover rejected |
+| `another-oh-songdo-lonely-walk` | 1 | Songdo Canal Walk — fountain cover already; no distinct second canal photo |
+| `lovely-sapgyoho-second-ride` | 1 | Sapgyoho Amusement Park — Ferris-wheel cover already; no second verified ride photo |
+| `queen-irwol-rooftop-garden` | 1 | Irwol Arboretum greenhouse already cover — no free-license rooftop match |
+| `cloy-yeongwol-first-flight` | 1 | Bongnaesan launch pad — radio-telescope / observatory-only files rejected |
+| `hometown-wolpo-first-meeting` | 1 | Wolpo Beach specifically — Hwajin / unlabeled north-coast beaches rejected |
+| `summer-onbit-documentary-retreat` | 1 | Onbit house already cover — no second verified recreation-forest photo |
+| `king-the-land-parnas-lobby` | 1 | Parnas Hotel Jeju lobby already cover — interior lobby reuse / hotel marketing rejected |
+| `true-beauty-namhae-seaside-date` | 1 | Seolli Skywalk — beach cover already; no verified free-license skywalk |
+| `hotel-del-luna-mokpo-front-door` | 1 | Mokpo Modern History Museum No. 1 already cover — no second verified façade |
+| `goblin-yongdap-fateful-meeting` | 1 | Yongdap pedestrian bridge specifically — stepping-stones cover already; bridge not matched |
+| `vincenzo-seongsu-coffee-truce` | 1 | Grandpa Factory Café — private café; Common Ground already cover |
+| `vincenzo-chungju-riverside-confession` | 1 | Sujupalbong bank already cover — no distinct second riverside angle |
+| `glory-cheongna-board-of-revenge` | 1 | Baduk plaza already in cover — pavilion-only near-duplicates rejected |
+| `okay-incheon-first-impressions` | 1 | IK Light House / Gaehangro Chicken — private storefronts; chicken already cover |
+| `parasite-noryangjin-pizza-scheme` | 1 | Sky Pizza — private restaurant; fish-market cover already labeled as non-exact |
+| `itaewon-yiseo-stairs-rooftop` | 1 | G Guesthouse / Finest Lounge — guesthouse already cover; lounge private |
+
+## Rejected mismatches (QA examples · Batches 4–5)
+
+| Candidate | Why rejected |
+| --- | --- |
+| `File:Hangang Railway Bridge.jpg` | High-altitude aerial from tower — not the north-bank walk view |
+| `File:Cityscape of Yeouido skyscrapers and Hangang Railway Bridge 20240501113854.jpg` | Commons `NoFoP-South Korea` category |
+| `File:Hangang Railway Bridge and Yeouido.jpg` | Same FoP / skyline issue |
+| `File:Hangang bei Sonnenschein (5029384130).jpg` | Wonhyo Bridge underside — near-duplicate of Host Wonhyo cover stop |
+| MMCA Seoul sculpture-garden files for Past Lives | Wrong campus (Gwacheon sculpture park required) |
+| Keimyung Seongseo / generic campus files for Boys Over Flowers | Wrong campus for Daemyeong Arts Street |
+| Byeolmaro radio-telescope files for CLOY Yeongwol | Observatory equipment ≠ Bongnaesan paragliding launch pad |
+| Hwajin / unlabeled Pohang north-coast beaches for Hometown Wolpo | Not unmistakably Wolpo Beach |
+| Bonbon Roastery near-duplicates for Twinkling Watermelon | Same café exterior as Blob cover |
+| Sapgyoho Ferris-wheel variants | Near-duplicates of amusement-park cover |
+| Hotel / café private interiors (Parnas lobby extras, Grandpa Factory, Sky Pizza, Moon Toast) | Private commercial interiors or no free-license match |
+
+## Phase 2 totals (Batches 1–5 · 100/100 Blob tours reviewed)
+
+| Metric | Batch 1 | Batches 2–3 | Batches 4–5 | Phase 2 total |
+| --- | --- | --- | --- | --- |
+| Routes considered | 20 | 40 | 40 | **100** |
+| Routes expanded | 11 | 20 | 15 | **46** |
+| Routes left Blob-only | 9 | 20 | 25 | **54** |
+| New local WebP files | 16 | 23 | 16 | **55** |
+| Approx. size added | ~3.3 MB | ~6.2 MB | ~3.5 MB | **~13.0 MB** |
+| Blob slide 1 URLs altered | 0 | 0 | 0 | **0** |
+
+Earlier Blob-only gaps from Batches 1–3 may still be revisited in a later “gap fill” PR once verified stop-matched sources appear.
+
+## License breakdown (new Batch 4–5 files)
+
+| License | Count |
+| --- | --- |
+| CC BY-SA 4.0 | 7 |
+| CC BY-SA 3.0 | 1 |
+| CC BY-SA 2.0 | 2 |
+| CC BY 4.0 | 1 |
+| CC BY 3.0 | 1 |
+| CC BY 2.0 | 1 |
+| CC0 | 1 |
+| Public domain | 2 |
 
 ## License breakdown (new Batch 2–3 files)
 

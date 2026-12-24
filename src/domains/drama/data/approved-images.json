@@ -1512,7 +1512,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Downtown_Seoul_(2)_(41087270502).jpg",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "misaeng-seoul-square-first-day",
+        "imageType": "Filming location",
+        "imageCaption": "Seoul Square’s orange façade at left, opposite Seoul Station",
+        "credit": "Richard Mortel · Wikimedia Commons · CC BY 2.0",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Downtown_Seoul_(2)_(41087270502).jpg",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/misaeng-seoul-square-first-day-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Street-level façade of Seoul Square with the SEOUL SQUARE lettering above the entrance. Same building as the elevated Hangang-daero cover; distinct sidewalk angle.",
+        "credit": "Narubaru7 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:서울스퀘어_2024.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "avengers-sevit-lab",
@@ -1523,7 +1547,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Korea_Sevit_Island_15_(15540663165).jpg",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+    "images": [
+      {
+        "image": "avengers-sevit-lab",
+        "imageType": "Filming location",
+        "imageCaption": "Some Gavit and the neighboring Some Sevit islands on the Hangang River",
+        "credit": "Jeon Han · Korea.net / Korean Culture and Information Service · Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korea_Sevit_Island_15_(15540663165).jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/avengers-sevit-lab-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Close view of the lattice-clad Chavit island at Some Sevit on the Hangang. Distinct from the wide three-island cover.",
+        "credit": "Republic of Korea from Seoul, Republic of Korea / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korea_Sevit_Island_02_(15354607748).jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/avengers-sevit-lab-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Wooden deck and connecting walkways at Some Sevit. Same floating-island complex; boardwalk angle not shown on the cover.",
+        "credit": "Republic of Korea from Seoul, Republic of Korea / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korea_Sevit_Island_03_(15517056026).jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "avengers-sangam-quinjet",
@@ -1545,7 +1604,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Fish_Market_at_Morning.jpg",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+    "images": [
+      {
+        "image": "black-panther-jagalchi-pursuit",
+        "imageType": "Filming location",
+        "imageCaption": "An outdoor market lane beside Jagalchi Market in Busan",
+        "credit": "Doo Ho Kim · Wikimedia Commons · CC BY-SA 2.0",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Fish_Market_at_Morning.jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/black-panther-jagalchi-pursuit-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Green street arch reading 부산의 명소 자갈치 시장 at the Jagalchi Market entrance. Distinct from the seagull-roof market-building cover.",
+        "credit": "User:Altostratus / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_entrance.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "black-panther-gwangalli-night",
@@ -1556,7 +1639,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Gwangalli_Beach.jpg",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "black-panther-gwangalli-night",
+        "imageType": "Filming location",
+        "imageCaption": "Gwangalli’s beachfront road and Gwangan Bridge seen from shore",
+        "credit": "Choi2451 · Wikimedia Commons · CC BY-SA 3.0",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Gwangalli_Beach.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/black-panther-gwangalli-night-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Gwangan Bridge illuminated at night, photographed from Gwangalli Beach sand. Distinct from the daytime elevated beachfront-road cover.",
+        "credit": "Cheolsoo87 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Busan_Gwangandaegyo_Bridge.jpg",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "past-lives-gwacheon-memory",
@@ -1589,7 +1696,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Busan_Chinatown.jpg",
     "imageLicense": "CC BY 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-oldboy-choryang-street",
+        "imageType": "Nearby scenery",
+        "imageCaption": "The entrance to Choryang Chinatown in Busan, photographed in 2011. Neighborhood scenery around the restaurant stop.",
+        "credit": "Jirka Matousek / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Busan_Chinatown.jpg",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/oldboy-choryang-dumpling-clue-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Ornate dragon paifang gate at Busan Chinatown in Choryang. Neighborhood landmark near the dumpling restaurant stop; distinct from the red/yellow commercial Chinatown arch cover. Restaurant exterior not pictured.",
+        "credit": "Christophe95 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Chinatown_gate_in_Busan.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "train-to-busan-bujeon-escape",
@@ -1600,7 +1731,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Korail_Bujeon_Station.jpg",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "licensed-bujeon",
+        "imageType": "Filming location",
+        "imageCaption": "The Korail Bujeon railway station entrance, photographed in 2010. This shows the station exterior, not the restricted rail yard used for filming.",
+        "credit": "김해시민 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korail_Bujeon_Station.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/train-to-busan-bujeon-escape-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Korail Mugunghwa train at Bujeon Station platform 3 under the canopy. Distinct from the station-entrance sign cover.",
+        "credit": "G43 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korail_Bujeon_Station_Platform1.jpg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "twentieth-century-gyeongju-school-trip",
@@ -1611,7 +1766,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Cheomseongdae-Observatorium.jpg",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "twentieth-century-gyeongju-school-trip",
+        "imageType": "Filming location",
+        "imageCaption": "Cheomseongdae Observatory in Gyeongju.",
+        "credit": "Buckodoc / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Cheomseongdae-Observatorium.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/twentieth-century-gyeongju-school-trip-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Silla royal tumulus at Daereungwon Ancient Tomb Complex with spring blossoms. Exact second stop on this Gyeongju school-trip route; Cheomseongdae remains the cover.",
+        "credit": "Korea Heritage Service / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:대릉원_(2).jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "moonlight-suwon-palace-days",
@@ -1622,7 +1801,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bongsudang_Hall_of_the_Hwaseong_Palace_IMG_2109.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "moonlight-suwon-palace-days",
+        "imageType": "Filming location",
+        "imageCaption": "Bongsudang Hall at Hwaseong Haenggung in Suwon.",
+        "credit": "G41rn8 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bongsudang_Hall_of_the_Hwaseong_Palace_IMG_2109.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/moonlight-suwon-palace-days-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Snow-dusted Jungyangmun (中陽門) courtyard gate inside Hwaseong Haenggung. Exact third palace stop; distinct from the Bongsudang Hall cover.",
+        "credit": "Jpbarrass / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:2009-01-24_-_Jungyangmun.JPG",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "liberation-seonghwan-small-moments",
@@ -1644,7 +1847,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Wonhyo_Bridge.jpg",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "host-ichon-final-pursuit",
+        "imageType": "Filming location",
+        "imageCaption": "Wonhyo Bridge across the Han River in Seoul.",
+        "credit": "Glabb / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Wonhyo_Bridge.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/host-ichon-final-pursuit-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Hangang Railway Bridge with a Korail train crossing the Han River, riverside park edge visible. Exact second stop; distinct from the Wonhyo Bridge cover. Aerial/FoP skyline candidates rejected.",
+        "credit": "TurnOnTheNight / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:KORAIL_Class_8200_with_Mugunghwa-ho_passing_through_Hangang_Railway_Bridge_20240501113050.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "little-forest-gunwi-homecoming",
@@ -1710,7 +1937,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:드라마_도깨비_한미서점1.jpg",
     "imageLicense": "CC BY-SA 1.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 1.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 1.0.",
+    "images": [
+      {
+        "image": "goblin-incheon-summons",
+        "imageType": "Filming location",
+        "imageCaption": "The yellow Hanmi Bookstore in Incheon, photographed in 2017.",
+        "credit": "메이 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:드라마_도깨비_한미서점1.jpg",
+        "imageLicense": "CC BY-SA 1.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 1.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/goblin-incheon-summons-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Central plaza of Jayu Park in Incheon with the clock tower and Centennial monument. Exact second park stop; distinct from the Hanmi Bookstore cover.",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jayu_Park_20230430_024.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "lovely-sapgyoho-second-ride",
@@ -1776,7 +2027,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Petit-france-korea351022.jpg",
     "imageLicense": "CC0 1.0",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "imageChanges": "Auto-oriented, resized without enlarging, and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Auto-oriented, resized without enlarging, and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "my-love-star-petite-france-kiss-location",
+        "imageType": "Filming location",
+        "imageCaption": "Buildings inside Petite France in Gapyeong, photographed in 2011.",
+        "credit": "kimgon / Pixabay / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Petit-france-korea351022.jpg",
+        "imageLicense": "CC0 1.0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Auto-oriented, resized without enlarging, and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/my-love-star-petite-france-kiss-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Hillside white façades and terracotta roofs inside Petite France, Gapyeong. Same village as the Little Prince statue cover; distinct lower-village angle.",
+        "credit": "Photo and Share CC 팔로우 쁘띠 프랑스, by 정승훈(반달곰) 쁘띠 프랑스\\r\\n\\r\\n\\r\\n\\r\\nPhoto by bandalgom / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Petite_France_Korea_01.jpg",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "business-proposal-jayu-promise",
@@ -1787,7 +2062,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Jayuwalkway.jpg",
     "imageLicense": "Public domain",
     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user-en",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "business-proposal-jayu-promise",
+        "imageType": "Filming location",
+        "imageCaption": "A shaded walkway in Jayu Park, photographed in 2008. The park is the setting of Tae-moo and Ha-ri’s final proposal.",
+        "credit": "Dohuskor / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jayuwalkway.jpg",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user-en",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/business-proposal-jayu-promise-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "General Douglas MacArthur statue inside Jayu Park, Incheon. Exact park landmark on this proposal walk; distinct from the shaded walkway cover.",
+        "credit": "Zhou Guanhuai / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Statue_of_Douglas_MacArthur.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "king-the-land-parnas-lobby",
@@ -1864,7 +2163,31 @@
     "imageSource": "https://korean1.visitkorea.or.kr/enu/nphotogallery/photo.kto?func_name=photo_view&newphotoDTO.photo_code=1917176202211029k&newphotoDTO.searchWord=&newphotoDTO.sub_menu=new",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Converted the public preview to WebP without enlarging or cropping. Original KTO watermark retained."
+    "imageChanges": "Converted the public preview to WebP without enlarging or cropping. Original KTO watermark retained.",
+    "images": [
+      {
+        "image": "mr-sunshine-andong-lets-love",
+        "imageType": "Filming location",
+        "imageCaption": "Manhyujeong Pavilion in Andong, the setting beside the Mr. Sunshine bridge scene.",
+        "credit": "ⓒKorea Tourism Organization-Lee Bumsu (2022)",
+        "imageSource": "https://korean1.visitkorea.or.kr/enu/nphotogallery/photo.kto?func_name=photo_view&newphotoDTO.photo_code=1917176202211029k&newphotoDTO.searchWord=&newphotoDTO.sub_menu=new",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Converted the public preview to WebP without enlarging or cropping. Original KTO watermark retained.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/mr-sunshine-andong-lets-love-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Manhyujeong Pavilion above the single-log bridge and rocky stream in Andong. Exact pavilion-and-bridge stop; winter angle distinct from the KTO cover.",
+        "credit": "Jjw / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Manhyujeong_20220130_02.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "glory-cheongna-board-of-revenge",
@@ -1897,7 +2220,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Yongpyong_Ski_Resort_Oct_2014_02.JPG",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "winter-sonata-yongpyong-mountain-love",
+        "imageType": "Filming location",
+        "imageCaption": "Passengers boarding Yongpyong’s gondola at the base station, photographed in 2014.",
+        "credit": "Piotrus / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Yongpyong_Ski_Resort_Oct_2014_02.JPG",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/winter-sonata-yongpyong-mountain-love-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "발왕산 summit photo-zone frame overlooking the Taebaek range at Yongpyong. Summit scenery for the Balwangsan / Dragon Castle stop; gondola-base boarding remains the cover. Castle exterior not pictured.",
+        "credit": "Sadopaul / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Balwangsan_(2).jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "parasite-noryangjin-pizza-scheme",
@@ -1930,7 +2277,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Gangnam-daero.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "avengers-gangnam-motorcycle-chase",
+        "imageType": "Filming location",
+        "imageCaption": "Gangnam-daero at night, within the Gangnam Station–Kyobo Tower filming corridor.",
+        "credit": "Christophe95 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gangnam-daero.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/avengers-gangnam-motorcycle-chase-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Daytime Gangnam-daero sidewalk with media poles and Pagoda signage in the Gangnam Station corridor. Distinct from the night Gangnam-daero cover.",
+        "credit": "myself ( User:Piotrus ) / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gangam_004.JPG",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "kpop-demon-hunters-downtown-seoul",

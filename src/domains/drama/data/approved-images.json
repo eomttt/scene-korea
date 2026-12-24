@@ -547,7 +547,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Mungyeong_Saejae_Open_Film_Set.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-mungyeong-set",
+        "imageType": "Filming location",
+        "imageCaption": "Traditional streets in Mungyeongsaejae Open Film Set, photographed in 2018. A location photograph of the set, not a drama frame.",
+        "credit": "Choi2451 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Mungyeong_Saejae_Open_Film_Set.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/alchemy-return-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Elevated overview of the Kaesong mockup village inside Mungyeongsaejae Open Film Set. Same open-set complex as the street cover; Seonyudong Valley left empty — no verified free-license valley photo.",
+        "credit": "No machine-readable author provided. Visviva assumed (based on copyright claims). / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Taejo_village.jpg",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "glory-next-move",
@@ -624,7 +648,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Nodeulseom_(14005438206).jpg",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+    "images": [
+      {
+        "image": "licensed-nodeul",
+        "imageType": "Filming location",
+        "imageCaption": "Nodeul Island seen from the south bank in 2014, before its current cultural complex opened. A historical location overview, not the Sandbox set or a drama frame.",
+        "credit": "travel oriented / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Nodeulseom_(14005438206).jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/startup-dream-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Tank T6 community center at Mapo Oil Tank Culture Park (문화비축기지), with the T6 label on the entrance. Exact Sandbox / oil-tank stop on this Start-Up walk.",
+        "credit": "베르니사주 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:문화비축기지_T6.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/startup-dream-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Tank T2 bunker facade at Oil Tank Culture Park. Second tank landmark on the same Mapo stop as T6.",
+        "credit": "베르니사주 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:문화비축기지_T2.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "itaewon-finally-us",
@@ -646,7 +705,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Haeundae_Gunam-ro_Cultural_Square.jpg",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "licensed-gunam-square",
+        "imageType": "Filming location",
+        "imageCaption": "Gunam-ro Cultural Square in Haeundae, photographed in June 2019. This street is one of the filming locations on the route; the photograph is not a drama still.",
+        "credit": "Choi2451 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Haeundae_Gunam-ro_Cultural_Square.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/king-between-worlds-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Bamboo path and perforated stone pillars inside Ahopsan Forest, Busan. Exact forest stop from The King: Eternal Monarch (Haeundae Cinema Street left empty — no verified free-license match).",
+        "credit": "Xia / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Ahopsan_forest.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "sleeping-anguk-dream",
@@ -669,7 +752,31 @@
     "imageLicense": "CC0 1.0",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
-    "imagePosition": "center 85%"
+    "imagePosition": "center 85%",
+    "images": [
+      {
+        "image": "licensed-boramae-pond",
+        "imageType": "Filming location",
+        "imageCaption": "The pond and walking path in Boramae Park, photographed on April 27, 2024.",
+        "credit": "Striker9498 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:20240427_보라매공원_연못.jpg",
+        "imageLicense": "CC0 1.0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+        "imagePosition": "center 85%"
+      },
+      {
+        "image": "/images/tours/strong-girl-first-dates-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Water-plaza and riverside walk at Yeouido Hangang Park. Exact Yeouido park stop, distinct from the Boramae pond cover.",
+        "credit": "Sangj park / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Yeouido_Han_River_Park_1.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "nevertheless-sol-jiwan",
@@ -691,7 +798,31 @@
     "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=SOo6RF",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-sejong-food-street",
+        "imageType": "Filming location",
+        "imageCaption": "The entrance and lane of Sejong Village Food Culture Street in Seochon, one of the route’s filming stops, photographed in 2024.",
+        "credit": "© Korea Tourism Organization – An Yeonggwan",
+        "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=SOo6RF",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/something-rain-seochon-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Entrance arch of Tongin Market (통인시장) in Seochon. Landmark for the Sejong Village Food Culture Street stop; Omusa café exterior not pictured.",
+        "credit": "Luvepoli / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:TongIn_Market_Entrance.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "blue-sea-seoul-promise",
@@ -702,7 +833,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Northeast_View_from_N-Seoul_Tower.jpg",
     "imageLicense": "CC BY-SA 2.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+    "images": [
+      {
+        "image": "licensed-blue-sea-namsan-day",
+        "imageType": "Nearby scenery",
+        "imageCaption": "The daytime skyline looking northeast from N Seoul Tower, photographed in 2008. A city view from the route’s Namsan area.",
+        "credit": "InSapphoWeTrust / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Northeast_View_from_N-Seoul_Tower.jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 2.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/blue-sea-seoul-promise-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "N Seoul Tower illuminated at night behind Namsan Palgakjeong. Exterior tower landmark; distinct from the northeast view-from-tower cover.",
+        "credit": "lumoplank / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Namsan_Tower,_Seoul_-_Namsan2299.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "romance-bonus-recognition",
@@ -713,7 +868,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:%EC%97%B0%EB%82%A8%EB%8F%99_(20240803)_2.jpg",
     "imageLicense": "CC BY 2.0 Korea",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-yeonnam",
+        "imageType": "Nearby scenery",
+        "imageCaption": "The green railway park in Yeonnam-dong, photographed in 2024. Nearby neighborhood scenery; Thanks, Oat and Royal Saloon are not pictured.",
+        "credit": "azer0 / Naver blog / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:%EC%97%B0%EB%82%A8%EB%8F%99_(20240803)_2.jpg",
+        "imageLicense": "CC BY 2.0 Korea",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/romance-bonus-recognition-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Yeonnam-dong shopfronts along the Gyeongui Line Forest Park edge. Neighborhood cafe-street atmosphere; Thanks Oat and Royal Saloon exteriors are not pictured.",
+        "credit": "azer0 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:연남동_(20240803)_1.jpg",
+        "imageLicense": "CC BY 2.0 kr",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "she-pretty-seochon",
@@ -724,7 +903,31 @@
     "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=pLXyvE",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-yun-dongju-poem-hill",
+        "imageType": "Filming location",
+        "imageCaption": "The stone engraved with Yun Dong-ju’s poem “Foreword” on Poet’s Hill in Cheongun Park, photographed in September 2023.",
+        "credit": "© Korea Tourism Organization – Choi Rin",
+        "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=pLXyvE",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/she-pretty-seochon-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Trail sign reading ‘Hill of poet yundongju’ on the path up to Poet’s Hill. Approach path distinct from the Seosi poetry-stone cover; Yeonghwaru left empty — no verified free-license match.",
+        "credit": "Korea.net / Korean Culture and Information Service (Jeon Han) / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Yoon_Dongju_16_(7869273666).jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "goblin-seoul-walls",
@@ -735,7 +938,42 @@
     "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=sjBmEa",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-deoksugung-autumn-alley",
+        "imageType": "Filming location",
+        "imageCaption": "The stonewall walkway beside Deoksugung in Jeongdong, photographed in October 2017. The route follows this palace-wall area; no teahouse interior is shown.",
+        "credit": "© Korea Tourism Organization – Lee Bumsu",
+        "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=sjBmEa",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/goblin-seoul-walls-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Daytime Deoksugung Stonewall Walkway (덕수궁 돌담길) in Jeong-dong. Exact Jeong-dong stonewall stop.",
+        "credit": "An Yeonggwan / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Deoksugung_Doldamgil.jpg",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/goblin-seoul-walls-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Night view of Deoksugung Doldamgil with lanterns along the palace wall. Same Jeong-dong stonewall walk as the daytime slide.",
+        "credit": "Sungslim / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:밤의_덕수궁_돌담길.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "lovely-bukchon-future",
@@ -746,7 +984,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_Mar_2025_03.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-lovely-bukchon-walls",
+        "imageType": "Nearby scenery",
+        "imageCaption": "A curving stone wall and hanok lane in Bukchon, photographed in March 2025. Neighborhood scenery near the route.",
+        "credit": "Epicgenius / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_Mar_2025_03.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/lovely-bukchon-future-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Historic Site No. 281 main building of Choongang (Jungang) High School at 1 Gye-dong, Bukchon. Exact school-gate / campus landmark; Bokjeong Well left empty — no verified free-license well photo.",
+        "credit": "travel oriented / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Main_Building_of_Jung-ang_High_School_중앙고등학교_본관.jpg",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "queen-mungyeong-goodbyes",
@@ -757,7 +1019,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:%EB%AC%B8%EA%B2%BD_%EA%B5%AC_%EA%B0%80%EC%9D%80%EC%97%AD.jpg",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-gaeun",
+        "imageType": "Nearby scenery",
+        "imageCaption": "The former Gaeun railway station in Mungyeong. Nearby scenery in Gaeun-eup; Eco World, Gurang-ri station and the drama scenes are not pictured.",
+        "credit": "Cultural Heritage Administration of Korea (문화재청) / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:%EB%AC%B8%EA%B2%BD_%EA%B5%AC_%EA%B0%80%EC%9D%80%EC%97%AD.jpg",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/queen-mungyeong-goodbyes-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Gurang-ri Station building signed ‘Mungyeong Railbike’. Exact Gurang-ri Railbike stop; Mungyeong Eco World left empty — no verified free-license match.",
+        "credit": "User:Sdfsdjkof2 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:(신)_구랑리역사_2014-04-26_02-06.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "my-demon-ordinary-date",
@@ -845,7 +1131,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Nami_island_winter.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-nami",
+        "imageType": "Filming location",
+        "imageCaption": "Nami Island's metasequoia lane in winter, photographed in 2009. A location photograph of the tree-lined walk, not the first-kiss scene.",
+        "credit": "Nami Island / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Nami_island_winter.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/winter-sonata-nami-first-kiss-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Straight metasequoia tree lane on Namiseom. Exact Metasequoia Lane stop; distinct from the winter island cover.",
+        "credit": "Namc87 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Namiseom_1.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "dae-jang-geum-jeju-new-calling",
@@ -856,7 +1166,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80_(1).jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-pyoseon",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Pyoseon Haevichi Beach beside the Jeju Folk Village area. Nearby coastal scenery in Pyoseon-ri; the village sets and drama scenes are not pictured.",
+        "credit": "Jocelyndurrey / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80_(1).jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/dae-jang-geum-jeju-new-calling-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Thatched Jeju houses with volcanic-stone walls at Jeju Folk Village. Filming-village houses stop for Dae Jang Geum.",
+        "credit": "karendotcom127 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korea-Jeju-Folk_village-01.jpg",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "kingdom-mungyeong-gates",
@@ -867,7 +1201,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Mungyeong_Saejae_Second_Gate.JPG",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-kingdom-jogokgwan",
+        "imageType": "Filming location",
+        "imageCaption": "Jogokgwan, the second gate at Mungyeongsaejae, photographed in 2015. One of the gate stops on this route.",
+        "credit": "hyolee2 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Mungyeong_Saejae_Second_Gate.JPG",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/kingdom-mungyeong-gates-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Juheulgwan (주흘관), the first gate of Mungyeong Saejae, with the 문경새재 과거길 stone in the foreground. Exact First Gate stop; distinct from the Second Gate cover.",
+        "credit": "Tungdangthanh / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Joryeong_Mungyeong_Gateway_1_-_Juheulgwan_Gate.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "hero-busan-investigation",
@@ -878,7 +1236,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Gamcheon_Cultural_Village,_Busan.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "hero-busan-investigation",
+        "imageType": "Filming location",
+        "imageCaption": "Gamcheon Culture Village today, the hillside neighborhood used in HERO’s Busan investigation. This is a location photograph, not a film still.",
+        "credit": "Brit in Seoul / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gamcheon_Cultural_Village,_Busan.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/hero-busan-investigation-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Interior aisle of Jagalchi Fish Market with numbered stalls. Exact Jagalchi Market stop on this HERO walk.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/hero-busan-investigation-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Covered alley inside Gukje Market (국제시장), Busan. Exact Gukje Market food-alley stop.",
+        "credit": "Christophe95 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gukje_Market_in_Busan.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "architecture-seoul-first-love",
@@ -889,7 +1282,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%ED%9D%AC%EB%8C%80_%EC%84%A4%EC%BA%A0_%EB%AC%B8%EA%B3%BC%EB%8C%80_(%EC%9D%B4%EA%B3%BC%EB%8C%80_%EC%84%9C%EA%B4%80_%EC%9E%A1%ED%9E%98).jpg",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "licensed-kyunghee-humanities",
+        "imageType": "Filming location",
+        "imageCaption": "Kyung Hee University’s College of Humanities on the Seoul campus, photographed during a campus event in 2017. The College of Science west wing is at left.",
+        "credit": "Pectus Solentis / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%ED%9D%AC%EB%8C%80_%EC%84%A4%EC%BA%A0_%EB%AC%B8%EA%B3%BC%EB%8C%80_(%EC%9D%B4%EA%B3%BC%EB%8C%80_%EC%84%9C%EA%B4%80_%EC%9E%A1%ED%9E%98).jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/architecture-seoul-first-love-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Hongsalmun and entrance path at Jeongneung (貞陵) in Seongbuk-gu — not Seolleung. Exact royal-tomb path stop on this Architecture 101 walk.",
+        "credit": "EO, TAE-SU / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jeongneung_Hongsalmun.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "christmas-gunsan-photo",
@@ -922,7 +1339,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:%EC%95%99%EC%B9%B4%EB%9D%BC%EA%B3%B5%EC%9B%90_%EC%A0%84%EA%B2%BD_02.jpg",
     "imageLicense": "CC0 1.0",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-ankara",
+        "imageType": "Filming location",
+        "imageCaption": "Ankara Park in Yeouido, photographed in 2024. A location photograph of the park on this route, not a drama frame.",
+        "credit": "Aspere / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:%EC%95%99%EC%B9%B4%EB%9D%BC%EA%B3%B5%EC%9B%90_%EC%A0%84%EA%B2%BD_02.jpg",
+        "imageLicense": "CC0 1.0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/navillera-seoul-remember-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Korea–Turkey friendship monument and pavilion at Ankara Park (Jamae Neighborhood Park) on Yeouido. Different park angle from the cover; Baekbin crossing left empty — no verified free-license match.",
+        "credit": "Aspere / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:앙카라공원_전경_04.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "love-rain-daegu-three-seconds",
@@ -944,7 +1385,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:%EA%B3%B5%EC%A7%80%EC%B2%9C_%EC%95%BC%EA%B2%BD_(2023).jpg",
     "imageLicense": "CC BY 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-gongjicheon",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Gongjicheon at night in Chuncheon, photographed in 2023. Nearby scenery along the river; the precise Winter Sonata road scene is not pictured.",
+        "credit": "Sadopaul / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:%EA%B3%B5%EC%A7%80%EC%B2%9C_%EC%95%BC%EA%B2%BD_(2023).jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/winter-sonata-chuncheon-promise-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Daytime riverside approach along Gongjicheon in Chuncheon (GPS on Gongjicheon). Distinct from the night riverside cover; Chuncheon Myeongdong Street left empty — no verified free-license match.",
+        "credit": "Twotwo2019 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gongji_river-02.jpg",
+        "imageLicense": "CC BY 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "coffee-prince-buam-quiet-heart",
@@ -966,7 +1431,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Art_Valley_In_Korea_(65750913).jpeg",
     "imageLicense": "CC BY 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-cheonjuho",
+        "imageType": "Filming location",
+        "imageCaption": "Cheonjuho Lake between the quarry walls of Pocheon Art Valley, photographed in 2014. A location photograph, not a drama frame.",
+        "credit": "Sakku Cat / 500px / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Art_Valley_In_Korea_(65750913).jpeg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/moon-lovers-pocheon-crossing-time-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Cheonjuho quarry lake (천주호 전경) inside Pocheon Art Valley. Exact lake stop for Moon Lovers; distinct from the Art Valley cover.",
+        "credit": "Beeniru / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:포천_아트밸리_beeniru_15.JPG",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "autumn-heart-sokcho-near-miss",
@@ -977,7 +1466,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Gaetbae_20221209_001.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-sokcho-gaetbae-ferry",
+        "imageType": "Filming location",
+        "imageCaption": "The waiting area at the Gaetbae ferry crossing in Sokcho, photographed in 2022. The ferry connects downtown Sokcho with Abai Village.",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gaetbae_20221209_001.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/autumn-heart-sokcho-near-miss-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Restaurant alley in Abai Village (아바이마을), Sokcho. Village shopfront stop; distinct from the Gaetbae ferry cover.",
+        "credit": "Grapesurgeon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Abai_Village_2026_08.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "boys-flowers-daegu-shinhwa",

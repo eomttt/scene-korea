@@ -1,0 +1,151 @@
+{
+  "_comment": "Phase 2 Batch 1: NEW local WebP slides (slot 2+) only. Slide 1 stays the existing Vercel Blob asset. Prefer fewer accurate stop-matched photos over fillers. Gaps in docs/phase2-image-rollout.md.",
+  "batch": "phase2-batch1",
+  "routes": {
+    "lovely": [
+      {
+        "slot": 2,
+        "file": "Banghwasuryujeong - Hwaseong Fortress - Daytime - 2008-10-17.JPG",
+        "stop": "Yongyeon Pond / Banghwasuryujeong",
+        "kind": "Filming location",
+        "caption": "Banghwasuryujeong pavilion above Yongyeon Pond at Hwaseong Fortress. Exact Yongyeon Pond stop on this Lovely Runner walk."
+      },
+      {
+        "slot": 3,
+        "file": "Haenggung Palace in autumn, Suwon.jpg",
+        "stop": "Haenggung-dong (Hwaseong Haenggung)",
+        "kind": "Nearby scenery",
+        "caption": "Hwaseong Haenggung palace roofs in autumn from above. Nearby landmark in Haenggung-dong; the mural alley filming lanes are not pictured."
+      }
+    ],
+    "goblin": [
+      {
+        "slot": 2,
+        "file": "Korea-Gangwon-Woljeongsa Nine Story Stone Pagoda 1723-07.JPG",
+        "stop": "Woljeongsa Temple grounds",
+        "kind": "Filming location",
+        "caption": "Octagonal nine-story stone pagoda and Jeokgwangjeon hall at Woljeongsa. Temple-grounds landmark on the same Woljeongsa stop as the fir-forest path (Jumunjin Breakwater left empty — no verified free-license breakwater photo)."
+      }
+    ],
+    "summer": [
+      {
+        "slot": 2,
+        "file": "Janganmun (Gate).jpg",
+        "stop": "Hwaseong Fortress / Janganmun",
+        "kind": "Filming area",
+        "caption": "Janganmun, the north gate of Hwaseong Fortress. Exact fortress-walk landmark distinct from the Hwahongmun stream cover."
+      },
+      {
+        "slot": 3,
+        "file": "20151204 눈 쌓인 팔달문.jpg",
+        "stop": "Hwaseong Fortress / Paldalmun",
+        "kind": "Filming area",
+        "caption": "Snow-dusted Paldalmun (八達門), the south gate of Hwaseong Fortress. Fortress-walk landmark on the Suwon circuit."
+      }
+    ],
+    "vincenzo": [
+      {
+        "slot": 2,
+        "file": "서울 세운상가 모습.jpg",
+        "stop": "Geumga Plaza / Sewoon Plaza",
+        "kind": "Filming location",
+        "caption": "Sewoon Plaza (세운상가) street facade with Makercity SEWOON signage. Exterior for the Geumga Plaza / Cheonggye Sangga stop."
+      },
+      {
+        "slot": 3,
+        "file": "Bank of Korea 002.jpg",
+        "stop": "Bank of Korea exterior",
+        "kind": "Filming location",
+        "caption": "Historic Bank of Korea head-office building (Money Museum). Exact exterior used for the Woosang law-firm stop."
+      }
+    ],
+    "woo": [
+      {
+        "slot": 2,
+        "file": "Jeju Gwaneumsa 02.jpg",
+        "stop": "Gwaneumsa Temple grounds",
+        "kind": "Filming location",
+        "caption": "Stone Buddha statues along the volcanic-rock wall at Gwaneumsa Temple, Jeju. Temple-grounds view distinct from the lantern approach (Changkkom left empty — no verified free-license coastal-rock photo)."
+      }
+    ],
+    "king-the-land-jeju": [
+      {
+        "slot": 2,
+        "file": "Gapado 11.jpg",
+        "stop": "Gapado Island coastal path",
+        "kind": "Filming location",
+        "caption": "Coastal walking path along Gapado’s volcanic shoreline. Exact island-road atmosphere for the Gapado bicycle-date stop."
+      },
+      {
+        "slot": 3,
+        "file": "Barley field at Gapa Island.jpg",
+        "stop": "Gapado Island barley fields",
+        "kind": "Filming location",
+        "caption": "Green barley field on Gapado looking toward the sea. Exact island landscape on the Gapado walk (Sono Calm Jeju hotel left empty — no verified free-license hotel exterior)."
+      }
+    ],
+    "twenty-five-jeonju": [
+      {
+        "slot": 2,
+        "file": "Omokdae 20230408 008.jpg",
+        "stop": "Omokdae (near Hee-do’s house)",
+        "kind": "Nearby scenery",
+        "caption": "Monument pavilion at Omokdae above Jeonju Hanok Village. Landmark at the top of Omokdae-gil near Hee-do’s house exterior (Hanbyeok Tunnel left empty — no verified free-license tunnel photo)."
+      }
+    ],
+    "true-beauty-secret": [
+      {
+        "slot": 2,
+        "file": "2018 Bukchon Hanok village.jpg",
+        "stop": "Bukchon Hanok Village / Yunboseon area",
+        "kind": "Nearby scenery",
+        "caption": "Hanok rooftops framing N Seoul Tower from Bukchon. Neighborhood scenery for the Yunboseon-gil / Anguk walking area; distinct from the Bukchon-ro 11-gil cover."
+      },
+      {
+        "slot": 3,
+        "file": "Area west of Bukchon Hanok Village A.JPG",
+        "stop": "Yunboseon-gil stone-wall lanes area",
+        "kind": "Filming location",
+        "caption": "Sloping stone-wall hanok lane west of Bukchon Hanok Village. Atmosphere for the Yunboseon-gil stone-wall stop."
+      }
+    ],
+    "hotel-del-luna-memories": [
+      {
+        "slot": 2,
+        "file": "Seoulbookbogo.jpg",
+        "stop": "Seoul Book Bogo exterior",
+        "kind": "Filming location",
+        "caption": "Exterior of Seoul Book Bogo. Same Book Bogo stop as the arched corridor cover, showing the building shell (Hotel Seine café left empty — no verified free-license café exterior)."
+      }
+    ],
+    "my-love-star-seoul": [
+      {
+        "slot": 2,
+        "file": "N Seoul Tower from far.jpg",
+        "stop": "N Seoul Tower",
+        "kind": "Filming location",
+        "caption": "N Seoul Tower on Namsan seen from the Myeongdong approach. Exact tower stop (tower itself depicted; skyline-from-tower and watermarked candidates rejected)."
+      }
+    ],
+    "kingdom-palace": [
+      {
+        "slot": 2,
+        "file": "Changdeokgung, Seoul - Changdeokgung3129.jpg",
+        "stop": "Injeongjeon, Changdeokgung",
+        "kind": "Filming location",
+        "caption": "Injeongjeon throne hall facing the courtyard at Changdeokgung Palace. Exact Injeongjeon stop on this Kingdom palace route."
+      }
+    ]
+  },
+  "untouchedBatch1Routes": [
+    "hometown",
+    "itaewon",
+    "cloy",
+    "squid",
+    "okay",
+    "queen-of-tears-seoul",
+    "business-proposal-date",
+    "mr-sunshine-hanseong",
+    "reply-1988-first-love"
+  ]
+}

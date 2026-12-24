@@ -8,7 +8,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Hwahongmun_02.jpg",
     "imageLicense": "CC0 1.0",
     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-hwahongmun",
+        "imageType": "Filming location",
+        "imageCaption": "Hwahongmun beside Suwoncheon at Hwaseong Fortress, photographed in 2022. A location photograph, not a drama frame.",
+        "credit": "Bernard Gagnon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Hwahongmun_02.jpg",
+        "imageLicense": "CC0 1.0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/lovely-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Banghwasuryujeong pavilion above Yongyeon Pond at Hwaseong Fortress. Exact Yongyeon Pond stop on this Lovely Runner walk.",
+        "credit": "Jpbarrass / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Banghwasuryujeong_-_Hwaseong_Fortress_-_Daytime_-_2008-10-17.JPG",
+        "imageLicense": "Public domain",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/lovely-3.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Hwaseong Haenggung palace roofs in autumn from above. Nearby landmark in Haenggung-dong; the mural alley filming lanes are not pictured.",
+        "credit": "Rtflakfizer / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Haenggung_Palace_in_autumn,_Suwon.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "hometown",
@@ -30,7 +65,31 @@
     "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=Gh9IRo",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-woljeongsa-fir-trail",
+        "imageType": "Filming location",
+        "imageCaption": "The fir forest path at Woljeongsa in Odaesan, a filming stop on this route, photographed in 2026.",
+        "credit": "© Korea Tourism Organization – Hong Jeongpyo",
+        "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=Gh9IRo",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/goblin-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Octagonal nine-story stone pagoda and Jeokgwangjeon hall at Woljeongsa. Temple-grounds landmark on the same Woljeongsa stop as the fir-forest path (Jumunjin Breakwater left empty — no verified free-license breakwater photo).",
+        "credit": "Steve46814 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Korea-Gangwon-Woljeongsa_Nine_Story_Stone_Pagoda_1723-07.JPG",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "summer",
@@ -41,7 +100,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Hwahongmun_20240929_003.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-summer-hwahongmun",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Hwahongmun and the Suwoncheon watercourse at Hwaseong Fortress, photographed in 2024. A landmark in the Haenggung-dong walking area.",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Hwahongmun_20240929_003.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/summer-2.webp",
+        "imageType": "Filming area",
+        "imageCaption": "Janganmun, the north gate of Hwaseong Fortress. Exact fortress-walk landmark distinct from the Hwahongmun stream cover.",
+        "credit": "YKJJ / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Janganmun_(Gate).jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/summer-3.webp",
+        "imageType": "Filming area",
+        "imageCaption": "Snow-dusted Paldalmun (八達門), the south gate of Hwaseong Fortress. Fortress-walk landmark on the Suwon circuit.",
+        "credit": "Rangculove / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:20151204_눈_쌓인_팔달문.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "itaewon",
@@ -63,7 +157,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Seoullo_7017_night_time_city_lights.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-seoullo",
+        "imageType": "Filming location",
+        "imageCaption": "The view from Seoullo 7017 at night, photographed in 2021. A view from the route's elevated walking stop, not a drama frame.",
+        "credit": "Aatu Dorochenko / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seoullo_7017_night_time_city_lights.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/vincenzo-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Sewoon Plaza (세운상가) street facade with Makercity SEWOON signage. Exterior for the Geumga Plaza / Cheonggye Sangga stop.",
+        "credit": "Bykim2012 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:서울_세운상가_모습.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/vincenzo-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Historic Bank of Korea head-office building (Money Museum). Exact exterior used for the Woosang law-firm stop.",
+        "credit": "ja:User:Otraff / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "cloy",
@@ -85,7 +214,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Jeju_Gwaneumsa_01.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-gwaneumsa",
+        "imageType": "Filming location",
+        "imageCaption": "The lantern-lined approach at Gwaneumsa Temple, Jeju, photographed in 2026. A location photograph, not a drama frame.",
+        "credit": "Grapesurgeon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jeju_Gwaneumsa_01.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/woo-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Stone Buddha statues along the volcanic-rock wall at Gwaneumsa Temple, Jeju. Temple-grounds view distinct from the lantern approach (Changkkom left empty — no verified free-license coastal-rock photo).",
+        "credit": "Grapesurgeon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Jeju_Gwaneumsa_02.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "squid",
@@ -140,7 +293,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Gapado_scenery.JPG",
     "imageLicense": "CC BY-SA 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+    "images": [
+      {
+        "image": "licensed-gapado",
+        "imageType": "Filming location",
+        "imageCaption": "The view from Gapado toward Jeju, photographed in 2012. A location photograph from the island walk, not an exact drama camera angle.",
+        "credit": "Naturehead / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gapado_scenery.JPG",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 3.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/king-the-land-jeju-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Coastal walking path along Gapado’s volcanic shoreline. Exact island-road atmosphere for the Gapado bicycle-date stop.",
+        "credit": "Grapesurgeon / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Gapado_11.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/king-the-land-jeju-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Green barley field on Gapado looking toward the sea. Exact island landscape on the Gapado walk (Sono Calm Jeju hotel left empty — no verified free-license hotel exterior).",
+        "credit": "Jjw / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Barley_field_at_Gapa_Island.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "twenty-five-jeonju",
@@ -151,7 +339,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Eunhaeng-ro.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-jeonju-eunhaeng",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Eunhaeng-ro in Jeonju Hanok Village. Nearby neighborhood scenery; Hee-do’s house, Ahyeon Supermarket and Hanbyeok Tunnel are not pictured.",
+        "credit": "Minseong Kim / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Eunhaeng-ro.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/twenty-five-jeonju-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Monument pavilion at Omokdae above Jeonju Hanok Village. Landmark at the top of Omokdae-gil near Hee-do’s house exterior (Hanbyeok Tunnel left empty — no verified free-license tunnel photo).",
+        "credit": "Mobius6 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Omokdae_20230408_008.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "true-beauty-secret",
@@ -162,7 +374,42 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_and_blue_sky_in_Bukchon_Hanok_Village_Seoul.jpg",
     "imageLicense": "CC BY-SA 4.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+    "images": [
+      {
+        "image": "licensed-bukchon",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Hanok houses on Bukchon-ro 11-gil, photographed in 2024. Nearby scenery in the Bukchon and Anguk walking area; the specific scene stops are not pictured.",
+        "credit": "Basile Morin / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_and_blue_sky_in_Bukchon_Hanok_Village_Seoul.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport. This derivative is available under CC BY-SA 4.0.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/true-beauty-secret-2.webp",
+        "imageType": "Nearby scenery",
+        "imageCaption": "Hanok rooftops framing N Seoul Tower from Bukchon. Neighborhood scenery for the Yunboseon-gil / Anguk walking area; distinct from the Bukchon-ro 11-gil cover.",
+        "credit": "Trainholic / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Bukchon_Hanok_village.jpg",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/true-beauty-secret-3.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Sloping stone-wall hanok lane west of Bukchon Hanok Village. Atmosphere for the Yunboseon-gil stone-wall stop.",
+        "credit": "Sakaori ( talk ) / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Area_west_of_Bukchon_Hanok_Village_A.JPG",
+        "imageLicense": "CC BY-SA 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "hotel-del-luna-memories",
@@ -173,7 +420,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Corridor_of_Seoulbookbogo.jpg",
     "imageLicense": "CC BY 3.0",
     "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-bookbogo",
+        "imageType": "Filming location",
+        "imageCaption": "A corridor between the curved bookshelves at Seoul Book Bogo, photographed in 2019. A location photograph of the book repository on this route, not a drama frame.",
+        "credit": "오모군 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Corridor_of_Seoulbookbogo.jpg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/hotel-del-luna-memories-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Exterior of Seoul Book Bogo. Same Book Bogo stop as the arched corridor cover, showing the building shell (Hotel Seine café left empty — no verified free-license café exterior).",
+        "credit": "오모군 / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Seoulbookbogo.jpg",
+        "imageLicense": "CC BY 3.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "my-love-star-seoul",
@@ -184,7 +455,31 @@
     "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=DTRVja",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport."
+    "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "licensed-hakrim-window-table",
+        "imageType": "Filming location",
+        "imageCaption": "A window-side seating area inside Hakrim Dabang, photographed in March 2014. The café is one of the filming-location stops on this route.",
+        "credit": "© Korea Tourism Organization – Lee Beomsu",
+        "imageSource": "https://phoko.visitkorea.or.kr/en/media/modalDetail_ajax.kto?cntntsId=DTRVja",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition and any source watermark retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/my-love-star-seoul-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "N Seoul Tower on Namsan seen from the Myeongdong approach. Exact tower stop (tower itself depicted; skyline-from-tower and watermarked candidates rejected).",
+        "credit": "Devianagloria / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_from_far.jpg",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "mr-sunshine-hanseong",
@@ -206,7 +501,31 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:창경궁_통명전_전경_(2013).jpg",
     "imageLicense": "KOGL Type 1",
     "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
-    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport."
+    "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport.",
+    "images": [
+      {
+        "image": "kingdom-palace",
+        "imageType": "Filming location",
+        "imageCaption": "Tongmyeongjeon Hall at Changgyeonggung, used for the queen’s quarters in Kingdom.",
+        "credit": "Cultural Heritage Administration (문화재청) / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:창경궁_통명전_전경_(2013).jpg",
+        "imageLicense": "KOGL Type 1",
+        "imageLicenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+        "imageChanges": "Resized without enlarging; converted to WebP. Original image composition retained. Display crops may vary with the viewport.",
+        "imagePosition": "center"
+      },
+      {
+        "image": "/images/tours/kingdom-palace-2.webp",
+        "imageType": "Filming location",
+        "imageCaption": "Injeongjeon throne hall facing the courtyard at Changdeokgung Palace. Exact Injeongjeon stop on this Kingdom palace route.",
+        "credit": "lumoplank / Wikimedia Commons",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Changdeokgung,_Seoul_-_Changdeokgung3129.jpg",
+        "imageLicense": "CC0",
+        "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageChanges": "Resized without enlargement and converted to WebP. Original composition retained; display crops may vary with the viewport.",
+        "imagePosition": "center"
+      }
+    ]
   },
   {
     "routeId": "reply-1988-first-love",

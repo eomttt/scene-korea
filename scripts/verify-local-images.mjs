@@ -9,7 +9,14 @@ import sharp from "sharp";
 
 const root = resolve(import.meta.dirname, "..");
 const approved = JSON.parse(await readFile(resolve(root, "src/domains/drama/data/approved-images.json"), "utf8"));
-const reviewed = JSON.parse(await readFile(resolve(root, "docs/reviewed-image-assets-phase1.json"), "utf8"));
+const reviewedPhase1 = JSON.parse(await readFile(resolve(root, "docs/reviewed-image-assets-phase1.json"), "utf8"));
+let reviewedPhase2 = {};
+try {
+  reviewedPhase2 = JSON.parse(await readFile(resolve(root, "docs/reviewed-image-assets-phase2-batch1.json"), "utf8"));
+} catch {
+  reviewedPhase2 = {};
+}
+const reviewed = { ...reviewedPhase1, ...reviewedPhase2 };
 
 const localPaths = new Set();
 for (const entry of approved) {
@@ -31,7 +38,7 @@ for (const path of [...localPaths].sort()) {
   if (record) {
     const hash = createHash("sha256").update(bytes).digest("hex");
     if (hash !== record.sha256 || bytes.length !== record.bytes || meta.width !== record.width || meta.height !== record.height) {
-      throw new Error(`${path}: disk bytes differ from reviewed-image-assets-phase1.json`);
+      throw new Error(`${path}: disk bytes differ from reviewed-image-assets provenance`);
     }
   }
   ok += 1;

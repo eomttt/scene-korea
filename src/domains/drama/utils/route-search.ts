@@ -1,7 +1,13 @@
 import type { DramaRoute } from "./drama-routes";
 import type { RouteSearchIndex } from "../models/model-drama-card";
 
-export type TourCategory = "all" | "drama" | "korean-film" | "international-film";
+export type TourCategory =
+  | "all"
+  | "drama"
+  | "korean-film"
+  | "international-film"
+  | "international-series"
+  | "real-life-inspiration";
 export type TourDuration = "all" | "short" | "half-day" | "full-day";
 
 export const tourCategories: { value: TourCategory; label: string }[] = [
@@ -9,6 +15,8 @@ export const tourCategories: { value: TourCategory; label: string }[] = [
   { value: "korean-film", label: "Korean films" },
   { value: "drama", label: "Dramas & series" },
   { value: "international-film", label: "International films" },
+  { value: "international-series", label: "International series" },
+  { value: "real-life-inspiration", label: "Real-life inspiration" },
 ];
 
 export const tourDurations: { value: TourDuration; label: string }[] = [

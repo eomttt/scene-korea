@@ -89,6 +89,11 @@ export default function FilmingLocationsPage() {
         </li>)}
       </ul>
     </section>
+    <section className={styles.planning} aria-labelledby="guides-heading">
+      <h2 id="guides-heading">Prefer a region or season?</h2>
+      <p>Browse curated hubs for Jeju day trips, Jeonju and Gyeongju heritage walks, and routes that suit cherry blossom or autumn foliage travel.</p>
+      <Link className="text-link" href="/guides">Open region & season guides <span aria-hidden="true">→</span></Link>
+    </section>
     <p className={styles.note}>Times on each route cover the local outing. Travel to the first stop is extra.</p>
   </article>;
 }

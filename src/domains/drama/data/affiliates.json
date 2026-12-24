@@ -80,7 +80,25 @@
     "Gaeun and Gurang-ri, Mungyeong": "Mungyeong",
     "Hye-won's House, Gunwi, Daegu": "Daegu",
     "Daemyeong Campus, Daegu": "Daegu",
-    "Daemyeong-dong, Daegu": "Daegu"
+    "Daemyeong-dong, Daegu": "Daegu",
+    "Jongno and Namsan, Seoul": "Seoul",
+    "Gangnam and Jamsil, Seoul": "Seoul",
+    "Dongdaemun and Jamsil, Seoul": "Seoul",
+    "Jung-gu, Haebangchon and Seongsu, Seoul": "Seoul",
+    "Paju and Goyang, Gyeonggi": "Korea",
+    "Jeonju Hanok Village and Nambu Market": "Jeonju",
+    "Gujwa and Jocheon, Jeju": "Jeju",
+    "Yeouido, Mapo and Noryangjin, Seoul": "Seoul",
+    "Central Seoul and the Han River": "Seoul",
+    "Jagalchi, Busan": "Busan",
+    "Jongno walking routes, Seoul": "Seoul",
+    "Downtown Seoul": "Seoul",
+    "Gosanjeong, Andong": "Andong",
+    "Itaewon, Namsan and Hongdae, Seoul": "Seoul",
+    "Inha University, Incheon": "Incheon",
+    "Gimnyeong and Seongsan, Jeju": "Jeju",
+    "Borinara Hagwon Farm, Gochang": "Korea",
+    "Jongno and Euljiro, Seoul": "Seoul"
   },
   "routeOverrides": {}
 }

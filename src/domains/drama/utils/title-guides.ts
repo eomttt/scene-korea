@@ -127,6 +127,48 @@ const guideIntroductions = [
     "ko": "사이코지만 괜찮아",
     "intro": "Choose the hospital garden and seaside promise in Goseong, or Mun-yeong's first impression and Jae-su's chicken shop in Incheon. Each outing focuses on a different chapter."
   },
+  {
+    slug: "squid-game",
+    title: "Squid Game",
+    ko: "오징어 게임",
+    intro: "Walk Gi-hun’s Season 1 neighborhood in Ssangmun-dong, or follow the Season 2 Recruiter through Tapgol Park, Jonggak Station and Euljiro. Keep the game sets out of the plan—they were studio builds.",
+  },
+  {
+    slug: "when-life-gives-you-tangerines",
+    title: "When Life Gives You Tangerines",
+    ko: "폭싹 속았수다",
+    intro: "Meet the family at Hallim harbor, or travel east for childhood shores at Gimnyeong and Seongsan. Mainland canola fields in Gochang are a separate day if published.",
+  },
+  {
+    slug: "kpop-demon-hunters",
+    title: "KPop Demon Hunters",
+    ko: "케이팝 데몬 헌터스",
+    intro: "These walks visit real Seoul places that inspired the animated film—not live-action filming sites. Choose a downtown rooftop-and-tower day or a Gangnam and Jamsil landmarks day.",
+  },
+  {
+    slug: "dynamite-kiss",
+    title: "Dynamite Kiss",
+    ko: "키스는 괜히 해서!",
+    intro: "Follow the East Jeju forest and dolhareubang museum, or stay in Seoul for Yeouido Park, Yanghwa-ro and Noryangjin. Plan Jeju and Seoul as separate outings.",
+  },
+  {
+    slug: "butterfly",
+    title: "Butterfly",
+    ko: "버터플라이",
+    intro: "Trace Seoul Station, Bukchon, Dongdaemun and the Han River bridges used for the Amazon series, or visit Jagalchi Market in Busan on another day.",
+  },
+  {
+    slug: "can-this-love-be-translated",
+    title: "Can This Love Be Translated?",
+    ko: "이 사랑 통역 되나요?",
+    intro: "See Seoul stand-ins that doubled for overseas sets, or travel to Paju and Goyang for the Italian-looking farm and cafe. Keep the capital and Gyeonggi routes on separate days.",
+  },
+  {
+    slug: "bon-appetit-your-majesty",
+    title: "Bon Appétit, Your Majesty",
+    ko: "폭군의 셰프",
+    intro: "Visit Andong’s Gosanjeong pavilion or the open film set at Mungyeong Saejae. Each heritage stop needs its own travel day from Seoul.",
+  },
 ];
 
 export const titleGuides = guideIntroductions.map((guide) => ({

@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
     // Next.js accepts at most 50 patterns; new reviewed uploads share this prefix.
     remotePatterns: [
       new URL("https://d9cx37rhzrr61yso.public.blob.vercel-storage.com/images/licensed-*.webp"),
+      // Official YouTube clip posters (slide 1); thumbnails only — no video frames stored in-repo.
+      { protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" },
       ...publishedImageAssets.filter(([id]) => !id.startsWith("licensed-")).map(([, asset]) => new URL(asset.url)),
     ],
     maximumRedirects: 0,

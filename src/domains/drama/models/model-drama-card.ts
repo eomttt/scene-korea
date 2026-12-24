@@ -1,3 +1,4 @@
+import type { OfficialClip } from "../utils/official-clips";
 import type { RouteImage } from "../utils/route-images";
 
 export type RouteSearchIndex = {
@@ -19,6 +20,7 @@ export type DramaCardData = {
   imagePosition: string;
   imageType: string;
   images: RouteImage[];
+  officialClip?: OfficialClip;
   stopNames: string[];
 };
 

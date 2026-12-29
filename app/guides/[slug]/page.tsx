@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { StructuredData } from "@/common/components/StructuredData";
 import { getSiteUrl } from "@/common/utils/site-url";
-import { TravelAffiliateBlock } from "@/domains/drama/components/TravelAffiliateBlock";
+import { TravelEssentials } from "@/domains/drama/components/TravelEssentials";
 import { getRegionGuide, regionGuides } from "@/domains/drama/utils/region-guides";
 import styles from "../../filming-locations/style.module.css";
 
@@ -93,7 +93,7 @@ export default async function RegionGuidePage({ params }: PageProps) {
       <h2 id="planning-heading">How to use this guide</h2>
       <p>Pick one route for the day. Travel to the first stop is separate from the time shown on each card. Opening hours, island buses and seasonal bloom change often—recheck before you leave.</p>
       <Link className="text-link" href="/filming-locations">Browse filming locations by title <span aria-hidden="true">→</span></Link>
-      <TravelAffiliateBlock tourAreas={guide.affiliateTourAreas} />
+      <TravelEssentials tourAreas={guide.affiliateTourAreas} />
     </section>
   </article>;
 }

@@ -160,5 +160,11 @@
     "Jongno and Euljiro, Seoul": "Seoul",
     "Chungmu-dong Coastal Market, Busan": "Busan"
   },
-  "routeOverrides": {}
+  "routeOverrides": {},
+  "klookHotelCities": {
+    "Seoul": { "id": 13, "slug": "seoul" },
+    "Busan": { "id": 46, "slug": "busan" },
+    "Jeju": { "id": 20544, "slug": "jeju" },
+    "Incheon": { "id": 158, "slug": "incheon" }
+  }
 }

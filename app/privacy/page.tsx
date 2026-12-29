@@ -10,7 +10,7 @@ export const metadata: Metadata = getPageMetadata({
 
 export default function PrivacyPage() {
   return <article className="prose-page">
-    <p className="eyebrow">Last updated 22 December 2026</p><h1>Privacy</h1>
+    <p className="eyebrow">Last updated 29 December 2026</p><h1>Privacy</h1>
     <h2>Browsing the collection</h2>
     <p>You can browse without an account. Search terms and filters appear in the page URL so you can return to the same results. They may be included in hosting request logs and in links you share.</p>
     <p>We do not request your location. External map, booking and reference links open the provider’s website, which has its own privacy policy.</p>
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
     <p>The website may be hosted on Vercel or Cloudflare Workers. The host may process technical request information to serve pages and maintain security.</p>
     <p>On Vercel, BotID checks browser signals to help reject automated submissions. On Cloudflare Workers, Cloudflare Turnstile is required for the request form. When Turnstile is enabled, the verification token is checked on our server and is not sent to Slack.</p>
     <h2>Travel affiliate links</h2>
-    <p>Story and title-guide pages may include outbound links to travel partners such as Klook, GetYourGuide and Trip.com for tours, tickets, guided days, hotels and transport near a route. These are travel booking referrals only. Scene Korea remains an independent fan guide and is not affiliated with the dramas, films, studios, broadcasters or tourism organizations featured in the collection.</p>
+    <p>Story, title-guide and region-guide pages may include outbound links to active Travelpayouts partners — Airalo, Yesim, Klook and KKday — for Korea eSIM plans, hotels, tours and transport. The home page may also show a slim Korea eSIM strip with Airalo and Yesim. These are travel booking referrals only. Scene Korea remains an independent fan guide and is not affiliated with the dramas, films, studios, broadcasters or tourism organizations featured in the collection.</p>
     <p>When Travelpayouts Drive is enabled, a third-party script may set a referral cookie or similar technology so clicks on supported partner links can be attributed. Partners process any booking you make under their own privacy policies. You can disable the Drive script with environment configuration on our side; clearing site data in your browser removes cookies this site’s scripts have set.</p>
     <h2>Visitor analytics</h2>
     <p>On the production site we may use Cloudflare Web Analytics to understand page visits, referring websites, countries, devices and browsers. It provides aggregate visitor statistics without analytics cookies. The beacon loads only when a Cloudflare analytics token is configured.</p>
